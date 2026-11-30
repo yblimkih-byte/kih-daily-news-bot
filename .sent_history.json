@@ -1,96 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://dealsite.co.kr/articles/173504",
-      "title_key": "금감원은놓치고증선위는깎아주고한투증권제재잣대도마",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "금감원은 놓치고 증선위는 깎아주고…한투증권 제재 잣대 도마",
-      "story": "kis-fss-penalty-ipo-docs",
-      "event_group": "kis-fss-penalty-ipo",
-      "kind": "new_fact",
-      "summary": "IPO 인수업무조서 미작성으로 과태료 제재 확정"
-    },
-    {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446864",
-      "title_key": "박현주이어김용범李정부자본시장빅샷에키맡긴까닭",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "박현주 이어 김용범…李정부, 자본시장 '빅샷'에 키 맡긴 까닭",
-      "story": "kih-chairman-candidate-gov",
-      "event_group": "kih-chairman-candidate",
-      "kind": "new_fact",
-      "summary": "김남구 회장, 정부 자본시장 주요 인사 후보군 거론"
-    },
-    {
-      "url_key": "https://youthdaily.co.kr/news/article.html?no=230346",
-      "title_key": "항공기팔아당기순익늘린제주항공부채비율하락은대출회계처리",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "항공기 팔아 당기순익 늘린 제주항공…부채비율 하락은 \"대출 회계처리...",
-      "story": "kis-jeju-air-perpetual-loan",
-      "event_group": "kis-jeju-air-loan",
-      "kind": "new_fact",
-      "summary": "제주항공에 1000억 원 규모 영구채 대출 제공"
-    },
-    {
-      "url_key": "https://catchnews.kr/news/articleView.html?idxno=131058",
-      "title_key": "11월26일주식시장주요공시",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "11월 26일 주식시장 주요공시",
-      "story": "kis-treasury-stock-trust-nov",
-      "event_group": "kis-treasury-stock-trust",
-      "kind": "new_fact",
-      "summary": "삼성SDI 등 주요 기업 자사주 취득 신탁계약 체결"
-    },
-    {
-      "url_key": "https://kfenews.co.kr/news/articleView.html?idxno=668895",
-      "title_key": "반대매매막겠다더니증권사마다제각각",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "[기획] 반대매매 막겠다더니…증권사마다 '제각각'",
-      "story": "kis-margin-call-policy",
-      "event_group": "kis-margin-call-deferral",
-      "kind": "new_fact",
-      "summary": "담보비율 미달 계좌 대상 반대매매 유예 신청 접수"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/014/0005610636?sid=101",
-      "title_key": "금감원칼날무뎌지나금융위사전협의등통제권강화저인망식검",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "'금감원 칼날 무뎌지나'…금융위 사전협의 등 통제권 강화·저인망식 검...",
-      "story": "fsc-fss-inspection-reform-2026",
-      "event_group": "fsc-fss-inspection-reform-2026",
-      "kind": "new_fact",
-      "summary": "금융당국, 금융사 정기검사 사전협의 강화"
-    },
-    {
-      "url_key": "https://financialpost.co.kr/news/articleView.html?idxno=303547",
-      "title_key": "은행연합회장에박종복前sc제일은행장",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "은행연합회장에 박종복 前 SC제일은행장",
-      "story": "kfb-chairman-election-2026",
-      "event_group": "kfb-chairman-park-jong-bok",
-      "kind": "new_fact",
-      "summary": "은행연합회장에 박종복 전 SC행장 선임"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/014/0005610605?sid=100",
-      "title_key": "국힘李대통령재산18억늘때국민주식563조손실",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "국힘 \"李대통령 재산 18억 늘 때 국민 주식 563조 손실\"",
-      "story": "political-stock-market-clash",
-      "event_group": "political-stock-market-clash-nov27",
-      "kind": "new_fact",
-      "summary": "여당, 정부 증시 정책 비판 및 대책 요구"
-    },
-    {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446871",
-      "title_key": "가난한코스닥과부자벤처",
-      "sent_at": "2026-11-27T09:12:29.373446+09:00",
-      "title_preview": "[양용비의 VAR] 가난한 코스닥과 부자 벤처",
-      "story": "vc-investment-growth-2026",
-      "event_group": "vc-investment-growth-3q2026",
-      "kind": "new_fact",
-      "summary": "올해 3분기 벤처투자 규모 12.6조 원 돌파"
-    },
-    {
       "url_key": "https://n.news.naver.com/mnews/article/366/0001207754?sid=102",
       "title_key": "공정위가고발안한8개사도수사하나국고채담합에긴장하는",
       "sent_at": "2026-11-27T13:33:07.130557+09:00",
@@ -789,6 +699,166 @@
       "event_group": "coinone-ceo-daxa-chair",
       "kind": "new_fact",
       "summary": "코인원 차명훈 대표, 닥사 3기 의장 선임"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/009/0005770750?sid=101",
+      "title_key": "해킹공포에빗장건저축은행해외ip접속일제히막았다",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "[단독] 해킹 공포에 빗장 건 저축은행…해외 IP 접속 일제히 막았다",
+      "story": "kisb-data-leak-issue",
+      "event_group": "kisb-leak-86k-count",
+      "kind": "new_fact",
+      "summary": "해킹으로 고객 8만 6천 명 정보 유출 및 해외 IP 차단"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006417459?sid=101",
+      "title_key": "차이커뮤니케이션5억규모자사주매입",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "차이커뮤니케이션, 5억 규모 자사주 매입",
+      "story": "kis-chai-comm-trust",
+      "event_group": "kis-chai-comm-trust-deal",
+      "kind": "new_fact",
+      "summary": "차이커뮤니케이션과 자사주 매입 신탁계약 체결"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/138/0002250307?sid=101",
+      "title_key": "증권에집중된수익구조탈피김남구號한국금융지주카디프생명",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "“증권에 집중된 수익 구조 탈피”…김남구號 한국금융지주, 카디프생명...",
+      "story": "kih-cardif-life-acquisition",
+      "event_group": "kih-cardif-acquisition-start",
+      "kind": "new_fact",
+      "summary": "BNP파리바카디프생명 인수 추진하며 보험업 진출 시동"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1733388",
+      "title_key": "한국금융지주日금융업라이선스확보대체투자공략시동",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "한국금융지주, 日 금융업 라이선스 확보…대체투자 공략 시동",
+      "story": "kih-japan-license",
+      "event_group": "kih-japan-license-get",
+      "kind": "new_fact",
+      "summary": "일본 금융업 라이선스 확보 및 대체투자 시장 공략"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004687594?sid=101",
+      "title_key": "한투빅데이터연금진단서비스트렌드출시또래고수와수익",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "한투, 빅데이터 연금 진단 서비스 ‘트렌드’ 출시… 또래·고수와 수익...",
+      "story": "kis-trend-service-launch",
+      "event_group": "kis-trend-service-open",
+      "kind": "new_fact",
+      "summary": "빅데이터 기반 연금 진단 서비스 '트렌드' 출시"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004687556?sid=101",
+      "title_key": "증안펀드20조α실탄장전급락장저가매수지수방어신호탄",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "증안펀드 20조+α 실탄 장전…급락장 저가 매수·지수 방어 신호탄",
+      "story": "kip-portfolio-analysis",
+      "event_group": "kip-portfolio-growth-view",
+      "kind": "analysis",
+      "summary": "스페이스X 등 글로벌 포트폴리오의 중장기 성장성 부각"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/666/0000134358?sid=101",
+      "title_key": "증시불안막아라금융권10조원대증안펀드가동규모확대추진",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "“증시 불안 막아라”…금융권, 10조원대 증안펀드 가동·규모 확대 추진",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "ssf-capital-injection-start",
+      "kind": "new_fact",
+      "summary": "10조원대 증안펀드 자금 납입 개시 및 확대 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006417522?sid=101",
+      "title_key": "수익가능성높인els손실땐눈덩이당국투자주의당부",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "수익 가능성 높인 ELS, 손실 땐 '눈덩이'…당국 투자 주의 당부",
+      "story": "fss-els-protection-strengthening",
+      "event_group": "fss-els-investor-protection",
+      "kind": "new_fact",
+      "summary": "금감원, ELS 낙인 전 알림 등 투자자 보호 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014353002?sid=101",
+      "title_key": "자본시장의심장뚫렸다한국거래소해킹허위공시시장교란우려도",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "자본시장의 심장 뚫렸다…한국거래소 해킹, 허위공시·시장교란 우려도",
+      "story": "krx-securities-hacking-2026",
+      "event_group": "krx-securities-hacking-incident",
+      "kind": "new_fact",
+      "summary": "KRX·증권사 해킹 공격에 당국 보안 점검 착수"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447198",
+      "title_key": "황성엽금투협회장노후자본해법정조준",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "[신탁 2.0 시대로 ①] 황성엽 금투협회장, '노후 자본' 해법 정조준",
+      "story": "trust-market-reform-2026",
+      "event_group": "kofia-trust-act-reform-seminar",
+      "kind": "new_fact",
+      "summary": "금투협, 신탁업 범위 확대 위한 법 개정 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001208151?sid=101",
+      "title_key": "예보료율인상폭여전히높아보험사의견추가로받는다",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "“예보료율 인상폭 여전히 높아”… 보험사 의견 추가로 받는다",
+      "story": "deposit-insurance-premium-hike",
+      "event_group": "kdic-premium-hike-feedback",
+      "kind": "new_fact",
+      "summary": "저축은행 예보료율 인상안에 업계 의견 수렴"
+    },
+    {
+      "url_key": "https://dnews.co.kr/uhtml/view.jsp?idxno=202611291505406900099",
+      "title_key": "대출중개넘어심사까지빅테크금융업영향력넓힌다",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "대출 중개 넘어 심사까지…빅테크, 금융업 영향력 넓힌다",
+      "story": "bigtech-loan-screening-expansion",
+      "event_group": "bigtech-alternative-credit-score",
+      "kind": "new_fact",
+      "summary": "빅테크, 대안평가모델로 여신심사 영역 확대"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1733412",
+      "title_key": "영리치의선택은보험사wm④은행증권보험원팀금융지주동",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "[영리치의 선택은 '보험사 WM'④]은행·증권·보험 '원팀'…금융지주 동...",
+      "story": "insurance-wm-trust-market",
+      "event_group": "insurance-claim-trust-collaboration",
+      "kind": "new_fact",
+      "summary": "보험금청구권 신탁 개방에 금융지주 협업 가속"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003491340?sid=100",
+      "title_key": "산업부알키미스트프로젝트딥테크기업15곳투자유치지원",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "산업부, 알키미스트 프로젝트 딥테크 기업 15곳 투자 유치 지원",
+      "story": "alchemist-project-investment",
+      "event_group": "alchemist-project-investment-support",
+      "kind": "new_fact",
+      "summary": "산업부, 알키미스트 프로젝트 딥테크 투자 지원"
+    },
+    {
+      "url_key": "https://lcnews.co.kr/news/articleView.html?idxno=212250",
+      "title_key": "영풍mbkvs고려아연원아시아706억oem펀드의혹에사실왜곡",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "영풍·MBK vs 고려아연, '원아시아 706억 OEM 펀드' 의혹에 \"사실 왜곡…...",
+      "story": "korea-zinc-oem-fund-dispute",
+      "event_group": "korea-zinc-oem-fund-dispute",
+      "kind": "new_fact",
+      "summary": "고려아연 OEM 펀드 의혹 둘러싼 법리 공방 가열"
+    },
+    {
+      "url_key": "https://smedaily.co.kr/news/articleView.html?idxno=366781",
+      "title_key": "시중은행들잇달아기업형퇴직연금수수료내린다",
+      "sent_at": "2026-11-30T13:32:39.721445+09:00",
+      "title_preview": "시중은행들 잇달아 '기업형 퇴직연금' 수수료 내린다",
+      "story": "retirement-pension-fee-cut",
+      "event_group": "bank-pension-fee-reduction",
+      "kind": "new_fact",
+      "summary": "시중은행, 퇴직연금 활성화 위해 수수료 인하"
     }
   ]
 }
