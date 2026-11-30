@@ -669,6 +669,126 @@
       "event_group": "pg-assoc-delay-2026",
       "kind": "new_fact",
       "summary": "PG협회 설립 지연으로 연내 출범 불투명"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/173605",
+      "title_key": "kdb생명매각오답노트를펼때",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "[기자수첩] KDB생명 매각, 오답노트를 펼 때",
+      "story": "kih-kdb-life-acquisition",
+      "event_group": "kih-kdb-life-failure-analysis",
+      "kind": "analysis",
+      "summary": "KDB생명 인수 불발 원인 분석 및 향후 제언"
+    },
+    {
+      "url_key": "https://asiaa.co.kr/news/articleView.html?idxno=273490",
+      "title_key": "코스닥공모기업줄줄이청약채비12월공모주소개",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "[A 증시어택] 코스닥 공모 기업 줄줄이 청약 채비...12월 공모주 소개",
+      "story": "kis-ipo-lead-manager-list",
+      "event_group": "kis-ipo-innovo-lead",
+      "kind": "new_fact",
+      "summary": "이노보테라퓨틱스 등 12월 코스닥 IPO 주관 박차"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447136",
+      "title_key": "지난주증권사cp전단채11조396억원발행금주만기4조7천842억",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "지난주 증권사 CP·전단채 11조396억원 발행…금주 만기 4조7천842억",
+      "story": "kis-cp-issuance-weekly",
+      "event_group": "kis-cp-issuance-11w4",
+      "kind": "new_fact",
+      "summary": "지난주 CP·전단채 1조 200억 원 발행 집계"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016470139?sid=101",
+      "title_key": "nh증권증시반등시작은증권주부터배당수익률주목",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "NH증권 \"증시 반등 시작은 증권주부터…배당수익률 주목\"",
+      "story": "kih-kis-capital-injection-nov",
+      "event_group": "nh-securities-sector-report",
+      "kind": "analysis",
+      "summary": "6500억 추가 수혈로 IB·WM 성장 동력 확보"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016470204?sid=101",
+      "title_key": "한투운용수익화실현ai모델플랫폼美기업투자etf상장",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "한투운용, '수익화 실현 AI 모델·플랫폼 美기업 투자' ETF 상장",
+      "story": "kim-ace-new-etf-listing",
+      "event_group": "kim-ace-ai-top6-listing",
+      "kind": "new_fact",
+      "summary": "미국 AI TOP6 기업 투자 ETF 내달 상장"
+    },
+    {
+      "url_key": "https://viva100.com/article/20261126500179",
+      "title_key": "기타형cma잔고32조원돌파계좌당잔고115",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "기타형 CMA 잔고 32조원 돌파…계좌당 잔고 11.5%↑",
+      "story": "kis-mmw-cma-nonface-service",
+      "event_group": "kis-mmw-cma-nonface",
+      "kind": "new_fact",
+      "summary": "업계 최초 비대면 MMW형 CMA 가입 서비스 출시"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003491109?sid=101",
+      "title_key": "한국투자증권연말앞두고isa개인연금상품강화",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "한국투자증권, 연말 앞두고 ISA·개인연금 상품 강화",
+      "story": "kis-isa-pension-benefit-nov",
+      "event_group": "kis-isa-pension-promo",
+      "kind": "new_fact",
+      "summary": "연말 절세 시즌 맞아 ISA·개인연금 혜택 강화"
+    },
+    {
+      "url_key": "https://lawtv.kr/news/articleView.html?idxno=61548",
+      "title_key": "증안펀드18년만에가동할까금융위오늘시장안정긴급회의",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "증안펀드 18년 만에 가동할까... 금융위, 오늘 시장안정 긴급회의",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "fsc-market-stabilization-meeting",
+      "kind": "new_fact",
+      "summary": "금융위, 증안펀드 가동 논의 긴급회의 개최"
+    },
+    {
+      "url_key": "https://datanews.co.kr/news/article.html?no=147878",
+      "title_key": "정부스테이블코인투기대신지급수단으로공인",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "정부, 스테이블코인, ‘투기’ 대신 ‘지급수단’으로 공인",
+      "story": "stablecoin-policy-fsc-2026",
+      "event_group": "stablecoin-payment-recognition",
+      "kind": "new_fact",
+      "summary": "정부, 스테이블코인 지급수단 공인 추진"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447145",
+      "title_key": "은행권lcr완화해달라증안펀드출자대비공식건의",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "은행권, \"LCR 완화 해달라\"…증안펀드 출자 대비 공식 건의",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "bank-lcr-relaxation-request",
+      "kind": "new_fact",
+      "summary": "은행권, 증안펀드 대비 LCR 규제 완화 건의"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/173715",
+      "title_key": "모태떼면갈곳없다빈약한민간lp에갇힌k벤처투자",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "'모태 떼면 갈 곳 없다'…빈약한 민간 LP에 갇힌 K-벤처투자",
+      "story": "vc-market-lp-issue-2026",
+      "event_group": "vc-lp-shortage-analysis",
+      "kind": "new_fact",
+      "summary": "국내 VC 시장, 민간 LP 부족 및 모태펀드 의존"
+    },
+    {
+      "url_key": "https://straightnews.co.kr/news/articleView.html?idxno=316511",
+      "title_key": "코인원차명훈닥사3기키잡는다",
+      "sent_at": "2026-11-30T09:11:45.689506+09:00",
+      "title_preview": "코인원 차명훈, 닥사 3기 키 잡는다",
+      "story": "daxa-chairman-election-2026",
+      "event_group": "coinone-ceo-daxa-chair",
+      "kind": "new_fact",
+      "summary": "코인원 차명훈 대표, 닥사 3기 의장 선임"
     }
   ]
 }
