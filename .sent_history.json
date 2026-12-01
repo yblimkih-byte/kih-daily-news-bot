@@ -1049,6 +1049,116 @@
       "event_group": "taiwan-k-stock-etf-outlook",
       "kind": "new_fact",
       "summary": "대만 운용사 한국 주식 ETF 반등 가능성 제시"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447351",
+      "title_key": "웰컴저축3분기순익1위ok한투순익90이상날아가",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "웰컴저축 3분기 순익 1위…OK·한투 순익 90% 이상 날아가",
+      "story": "savings-bank-3q-earnings-2026",
+      "event_group": "kisb-3q-earnings-drop",
+      "kind": "new_fact",
+      "summary": "3분기 순이익 급감... 유가증권 관련 이익 감소"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2655014",
+      "title_key": "한투운용글로벌전략산업투자손익차등형공모펀드출시",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "한투운용, 글로벌 전략산업 투자 손익차등형 공모펀드 출시",
+      "story": "kim-global-strategic-fund-launch",
+      "event_group": "kim-global-strategic-fund",
+      "kind": "new_fact",
+      "summary": "7대 전략산업 투자 손익차등형 공모펀드 출시"
+    },
+    {
+      "url_key": "https://ajunews.com/view/20261201081833741",
+      "title_key": "캐피털사에빗장푸는금융위중소렌터카생존비상",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "[경제일보] 캐피털사에 빗장 푸는 금융위…중소 렌터카 '생존 비상'",
+      "story": "capital-rental-limit-expansion",
+      "event_group": "capital-rental-limit-conflict",
+      "kind": "new_fact",
+      "summary": "캐피탈사 렌털 한도 확대에 중소업체 반발"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447326",
+      "title_key": "내년대출안늘려도rwa12조급증금융지주cet1동반하락위기",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "내년 대출 안 늘려도 RWA 12조 급증…금융지주 CET1 동반 하락 위기",
+      "story": "bank-capital-ratio-3q2026",
+      "event_group": "financial-holding-rwa-capital-risk",
+      "kind": "new_fact",
+      "summary": "내년 RWA 12조 급증에 지주 자본관리 비상"
+    },
+    {
+      "url_key": "https://newspim.com/news/view/20261201000231",
+      "title_key": "서기원국민은행장후보세대교체는나이아닌생각과행동ai시대선",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "서기원 국민은행장 후보 \"세대교체는 나이 아닌 생각과 행동…AI 시대 선...",
+      "story": "kb-bank-ceo-change",
+      "event_group": "kb-ceo-interview-regulation",
+      "kind": "new_fact",
+      "summary": "서기원 국민은행장 후보, 가계대출 규제 대응"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005360266?sid=101",
+      "title_key": "서울창조경제혁신센터제20회slounge개최지역기술기업세컨더리",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "서울창조경제혁신센터, 제20회 'S.Lounge' 개최…지역 기술기업 세컨더리...",
+      "story": "venture-capital-regulation-easing",
+      "event_group": "secondary-market-policy-support",
+      "kind": "new_fact",
+      "summary": "중기부 구주 매입 인정 및 세컨더리 활성화"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447330",
+      "title_key": "kb금융내주10일께계열사대표인사세대교체속신구조화찾는다",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다",
+      "story": "fsc-fss-personnel-2026",
+      "event_group": "kb-financial-personnel-fss-link",
+      "kind": "new_fact",
+      "summary": "KB금융 계열사 인사 및 당국 인사 변수"
+    },
+    {
+      "url_key": "https://the-today.com/news/articleView.html?idxno=94344",
+      "title_key": "현대차증권매수추천한날매도숨긴이해관계1부",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "현대차증권, 매수 추천한 날 매도…숨긴 이해관계(1부)",
+      "story": "analyst-illegal-trading-2026",
+      "event_group": "securities-illegal-trading-issue",
+      "kind": "new_fact",
+      "summary": "현대차증권, 매수 추천 당일 매도 논란"
+    },
+    {
+      "url_key": "https://ziksir.com/news/articleView.html?idxno=155251",
+      "title_key": "대통령말믿고주식샀다월세산다주가반토막에집살돈말랐다",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "\"대통령 말 믿고 주식 샀다 월세 산다\"…주가 반토막에 집 살 돈 말랐다",
+      "story": "etf-regulation-limit-issue",
+      "event_group": "etf-policy-guarantee-dispute",
+      "kind": "new_fact",
+      "summary": "고위험 ETF 정책 보증 논란 및 규제 제언"
+    },
+    {
+      "url_key": "https://news.dealsitetv.com/articles/179312",
+      "title_key": "현대카드독점건재신용과체크교집합변수",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "[애플페이 지각변동] 현대카드 독점 건재?…신용과 체크 '교집합' 변수",
+      "story": "pg-association-establishment",
+      "event_group": "apple-pay-check-card-regulation",
+      "kind": "new_fact",
+      "summary": "애플페이 체크카드 도입 및 여전법 규제"
+    },
+    {
+      "url_key": "https://globale.co.kr/news/articleView.html?idxno=41951",
+      "title_key": "비트코인11월24대폭락4년5개월만에최대월간낙폭이유는",
+      "sent_at": "2026-12-01T09:11:40.954337+09:00",
+      "title_preview": "비트코인 11월 24%대 폭락, 4년 5개월 만에 최대 월간 낙폭···이유는?",
+      "story": "digital-asset-market-volatility",
+      "event_group": "bitcoin-monthly-drop-nov2026",
+      "kind": "new_fact",
+      "summary": "비트코인 11월 24% 폭락 및 ETF 자금 이탈"
     }
   ]
 }
