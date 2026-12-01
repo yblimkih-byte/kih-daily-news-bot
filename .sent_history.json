@@ -1159,6 +1159,166 @@
       "event_group": "bitcoin-monthly-drop-nov2026",
       "kind": "new_fact",
       "summary": "비트코인 11월 24% 폭락 및 ETF 자금 이탈"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004688001?sid=102",
+      "title_key": "lg엔솔북미넘어세계최대中ess공략현지공급망본격화",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "LG엔솔, 북미 넘어 세계 최대 中 ESS 공략…현지 공급망 본격화",
+      "story": "savings-bank-3q-earnings-2026",
+      "event_group": "kisb-npl-ratio-10p",
+      "kind": "new_fact",
+      "summary": "한국투자저축은행 연체율 10.71% 기록하며 건전성 경고등"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003491810?sid=102",
+      "title_key": "이석로한국투자밸류자산운용대표이사씨모친상",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "[부음] 이석로(한국투자밸류자산운용 대표이사)씨 모친상",
+      "story": "kivam-ceo-obituary",
+      "event_group": "kivam-ceo-obituary",
+      "kind": "new_fact",
+      "summary": "이석로 한국투자밸류자산운용 대표이사 모친상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001208411?sid=105",
+      "title_key": "늙지않는미래온다롱제비티기술투자한눈에h",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "[알립니다] “늙지 않는 미래 온다”…롱제비티 기술·투자 한눈에 ‘H...",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": "황만순 대표, K-제약·바이오"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004688054?sid=101",
+      "title_key": "한투자립준비청년취약계층에2억원상당간식후원",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "한투, 자립준비청년·취약계층에 2억 원 상당 간식 후원",
+      "story": "kis-social-contribution-snack",
+      "event_group": "kis-snack-donation-200m",
+      "kind": "new_fact",
+      "summary": "취약계층에 2억원 상당 간식 후원하며 상생 나눔 실천"
+    },
+    {
+      "url_key": "https://choicenews.co.kr/news/articleView.html?idxno=173666",
+      "title_key": "교보증권생성형ai플랫폼에이드구축증권계ai도입확산",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "교보증권, 생성형 AI 플랫폼 '에이드' 구축…증권계 'AI도입' 확산",
+      "story": "kis-ai-automation-service",
+      "event_group": "kis-ai-automation",
+      "kind": "new_fact",
+      "summary": "AI 기반 수기 업무 자동화 어시스턴트 혁신서비스 지정"
+    },
+    {
+      "url_key": "https://thebigdata.co.kr/view.php?ud=202612011125476480d0a8833aad_23",
+      "title_key": "한국투자증권11월투자자관심도큰폭상승isa이전주식모으기",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "한국투자증권 11월 투자자 관심도 큰폭 상승...ISA 이전·'주식 모으기'...",
+      "story": "kis-brand-interest-nov",
+      "event_group": "kis-brand-interest-nov",
+      "kind": "new_fact",
+      "summary": "11월 투자자 관심도 전년 대비 30% 이상 급증"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001208441?sid=101",
+      "title_key": "당국증안펀드확대에건전성규제완화증권사新유동성규제도",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "당국, 증안펀드 확대에 건전성 규제 완화… 증권사 ‘新유동성 규제’도...",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "ssf-ncr-regulation-ease",
+      "kind": "new_fact",
+      "summary": "당국, 증안펀드 출자 증권사 건전성 규제 완화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006418189?sid=101",
+      "title_key": "금감원내년부터자금부정통제공시전면시행기업내부회계관리",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "금감원, \"내년부터 자금부정통제 공시 전면 시행\"…기업 내부회계 관리...",
+      "story": "fss-internal-accounting-2026",
+      "event_group": "fss-internal-accounting-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 내년부터 자금부정통제 공시 전면 시행"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226577",
+      "title_key": "이가격에팔까말까공개매수판단근거마련",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "\"이 가격에 팔까 말까\"…공개매수 판단 근거 마련",
+      "story": "tender-offer-opinion-disclosure",
+      "event_group": "tender-offer-opinion-disclosure",
+      "kind": "new_fact",
+      "summary": "공개매수 시 대상회사 의견 공개 의무화 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005448780?sid=101",
+      "title_key": "새술은새부대에옛투자계약서고쳐라vc업계의고민",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "\"새 술은 새 부대에…옛 투자계약서 고쳐라\" VC업계의 고민",
+      "story": "vc-standard-contract-reform",
+      "event_group": "vc-standard-contract-reform",
+      "kind": "new_fact",
+      "summary": "중기부 개정 표준계약서에 VC업계 우려 제기"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005360373?sid=102",
+      "title_key": "횡령배임경영진직무정지는언제2일국회토론회",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "횡령·배임 경영진 직무정지는 언제?…2일 국회 토론회",
+      "story": "exec-return-restriction-debate",
+      "event_group": "exec-return-restriction-debate",
+      "kind": "new_fact",
+      "summary": "횡령·배임 경영진 직무정지 국회 토론회 개최"
+    },
+    {
+      "url_key": "https://fntoday.co.kr/news/articleView.html?idxno=402094",
+      "title_key": "강남구525억원세원발굴ai빅데이터활용세무행정대전환가속",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "강남구, 525억 원 세원 발굴…AI·빅데이터 활용 '세무행정 대전환' 가속",
+      "story": "trust-property-tax-collection",
+      "event_group": "trust-property-tax-collection",
+      "kind": "new_fact",
+      "summary": "강남구, 신탁부동산 체납 징수 절차 표준화"
+    },
+    {
+      "url_key": "https://lawtv.kr/news/articleView.html?idxno=61563",
+      "title_key": "빚23조지웠지만액면가5엔못판다대부업체버티기에구제사",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "빚 2.3조 지웠지만... \"액면가 5%엔 못판다\" 대부업체 버티기에 구제 사...",
+      "story": "bad-debt-purchase-dispute",
+      "event_group": "bad-debt-purchase-dispute",
+      "kind": "new_fact",
+      "summary": "대부업체 부실채권 매각 거부로 구제 사업 차질"
+    },
+    {
+      "url_key": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150093.html",
+      "title_key": "불법공매도정책엇박자정부는엄벌vs대법원은무죄김병욱",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "불법공매도 정책 '엇박자' ... 정부는 '엄벌' vs 대법원은 '무죄' [김병욱...",
+      "story": "short-selling-policy-conflict",
+      "event_group": "short-selling-policy-conflict",
+      "kind": "analysis",
+      "summary": "불법공매도 엄벌 정책과 사법부 판결 간 괴리"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/002/0002468348?sid=102",
+      "title_key": "기업이오고다시투자하는도시로김제시민선9기역대최대투",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "기업이 오고, 다시 투자하는 도시로… 김제시, 민선 9기 ‘역대 최대 투...",
+      "story": "regional-growth-fund-2026",
+      "event_group": "regional-growth-fund-2026",
+      "kind": "new_fact",
+      "summary": "김제시, 전북 지역성장펀드 참여 및 투자 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/417/0001166228?sid=101",
+      "title_key": "일반회사채발행늘었지만10원중7원은빚갚기",
+      "sent_at": "2026-12-01T13:32:40.884851+09:00",
+      "title_preview": "일반회사채 발행 늘었지만…10원 중 7원은 빚 갚기",
+      "story": "bond-cp-market-stats-2026",
+      "event_group": "bond-cp-market-stats-2026",
+      "kind": "new_fact",
+      "summary": "10월 주식·회사채 발행 증가 및 CP 시장 동향"
     }
   ]
 }
