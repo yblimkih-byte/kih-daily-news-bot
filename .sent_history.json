@@ -1,56 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://n.news.naver.com/mnews/article/448/0000653985?sid=101",
-      "title_key": "김범수sm시세조종혐의무죄확정공소청상고포기",
-      "sent_at": "2026-11-28T17:01:51.898769+09:00",
-      "title_preview": "김범수 'SM시세조종 혐의' 무죄 확정…공소청 상고 포기",
-      "story": "kakao-sm-manipulation-acquittal",
-      "event_group": "kakao-sm-acquittal-final",
-      "kind": "new_fact",
-      "summary": "김범수 카카오 센터장, SM 시세조종 혐의 무죄 확정"
-    },
-    {
-      "url_key": "https://pinpointnews.co.kr/news/articleView.html?idxno=509148",
-      "title_key": "유진투자증권디지털자산기본법발의두나무미래에셋증권카카오페",
-      "sent_at": "2026-11-28T17:01:51.898769+09:00",
-      "title_preview": "유진투자증권 \"디지털자산기본법 발의…두나무·미래에셋증권·카카오페...",
-      "story": "digital-asset-basic-law-2026",
-      "event_group": "digital-asset-law-custody-analysis",
-      "kind": "analysis",
-      "summary": "디지털자산법 발의로 증권·신탁사 보관업 진출 전망"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005447712?sid=100",
-      "title_key": "대전찾은장동혁민주당전임시장지우기에경제다시침체",
-      "sent_at": "2026-11-28T17:01:51.898769+09:00",
-      "title_preview": "대전 찾은 장동혁 \"민주당 전임 시장 지우기에 경제 다시 침체\"",
-      "story": "exchange-ownership-limit-debate",
-      "event_group": "political-criticism-leverage-etf",
-      "kind": "new_fact",
-      "summary": "여당, 레버리지 ETF 규제로 인한 국민 재산 손실 비판"
-    },
-    {
-      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1733314",
-      "title_key": "주담대7다시넘나기준금리인상에가계이자부담가중",
-      "sent_at": "2026-11-28T17:01:51.898769+09:00",
-      "title_preview": "주담대 7% 다시 넘나…기준금리 인상에 가계 이자 부담 가중",
-      "story": "inclusive-finance-regulation-2026",
-      "event_group": "rate-hike-inclusive-finance-impact",
-      "kind": "analysis",
-      "summary": "금리 인상에 따른 가계 부실 우려 및 포용금융 지원"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/022/0004178814?sid=103",
-      "title_key": "이제빈소없는장례미리정한다무빈소장례4년새60늘어",
-      "sent_at": "2026-11-28T17:01:51.898769+09:00",
-      "title_preview": "이제 ‘빈소 없는 장례’ 미리 정한다…무빈소 장례 4년 새 60% 늘어",
-      "story": "life-legacy-trust-market",
-      "event_group": "funeral-trust-market-report",
-      "kind": "analysis",
-      "summary": "장례 문화 변화에 따른 신탁 제도 개선 필요성 제언"
-    },
-    {
       "url_key": "https://viva100.com/article/20261127500449",
       "title_key": "증시방어실탄확보에kdb생명지원까지산은자금부담확대이중",
       "sent_at": "2026-11-29T17:02:46.598947+09:00",
@@ -1319,6 +1269,216 @@
       "event_group": "bond-cp-market-stats-2026",
       "kind": "new_fact",
       "summary": "10월 주식·회사채 발행 증가 및 CP 시장 동향"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2651736",
+      "title_key": "회사채계열금융사동원제동증권사주관경쟁재편회사채캡",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "회사채 ‘계열 금융사 동원’ 제동⋯증권사 주관 경쟁 재편 [회사채 캡...",
+      "story": "kis-bond-underwriting-regulation",
+      "event_group": "kis-bond-underwriting-caution",
+      "kind": "new_fact",
+      "summary": "계열사 회사채 몰아주기 관행에 금융당국 경영유의 조치"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/173766",
+      "title_key": "국민성장펀드먼저따낸vc때문에한투파내부갈등",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "국민성장펀드 먼저 따낸 VC 때문에…한투파 내부갈등",
+      "story": "kip-internal-conflict-funding",
+      "event_group": "kip-internal-conflict-funding",
+      "kind": "new_fact",
+      "summary": "국민성장펀드 선정 후 VC-PE 본부 간 내부 갈등 노출"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/01/2026120180212.html",
+      "title_key": "찬바람부는pef회수시장올해매각한건도못한곳즐비",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "[Invest]찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
+      "story": "kip-pe-exit-failure-mnc",
+      "event_group": "kip-pe-exit-failure-mnc",
+      "kind": "new_fact",
+      "summary": "엠앤씨솔루션 매각 협상 난항... PE본부 회수 지연 우려"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1733646",
+      "title_key": "sk하이닉스2배etf줄줄이괴리율초과키움339",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "SK하이닉스 2배 ETF 줄줄이 괴리율 초과…키움 -3.39%",
+      "story": "kim-ace-etf-tracking-error",
+      "event_group": "kim-ace-etf-tracking-error",
+      "kind": "new_fact",
+      "summary": "ACE SK하이닉스 2배 ETF, 괴리율 초과 공시"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1733634",
+      "title_key": "여의도누비는93년생오너가장남들박준범은pi김동윤은경영기획",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "여의도 누비는 93년생 오너가 장남들…박준범은 PI, 김동윤은 경영기획",
+      "story": "kih-succession-planning",
+      "event_group": "kih-succession-kim-dy",
+      "kind": "new_fact",
+      "summary": "김남구 회장 장남 김동윤, 경영기획 조직 총괄 맡아"
+    },
+    {
+      "url_key": "https://newsinside.kr/news/articleView.html?idxno=5061563",
+      "title_key": "정책설계무대오른기업인들금융산업규제개",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
+      "story": "kis-national-growth-fund-committee",
+      "event_group": "kis-national-growth-fund-committee",
+      "kind": "new_fact",
+      "summary": "김성환 대표, 국민성장펀드 전략위원회 위원 참여"
+    },
+    {
+      "url_key": "https://newsworks.co.kr/news/articleView.html?idxno=905190",
+      "title_key": "저축은행지역재투자최우수0곳업권특성외면논란",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "저축은행 지역재투자 '최우수' 0곳…업권 특성 외면 논란",
+      "story": "kisb-regional-reinvestment-grade",
+      "event_group": "kisb-regional-reinvestment-grade",
+      "kind": "new_fact",
+      "summary": "금융위 지역재투자 평가서 저축은행 중 드물게 최우수"
+    },
+    {
+      "url_key": "https://vegannews.co.kr/news/article.html?no=414867",
+      "title_key": "고려산업거래처대출보증510억원으로상향",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "고려산업, 거래처 대출 보증 510억원으로 상향",
+      "story": "kisb-loan-guarantee-korea-ind",
+      "event_group": "kisb-loan-guarantee-korea-ind",
+      "kind": "new_fact",
+      "summary": "고려산업 거래처 대출 관련 150억 원 보증 약정 유지"
+    },
+    {
+      "url_key": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120102890.html",
+      "title_key": "이지스이오타서울사업구역별분리추진힐튼호텔공사비는562억",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "이지스 '이오타 서울' 사업구역별 분리 추진…힐튼호텔 공사비는 562억 ...",
+      "story": "kis-iota-seoul-pf",
+      "event_group": "kis-iota-seoul-pf",
+      "kind": "new_fact",
+      "summary": "이지스 '이오타 서울' 2.1조 원 규모 PF 공동 주관"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006418613?sid=105",
+      "title_key": "갤럭스1000억이상시리즈c유치해외투자자도물색",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "갤럭스, 1000억 이상 시리즈C 유치…해외 투자자도 물색",
+      "story": "kis-ipo-lead-galux",
+      "event_group": "kis-ipo-lead-galux",
+      "kind": "new_fact",
+      "summary": "바이오텍 '갤럭스' IPO 공동 주관 및 시리즈C 투자"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226580",
+      "title_key": "nh증권els반도체주에쏠림",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "NH증권 ELS, 반도체주에 '쏠림'",
+      "story": "kis-els-knockin-stability",
+      "event_group": "kis-els-knockin-stability",
+      "kind": "analysis",
+      "summary": "한투증권 ELS, 반도체 쏠림에도 낙인 발생 사례 無"
+    },
+    {
+      "url_key": "https://cbci.co.kr/news/articleView.html?idxno=632361",
+      "title_key": "씨메스로보틱스200억원규모자금조달추진전환사채발행유",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "[속보] 씨메스로보틱스, 200억원 규모 자금조달 추진…전환사채 발행·유...",
+      "story": "kip-semes-robotics-investment",
+      "event_group": "kip-semes-robotics-investment",
+      "kind": "new_fact",
+      "summary": "씨메스로보틱스 200억 원 규모 자금 조달 투자 참여"
+    },
+    {
+      "url_key": "https://consumernews.co.kr/news/articleView.html?idxno=769501",
+      "title_key": "교보sbi저축은행1인당생산성10억원톱한투ok저축은행유가증",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "교보SBI저축은행, 1인당 생산성 10억 원 '톱'…한투·OK저축은행, 유가증...",
+      "story": "kisb-productivity-investment-2026",
+      "event_group": "kisb-productivity-investment-2026",
+      "kind": "new_fact",
+      "summary": "유가증권 투자 이익 힘입어 1인당 생산성 업계 상위권"
+    },
+    {
+      "url_key": "https://thebigdata.co.kr/view.php?ud=202612012234483997d0a8833aad_23",
+      "title_key": "메리츠증권직원상반기평균급여1억6521만원증권사25곳중14곳반",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "메리츠증권 직원 상반기 평균 급여 1억6521만원...증권사 25곳 중 14곳 '반...",
+      "story": "kis-salary-ranking-2026",
+      "event_group": "kis-salary-ranking-2026",
+      "kind": "new_fact",
+      "summary": "증권사 상반기 급여 2위 기록... 평균 1.62억 원"
+    },
+    {
+      "url_key": "https://hansbiz.co.kr/news/articleView.html?idxno=888896",
+      "title_key": "인포시즈중기부스케일업팁스선정",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "인포시즈, 중기부 스케일업 팁스 선정",
+      "story": "kip-infosys-tips-selection",
+      "event_group": "kip-infosys-tips-selection",
+      "kind": "new_fact",
+      "summary": "투자사 인포시즈, 중기부 스케일업 팁스 선정"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016475106?sid=101",
+      "title_key": "금융권해킹확산에금감원긴급점검반꾸리고보안인력확충",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "금융권 해킹 확산에…금감원, 긴급점검반 꾸리고 보안인력 확충",
+      "story": "fss-hacking-inspection-2026",
+      "event_group": "fss-hacking-inspection-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 금융권 해킹 대응 긴급점검반 가동"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005612617?sid=101",
+      "title_key": "상장사합병때시가대신공정가액반영",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "상장사 합병때 '시가' 대신 '공정가액' 반영",
+      "story": "capital-market-act-merger-reform",
+      "event_group": "capital-market-act-merger-reform",
+      "kind": "new_fact",
+      "summary": "상장사 합병가액 산정 시 공정가액 반영 의무화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/028/0002834873?sid=101",
+      "title_key": "베어허그펀드에정책자금투입검토시장개입우려",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "[단독] ‘베어허그 펀드’에 정책자금 투입 검토…시장 개입 우려",
+      "story": "bear-hug-fund-policy",
+      "event_group": "bear-hug-fund-policy",
+      "kind": "new_fact",
+      "summary": "정부, 저평가 해소 위해 정책자금 투입 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004179620?sid=101",
+      "title_key": "ai산업에매년10조이상공급망분리완화등금융규제재설계",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "AI 산업에 매년 10조 이상 공급 망분리 완화 등 금융규제 재설계",
+      "story": "fsc-financial-ai-policy",
+      "event_group": "fsc-financial-ai-policy",
+      "kind": "new_fact",
+      "summary": "금융위, AI 산업 10조 공급 및 망분리 완화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009320866?sid=101",
+      "title_key": "벤처천억기업1000개돌파이소영2027년연기금벤처투자확대",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "벤처천억기업 1000개 돌파…이소영 \"2027년 연기금 벤처투자 확대\"",
+      "story": "venture-policy-request-2027",
+      "event_group": "venture-policy-request-2027",
+      "kind": "new_fact",
+      "summary": "벤처업계, 연기금 투자 확대 및 규제 혁신 요구"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005850442?sid=101",
+      "title_key": "etf폭풍성장에부작용도공모펀드활성화필요",
+      "sent_at": "2026-12-02T07:42:14.796553+09:00",
+      "title_preview": "\"ETF '폭풍성장'에 부작용도…공모펀드 활성화 필요\"",
+      "story": "etf-public-fund-symposium",
+      "event_group": "etf-public-fund-symposium",
+      "kind": "new_fact",
+      "summary": "ETF 쏠림 대응 위해 공모펀드 활성화 논의"
     }
   ]
 }
