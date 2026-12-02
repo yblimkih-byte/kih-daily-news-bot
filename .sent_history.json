@@ -1479,6 +1479,96 @@
       "event_group": "etf-public-fund-symposium",
       "kind": "new_fact",
       "summary": "ETF 쏠림 대응 위해 공모펀드 활성화 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/648/0000053185?sid=101",
+      "title_key": "증안펀드증액바통넘겨받은증권사들선뜻손못드는이유",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "증안펀드 증액 바통 넘겨받은 증권사들…선뜻 손 못 드는 이유",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "kis-ssf-contribution-amount",
+      "kind": "new_fact",
+      "summary": "한투증권, 증안펀드에 4000억 원 규모 출자 약정"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225",
+      "title_key": "eb상환우려에도엘앤에프cb투자자들셈법은",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "[더벨]EB 상환 우려에도…엘앤에프 CB 투자자들 셈법은",
+      "story": "kis-lnf-cb-investment",
+      "event_group": "kis-lnf-cb-deal",
+      "kind": "new_fact",
+      "summary": "한투증권, 엘앤에프 3000억 원 규모 CB 조달 추진"
+    },
+    {
+      "url_key": "https://joongangenews.com/news/articleView.html?idxno=568051",
+      "title_key": "토스뱅크새사외이사에강형덕중기중앙회본부장강승수연임",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "토스뱅크, 새 사외이사에 강형덕 중기중앙회 본부장…강승수 연임",
+      "story": "toss-bank-shareholders-2026",
+      "event_group": "kic-toss-bank-stake",
+      "kind": "new_fact",
+      "summary": "한투캐피탈, 토스뱅크 지분 7.29% 보유 주요 주주"
+    },
+    {
+      "url_key": "https://sentv.co.kr/article/view/sentv202612020034",
+      "title_key": "박태동im증권대표사람살리는금융릴레이캠페인참여",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "박태동 iM증권 대표, '사람 살리는 금융' 릴레이 캠페인 참여",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": ""
+    },
+    {
+      "url_key": "https://sentv.co.kr/article/view/sentv202612020002",
+      "title_key": "국민성장펀드블라인드펀드72조결성이달부터투자본격화",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "국민성장펀드 블라인드펀드 7.2조 결성…이달부터 투자 본격화",
+      "story": "national-growth-fund-support-2026",
+      "event_group": "kip-ngf-fund-closing",
+      "kind": "new_fact",
+      "summary": "한투파트너스, 5800억 규모 국민성장펀드 결성 완료"
+    },
+    {
+      "url_key": "https://newsian.co.kr/news/articleView.html?idxno=102447",
+      "title_key": "국내금융사해외법인10년새508증가중국비중1위서4위로밀려",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "국내 금융사 해외법인 10년 새 50.8% 증가…중국 비중 1위서 4위로 밀려",
+      "story": "kis-overseas-expansion-2026",
+      "event_group": "kis-overseas-subsidiary-growth",
+      "kind": "new_fact",
+      "summary": "한투증권, 해외법인 3곳 증설하며 글로벌 영토 확장"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447542",
+      "title_key": "의무공개매수501주허점드러나일반주주소외",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "[다올證 매각] 의무공개매수 '50%+1주' 허점 드러나…일반주주 소외",
+      "story": "capital-market-act-tender-offer",
+      "event_group": "tender-offer-regulation-loophole",
+      "kind": "new_fact",
+      "summary": "자본시장법 개정안, 의무공개매수 허점 지적"
+    },
+    {
+      "url_key": "https://thetracker.co.kr/View.aspx?No=4336742",
+      "title_key": "한양증권pf확장이끈민은기재림교회투자금",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "[1000억과 '주선자' 中] 한양증권 PF 확장 이끈 민은기…재림교회 투자금...",
+      "story": "fss-hanyang-securities-pf-inspection",
+      "event_group": "fss-hanyang-pf-inspection",
+      "kind": "new_fact",
+      "summary": "금감원, 한양증권 PF 부문 검사 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/050/0000114048?sid=101",
+      "title_key": "회원사가뽑았는데당국눈치황성엽금투협회장에뿔난여의도",
+      "sent_at": "2026-12-02T09:12:51.298262+09:00",
+      "title_preview": "“회원사가 뽑았는데 당국 눈치?”…황성엽 금투협회장에 뿔난 여의도",
+      "story": "kofia-chairman-conflict",
+      "event_group": "kofia-member-dissatisfaction",
+      "kind": "new_fact",
+      "summary": "금투협, 회원사 권익 대변 미흡으로 불만 고조"
     }
   ]
 }
