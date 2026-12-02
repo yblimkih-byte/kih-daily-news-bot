@@ -1599,6 +1599,236 @@
       "event_group": "kosdaq-etf-market-share",
       "kind": "analysis",
       "summary": "코스닥 종목의 ETF 편입 비중 상승에 따른 수급 개선 기대 분석"
+    },
+    {
+      "url_key": "https://kukinews.com/article/view/kuk202612020205",
+      "title_key": "삼성화재위탁업체해킹고객18명휴대전화번호유출",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "삼성화재 위탁업체 해킹…고객 18명 휴대전화번호 유출",
+      "story": "kisb-data-leak-issue",
+      "event_group": "kisb-data-leak-issue",
+      "kind": "new_fact",
+      "summary": "한투저축은행 등 금융사 해킹 피해 추가 확인"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026120219272173331",
+      "title_key": "양해만한국금융지주전무한투밸류운용대표내정7년만에운",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[단독]양해만 한국금융지주 전무, 한투밸류운용 대표 내정…7년만에 운...",
+      "story": "kivam-ceo-appointment",
+      "event_group": "kivam-ceo-appointment",
+      "kind": "new_fact",
+      "summary": "한투밸류운용 신임 대표에 양해만 전무 내정"
+    },
+    {
+      "url_key": "https://vegannews.co.kr/news/article.html?no=415317",
+      "title_key": "한국금융지주무보증사채2500억원발행추진",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[종목 브리핑] 한국금융지주, 무보증사채 2500억원 발행 추진",
+      "story": "kih-bond-issuance-nov",
+      "event_group": "kih-bond-issuance-nov",
+      "kind": "new_fact",
+      "summary": "한국금융지주, 2500억 규모 사채 발행 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/648/0000053213?sid=101",
+      "title_key": "증안펀드출자부담커지는증권사건전성유동성규제따져보니",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "증안펀드 출자 부담 커지는 증권사…건전성·유동성 규제 따져보니",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "stock-stabilization-fund-2026",
+      "kind": "analysis",
+      "summary": "증안펀드 재가동에 따른 증권사 출자 부담 분석"
+    },
+    {
+      "url_key": "https://yakup.com/news/index.html?cat=12&mode=view&nid=336078",
+      "title_key": "핀테라퓨틱스빅파마와cns공동연구가능성논의27년",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[바이오유럽] 핀테라퓨틱스 “빅파마와 CNS 공동연구 가능성 논의…27년...",
+      "story": "kis-ipo-pin-therapeutics",
+      "event_group": "kis-ipo-pin-therapeutics",
+      "kind": "new_fact",
+      "summary": "한투증권, 핀테라퓨틱스 코스닥 상장 주관"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/024/0000110050?sid=101",
+      "title_key": "1년새레드오션된발행어음무슨일",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "1년 새 레드오션 된 ‘발행어음’…무슨 일?",
+      "story": "kis-issuance-bill-risk",
+      "event_group": "kis-issuance-bill-risk",
+      "kind": "analysis",
+      "summary": "발행어음 시장 경쟁 심화에 따른 리스크 분석"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004688699?sid=101",
+      "title_key": "17년만에민간출신거래소이사장나오나",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "17년 만에…민간 출신 거래소 이사장 나오나",
+      "story": "krx-chairman-candidates",
+      "event_group": "krx-chairman-candidates",
+      "kind": "new_fact",
+      "summary": "거래소 차기 이사장 후보에 한투 부회장 거론"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000094187?sid=101",
+      "title_key": "nh투자증권구ncr170증자빼면기준선겨우넘어",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[두 개의 NCR] NH투자증권 구 NCR 170%…증자 빼면 기준선 겨우 넘어",
+      "story": "kis-ncr-analysis",
+      "event_group": "kis-ncr-analysis",
+      "kind": "analysis",
+      "summary": "한투증권 등 대형사 구 NCR 하위권 기록"
+    },
+    {
+      "url_key": "https://vegannews.co.kr/news/article.html?no=415372",
+      "title_key": "메지온3일국내기관투자자대상기업설명회",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "메지온, 3일 국내 기관투자자 대상 기업설명회",
+      "story": "kis-ndr-mezzion",
+      "event_group": "kis-ndr-mezzion",
+      "kind": "new_fact",
+      "summary": "한투증권, 메지온 국내 기관 대상 NDR 주관"
+    },
+    {
+      "url_key": "https://businesspost.co.kr/BP?command=article_view&num=453534",
+      "title_key": "유진투자증권다올투자증권인수로금융사업넓힌다유창수증권체급",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "유진투자증권 다올투자증권 인수로 금융사업 넓힌다, 유창수 증권 체급...",
+      "story": "kis-capital-expansion-trend",
+      "event_group": "kis-capital-expansion-trend",
+      "kind": "analysis",
+      "summary": "한투증권 등 대형사 유상증자 통한 자본 확충"
+    },
+    {
+      "url_key": "https://cbci.co.kr/news/articleView.html?idxno=632675",
+      "title_key": "hlb진양곤회장등특별관계자보유비율1001996주식담보대출",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "HLB, 진양곤 회장 등 특별관계자 보유비율 10.01%→9.96%…주식담보대출...",
+      "story": "kis-hlb-stock-loan",
+      "event_group": "kis-hlb-stock-loan",
+      "kind": "new_fact",
+      "summary": "한투증권, HLB 진양곤 회장 주담대 계약 연장"
+    },
+    {
+      "url_key": "https://pinpointnews.co.kr/news/articleView.html?idxno=510625",
+      "title_key": "교보sbi저축은행김문석ceo브랜드평판1위다올저축은행김정수상",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "교보SBI저축은행 김문석, CEO 브랜드평판 1위…다올저축은행 김정수 상...",
+      "story": "kisb-ceo-reputation",
+      "event_group": "kisb-ceo-reputation",
+      "kind": "new_fact",
+      "summary": "저축은행 CEO 브랜드평판 전찬우 대표 8위"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004688687?sid=101",
+      "title_key": "ipo회수막힌pef사모대출로눈돌린다",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "IPO 회수 막힌 PEF, 사모대출로 눈 돌린다 [시그널]",
+      "story": "kipe-hybrid-fund-launch",
+      "event_group": "kipe-hybrid-fund-launch",
+      "kind": "new_fact",
+      "summary": "한투PE, 3000억 규모 하이브리드 펀드 결성"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261203500007",
+      "title_key": "11월신규etf1위는nh아문디ai기판일주일새2149",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "11월 신규 ETF, 1위는 NH아문디 AI 기판…일주일 새 21.49%↑",
+      "story": "kim-ace-etf-performance",
+      "event_group": "kim-ace-etf-performance",
+      "kind": "new_fact",
+      "summary": "ACE 글로벌메모리반도체 ETF 수익률 상위권"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005851169?sid=101",
+      "title_key": "버추얼아이돌데뷔전70억원쏠린이유k팝전문성기술력다갖췄",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "'버추얼 아이돌' 데뷔 전 70억원 쏠린 이유…K팝 전문성·기술력 다 갖췄...",
+      "story": "kip-virtual-idol-investment",
+      "event_group": "kip-virtual-idol-investment",
+      "kind": "new_fact",
+      "summary": "한투파트너스, 버추얼 아이돌 스타트업 투자"
+    },
+    {
+      "url_key": "https://4th.kr/news/articleView.html?idxno=2123234",
+      "title_key": "ai가노후자금굴리는시대은행권퇴직연금자산관리경쟁",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "AI가 노후자금 굴리는 시대…은행권 퇴직연금 자산관리 경쟁",
+      "story": "kim-retirement-pension-ra",
+      "event_group": "kim-retirement-pension-ra",
+      "kind": "new_fact",
+      "summary": "한투운용, 퇴직연금 로보어드바이저 제휴 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/374/0000547296?sid=101",
+      "title_key": "1시간영상도쇼츠로뚝딱제작부터업로드까지한번에ai영상제",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "\"1시간 영상도 쇼츠로 뚝딱\"…제작부터 업로드까지 한 번에, AI 영상 제...",
+      "story": "kia-media-x-challenge",
+      "event_group": "kia-media-x-challenge",
+      "kind": "new_fact",
+      "summary": "한투AC, AI 스타트업 발굴 콘테스트 시상"
+    },
+    {
+      "url_key": "https://asiatime.co.kr/article/20261202500389",
+      "title_key": "im증권박태동대표사람살리는금융릴레이동참",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "iM증권 박태동 대표, '사람 살리는 금융' 릴레이 동참",
+      "story": "kire-anti-illegal-finance",
+      "event_group": "kire-anti-illegal-finance",
+      "kind": "new_fact",
+      "summary": "한투리얼에셋운용, 불법사금융 근절 캠페인 참여"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000094191?sid=101",
+      "title_key": "10년보관민원파일외부방치재위탁사각",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[삼성증권 해킹 리포트] '10년 보관' 민원파일 외부 방치…'재위탁' 사각...",
+      "story": "fss-hacking-inspection-2026",
+      "event_group": "fss-hacking-samsung-report",
+      "kind": "new_fact",
+      "summary": "금감원, 삼성증권 해킹 관련 민원파일 방치 적발"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004180055?sid=102",
+      "title_key": "선관위특검선거물품업체대표3명구속영장청구外",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[법조브리핑] 선관위 특검, 선거물품 업체 대표 3명 구속영장 청구 外",
+      "story": "central-group-bond-fraud",
+      "event_group": "central-group-fraud-transfer",
+      "kind": "new_fact",
+      "summary": "검찰, 중앙그룹 회사채 부정거래 사건 중수청 이송"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/469/0000969201?sid=102",
+      "title_key": "카카오김범수의시세조종행위입증못하고리니언시에만기",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "[단독] 카카오 김범수의 시세조종 행위 입증 못 하고 '리니언시'에만 기...",
+      "story": "kakao-sm-manipulation-trial",
+      "event_group": "kakao-sm-trial-leniency",
+      "kind": "new_fact",
+      "summary": "법원, 카카오 시세조종 사건 리니언시 적정성 심리"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000094183?sid=101",
+      "title_key": "차기하나은행장강성묵하나금융포스트함영주구도재편",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "차기 하나은행장 강성묵…하나금융 '포스트 함영주' 구도 재편",
+      "story": "hana-bank-ceo-change",
+      "event_group": "hana-bank-ceo-kang",
+      "kind": "new_fact",
+      "summary": "차기 하나은행장에 강성묵 하나금융 부회장 발탁"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005361132?sid=101",
+      "title_key": "임원지분매입공시규정위반의심사례줄이어금융당국방관이유",
+      "sent_at": "2026-12-03T07:42:35.472903+09:00",
+      "title_preview": "임원 지분 매입 공시 규정 위반 의심 사례 줄이어…금융당국 방관 이유...",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": ""
     }
   ]
 }
