@@ -1709,6 +1709,176 @@
       "event_group": "motae-fund-policy-forum-analysis",
       "kind": "analysis",
       "summary": "모태펀드 역할 확대 및 전략기술 투자 방향 논의"
+    },
+    {
+      "url_key": "https://pinpointnews.co.kr/news/articleView.html?idxno=510781",
+      "title_key": "유안타증권담합비용에거래대금감소까지증권주4분기실적글쎄",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "유안타증권 \"담합 비용에 거래대금 감소까지…증권주 4분기 실적 글쎄?...",
+      "story": "kis-4q-earnings-risk",
+      "event_group": "kis-4q-earnings-risk-analysis",
+      "kind": "analysis",
+      "summary": "담합 비용 반영에 따른 4분기 실적 우려"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026120311090396898",
+      "title_key": "운용사업재편속도내는한투배재규거취에쏠린눈",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "운용사업 재편 속도 내는 한투…배재규 거취에 쏠린 눈",
+      "story": "kih-restructuring-2026",
+      "event_group": "kih-restructuring-analysis",
+      "kind": "analysis",
+      "summary": "운용사 재편 및 배재규 대표 거취 주목"
+    },
+    {
+      "url_key": "https://the-stock.kr/news/articleView.html?idxno=33995",
+      "title_key": "만기차입금417억에증설까지유동성관리시험대",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "[피지티 IPO] 만기 차입금 417억에 증설까지…유동성 관리 시험대",
+      "story": "kis-ipo-pgt",
+      "event_group": "kis-ipo-pgt-liquidity",
+      "kind": "analysis",
+      "summary": "IPO 앞둔 피지티 유동성 관리 현황 분석"
+    },
+    {
+      "url_key": "https://impacton.net/news/articleView.html?idxno=30967",
+      "title_key": "11월4주차국내esg핫클립",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "11월 4주차 국내 ESG 핫클립",
+      "story": "kis-esg-security-board",
+      "event_group": "kis-esg-security-board",
+      "kind": "analysis",
+      "summary": "이사회 내 보안 전문성 강화 필요성 제기"
+    },
+    {
+      "url_key": "https://incheonilbo.com/news/articleView.html?idxno=1338496",
+      "title_key": "구리동구릉역세권도심복합개발운영위한국투자부동산신탁과mou사",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "구리 동구릉역세권 도심복합개발 운영위, 한국투자부동산신탁과 MOU…사...",
+      "story": "kire-guri-mou",
+      "event_group": "kire-guri-mou-2026",
+      "kind": "new_fact",
+      "summary": "구리 동구릉역세권 도심복합개발 MOU 체결"
+    },
+    {
+      "url_key": "https://platum.kr/archives/300070",
+      "title_key": "플랜엑스실리콘밸리vc등서프리a투자유치반도체유리기판3d계",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "플랜엑스, 실리콘밸리 VC 등서 프리A 투자 유치…반도체 유리기판 3D 계...",
+      "story": "kia-planx-investment",
+      "event_group": "kia-planx-investment-2026",
+      "kind": "new_fact",
+      "summary": "반도체 유리기판 기업 플랜엑스 투자 참여"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005361420?sid=101",
+      "title_key": "변동성장세속연금투자전략은한투운용ace美대표지수etf주목",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "변동성 장세 속 연금 투자 전략은…한투운용 \"ACE 美 대표지수 ETF 주목...",
+      "story": "kim-ace-etf-pension",
+      "event_group": "kim-ace-etf-pension-strategy",
+      "kind": "new_fact",
+      "summary": "변동성 장세 대응 ACE 미국 지수 ETF 추천"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612010902274220108479",
+      "title_key": "신규etf리뷰ace미국aitop6plus한투운용mangos정조준",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "[더벨][신규 ETF 리뷰 | ACE 미국AI TOP6 Plus] 한투운용, 'MANGOS' 정조준...",
+      "story": "kim-ace-ai-etf",
+      "event_group": "kim-ace-ai-etf-review",
+      "kind": "analysis",
+      "summary": "ACE 미국AI TOP6 Plus ETF 특징 분석"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005361443?sid=101",
+      "title_key": "내년회사채캡티브영업금지기업증권사연초발행시장촉각",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "내년 회사채 ‘캡티브 영업’ 금지…기업·증권사 연초 발행시장 촉각",
+      "story": "kis-bond-underwriting-regulation",
+      "event_group": "fss-bond-captive-ban-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 증권사 회사채 캡티브 영업 금지 제도 개선 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005450117?sid=101",
+      "title_key": "nh키움코스콤토큰증권맞손사모mmf부터첫발행",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "NH·키움·코스콤, 토큰증권 '맞손'…사모MMF부터 첫 발행",
+      "story": "digital-asset-basic-law-2026",
+      "event_group": "sto-nh-kiu-koscom-mou",
+      "kind": "new_fact",
+      "summary": "NH·키움증권, 코스콤과 사모 MMF 토큰증권 발행 협력"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003492860?sid=101",
+      "title_key": "중기부벤처스튜디오전용펀드만든다팁스추천제한은시범예외",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "중기부, 벤처스튜디오 전용펀드 만든다…'팁스' 추천 제한은 시범 예외...",
+      "story": "venture-studio-activation-policy",
+      "event_group": "mss-venture-studio-policy",
+      "kind": "new_fact",
+      "summary": "중기부, 벤처스튜디오 전용 펀드 조성 및 규제 완화 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014361211?sid=101",
+      "title_key": "헐값몰수vs위헌단언못해국회서불붙은거래소대주주지분",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "\"헐값 몰수\" vs \"위헌 단언 못해\"…국회서 불붙은 '거래소 대주주 지분 ...",
+      "story": "digital-asset-basic-law-2026",
+      "event_group": "krx-shareholder-limit-debate",
+      "kind": "analysis",
+      "summary": "국회, 거래소 대주주 지분 규제 및 디지털자산법 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009324493?sid=101",
+      "title_key": "한신평금리재상승에금융사건전성부담중소형증권사취약",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "한신평 \"금리 재상승에 금융사 건전성 부담…중소형 증권사 취약\"",
+      "story": "financial-sector-credit-outlook",
+      "event_group": "kis-credit-outlook-2026",
+      "kind": "new_fact",
+      "summary": "한신평, 금리 재상승 시 중소형 증권사 건전성 저하 우려"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/050/0000114107?sid=101",
+      "title_key": "와이앤아처개정벤처투자표준계약서적용합리적투자계약확산추",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "와이앤아처, 개정 벤처투자 표준계약서 적용…합리적 투자계약 확산 추...",
+      "story": "vc-standard-contract-reform",
+      "event_group": "ynarcher-standard-contract-apply",
+      "kind": "new_fact",
+      "summary": "와이앤아처, 개정 벤처투자 표준계약서 신규 펀드에 적용"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005361395?sid=101",
+      "title_key": "공실넘쳐나던곳인데부동산큰손들수천억씩쏟아붓는이유",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "공실 넘쳐나던 곳인데…부동산 큰손들 수천억씩 쏟아붓는 이유",
+      "story": "logistics-center-investment-trend",
+      "event_group": "logistics-center-investment-2026",
+      "kind": "new_fact",
+      "summary": "부동산 운용사, 수도권 우량 물류센터 선별 매입 확대"
+    },
+    {
+      "url_key": "https://the-biz.co.kr/news/articleView.html?idxno=732710",
+      "title_key": "매각협상1년넘긴상상인저축은행본업회복늦어지나",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "매각 협상 1년 넘긴 상상인저축은행… 본업 회복 늦어지나",
+      "story": "sangsangin-sale-failure",
+      "event_group": "sangsangin-sale-delay-analysis",
+      "kind": "analysis",
+      "summary": "상상인저축은행, 매각 협상 지연에 따른 건전성 관리 과제"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/056/0012306165?sid=100",
+      "title_key": "최은석국민의힘원내수석대변인매년사과할지당내의",
+      "sent_at": "2026-12-03T13:31:52.624454+09:00",
+      "title_preview": "[전격시사] 최은석 국민의힘 원내수석대변인 - “매년 사과할지 당내 의...",
+      "story": "etf-regulation-limit-issue",
+      "event_group": "ppp-etf-policy-mention",
+      "kind": "analysis",
+      "summary": "여당, 단일 종목 레버리지 ETF 등 자본시장 신뢰 구축 강조"
     }
   ]
 }
