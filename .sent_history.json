@@ -1,116 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447351",
-      "title_key": "웰컴저축3분기순익1위ok한투순익90이상날아가",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "웰컴저축 3분기 순익 1위…OK·한투 순익 90% 이상 날아가",
-      "story": "savings-bank-3q-earnings-2026",
-      "event_group": "kisb-3q-earnings-drop",
-      "kind": "new_fact",
-      "summary": "3분기 순이익 급감... 유가증권 관련 이익 감소"
-    },
-    {
-      "url_key": "https://etoday.co.kr/news/view/2655014",
-      "title_key": "한투운용글로벌전략산업투자손익차등형공모펀드출시",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "한투운용, 글로벌 전략산업 투자 손익차등형 공모펀드 출시",
-      "story": "kim-global-strategic-fund-launch",
-      "event_group": "kim-global-strategic-fund",
-      "kind": "new_fact",
-      "summary": "7대 전략산업 투자 손익차등형 공모펀드 출시"
-    },
-    {
-      "url_key": "https://ajunews.com/view/20261201081833741",
-      "title_key": "캐피털사에빗장푸는금융위중소렌터카생존비상",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "[경제일보] 캐피털사에 빗장 푸는 금융위…중소 렌터카 '생존 비상'",
-      "story": "capital-rental-limit-expansion",
-      "event_group": "capital-rental-limit-conflict",
-      "kind": "new_fact",
-      "summary": "캐피탈사 렌털 한도 확대에 중소업체 반발"
-    },
-    {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447326",
-      "title_key": "내년대출안늘려도rwa12조급증금융지주cet1동반하락위기",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "내년 대출 안 늘려도 RWA 12조 급증…금융지주 CET1 동반 하락 위기",
-      "story": "bank-capital-ratio-3q2026",
-      "event_group": "financial-holding-rwa-capital-risk",
-      "kind": "new_fact",
-      "summary": "내년 RWA 12조 급증에 지주 자본관리 비상"
-    },
-    {
-      "url_key": "https://newspim.com/news/view/20261201000231",
-      "title_key": "서기원국민은행장후보세대교체는나이아닌생각과행동ai시대선",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "서기원 국민은행장 후보 \"세대교체는 나이 아닌 생각과 행동…AI 시대 선...",
-      "story": "kb-bank-ceo-change",
-      "event_group": "kb-ceo-interview-regulation",
-      "kind": "new_fact",
-      "summary": "서기원 국민은행장 후보, 가계대출 규제 대응"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/015/0005360266?sid=101",
-      "title_key": "서울창조경제혁신센터제20회slounge개최지역기술기업세컨더리",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "서울창조경제혁신센터, 제20회 'S.Lounge' 개최…지역 기술기업 세컨더리...",
-      "story": "venture-capital-regulation-easing",
-      "event_group": "secondary-market-policy-support",
-      "kind": "new_fact",
-      "summary": "중기부 구주 매입 인정 및 세컨더리 활성화"
-    },
-    {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447330",
-      "title_key": "kb금융내주10일께계열사대표인사세대교체속신구조화찾는다",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다",
-      "story": "fsc-fss-personnel-2026",
-      "event_group": "kb-financial-personnel-fss-link",
-      "kind": "new_fact",
-      "summary": "KB금융 계열사 인사 및 당국 인사 변수"
-    },
-    {
-      "url_key": "https://the-today.com/news/articleView.html?idxno=94344",
-      "title_key": "현대차증권매수추천한날매도숨긴이해관계1부",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "현대차증권, 매수 추천한 날 매도…숨긴 이해관계(1부)",
-      "story": "analyst-illegal-trading-2026",
-      "event_group": "securities-illegal-trading-issue",
-      "kind": "new_fact",
-      "summary": "현대차증권, 매수 추천 당일 매도 논란"
-    },
-    {
-      "url_key": "https://ziksir.com/news/articleView.html?idxno=155251",
-      "title_key": "대통령말믿고주식샀다월세산다주가반토막에집살돈말랐다",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "\"대통령 말 믿고 주식 샀다 월세 산다\"…주가 반토막에 집 살 돈 말랐다",
-      "story": "etf-regulation-limit-issue",
-      "event_group": "etf-policy-guarantee-dispute",
-      "kind": "new_fact",
-      "summary": "고위험 ETF 정책 보증 논란 및 규제 제언"
-    },
-    {
-      "url_key": "https://news.dealsitetv.com/articles/179312",
-      "title_key": "현대카드독점건재신용과체크교집합변수",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "[애플페이 지각변동] 현대카드 독점 건재?…신용과 체크 '교집합' 변수",
-      "story": "pg-association-establishment",
-      "event_group": "apple-pay-check-card-regulation",
-      "kind": "new_fact",
-      "summary": "애플페이 체크카드 도입 및 여전법 규제"
-    },
-    {
-      "url_key": "https://globale.co.kr/news/articleView.html?idxno=41951",
-      "title_key": "비트코인11월24대폭락4년5개월만에최대월간낙폭이유는",
-      "sent_at": "2026-12-01T09:11:40.954337+09:00",
-      "title_preview": "비트코인 11월 24%대 폭락, 4년 5개월 만에 최대 월간 낙폭···이유는?",
-      "story": "digital-asset-market-volatility",
-      "event_group": "bitcoin-monthly-drop-nov2026",
-      "kind": "new_fact",
-      "summary": "비트코인 11월 24% 폭락 및 ETF 자금 이탈"
-    },
-    {
       "url_key": "https://n.news.naver.com/mnews/article/011/0004688001?sid=102",
       "title_key": "lg엔솔북미넘어세계최대中ess공략현지공급망본격화",
       "sent_at": "2026-12-01T13:32:40.884851+09:00",
@@ -1789,6 +1679,106 @@
       "event_group": "china-banking-crisis-2026",
       "kind": "new_fact",
       "summary": "중국 농촌 지역 부실 은행 650곳 폐쇄 확인"
+    },
+    {
+      "url_key": "https://the-stock.kr/news/articleView.html?idxno=34002",
+      "title_key": "이노보마더스제약수요예측냉랭완주불투명",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "이노보·마더스제약, 수요예측 '냉랭'…완주 불투명",
+      "story": "kis-ipo-innovo",
+      "event_group": "kis-ipo-innovo-fail",
+      "kind": "new_fact",
+      "summary": "이노보테라퓨틱스 IPO 수요예측 부진"
+    },
+    {
+      "url_key": "https://srtimes.kr/news/articleView.html?idxno=218315",
+      "title_key": "교보생명금융지주전환리스크진단④자본부담커진교보생명종투",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "[교보생명 금융지주 전환 리스크 진단④] 자본부담 커진 교보생명, '종투...",
+      "story": "kis-kyobo-sec-rcps",
+      "event_group": "kis-kyobo-sec-rcps",
+      "kind": "new_fact",
+      "summary": "교보증권 1000억 규모 RCPS 증자 참여"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448018",
+      "title_key": "증권사별예탁금cma금리차최대070p채권북손익도영향",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "증권사별 예탁금 CMA 금리차 최대 0.70%P…채권북 손익도 영향",
+      "story": "kis-cma-rate-compare",
+      "event_group": "kis-cma-rate-compare",
+      "kind": "new_fact",
+      "summary": "주요 증권사 CMA 금리 비교 및 현황"
+    },
+    {
+      "url_key": "https://thefairnews.co.kr/news/articleView.html?idxno=96499",
+      "title_key": "24시간미국주식거래시대대응한국투자증권나스닥토탈뷰주간",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "24시간 미국주식 거래 시대 대응…한국투자증권, '나스닥 토탈뷰' 주간...",
+      "story": "kis-overseas-expansion-2026",
+      "event_group": "kis-nasdaq-totalview-day",
+      "kind": "new_fact",
+      "summary": "미국주식 나스닥 토탈뷰 서비스 주간 확대"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448022",
+      "title_key": "kb증권한투k파워3펀드pbs전량수주728억규모",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "KB증권, 한투 'K-파워 3' 펀드 PBS 전량 수주…728억 규모",
+      "story": "kis-kpower3-pbs-kb",
+      "event_group": "kis-kpower3-pbs-kb",
+      "kind": "new_fact",
+      "summary": "K-파워 3호 펀드 PBS 전량 수주"
+    },
+    {
+      "url_key": "https://esgeconomy.com/news/articleView.html?idxno=17643",
+      "title_key": "기후부한국형녹색채권지침서개정내년부터시행",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "[정책브리핑] 기후부, 한국형 녹색채권 지침서 개정...내년부터 시행",
+      "story": "green-bond-guideline-2026",
+      "event_group": "green-bond-guideline-revision",
+      "kind": "new_fact",
+      "summary": "한국형 녹색채권 지침 개정, 내년부터 시행"
+    },
+    {
+      "url_key": "https://raonnews.com/news/article.html?no=63331",
+      "title_key": "총급여7천만원초과상호금융세율연내59내",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "[숫자로 읽는 금융 ⑬] 총급여 7천만원 초과 상호금융 세율, 연내 5.9%·내...",
+      "story": "mutual-finance-tax-reform-2026",
+      "event_group": "mutual-finance-tax-deposit",
+      "kind": "new_fact",
+      "summary": "상호금융 예탁금 세율 인상 및 보호 한도"
+    },
+    {
+      "url_key": "https://intn.co.kr/news/articleView.html?idxno=3000704",
+      "title_key": "인적분할에따른감소된주식의취득금액계산방법",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "[자본거래 사례분석] 인적분할에 따른 감소된 주식의 취득금액 계산방법...",
+      "story": "merger-price-reform-2026",
+      "event_group": "merger-price-calc-method",
+      "kind": "new_fact",
+      "summary": "인적분할 시 주식 취득가액 산정 방법 분석"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174095",
+      "title_key": "vc협회역대최대펀드결성자축코스닥회수활성화내년과제로",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "VC협회, 역대 최대 펀드 결성 자축…코스닥·회수 활성화 내년 과제로",
+      "story": "vc-association-policy-2026",
+      "event_group": "vc-association-policy-request",
+      "kind": "new_fact",
+      "summary": "VC협회, 코스닥 및 회수 시장 활성화 요구"
+    },
+    {
+      "url_key": "https://gokorea.kr/news/articleView.html?idxno=887820",
+      "title_key": "전면해제도일괄규제도답아니다",
+      "sent_at": "2026-12-04T09:13:06.266688+09:00",
+      "title_preview": "[상호금융 PF 규제의 역설③] '전면 해제'도 '일괄 규제'도 답 아니다…...",
+      "story": "pf-regulation-history-2026",
+      "event_group": "mutual-pf-regulation-history",
+      "kind": "analysis",
+      "summary": "상호금융 PF 규제 역사와 부실 정리 과제"
     }
   ]
 }
