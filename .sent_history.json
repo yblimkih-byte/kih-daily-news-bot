@@ -849,6 +849,196 @@
       "event_group": "regional-growth-fund-investment",
       "kind": "new_fact",
       "summary": "전남·광주 1천억 규모 지역 성장펀드 투자"
+    },
+    {
+      "url_key": "https://g-enews.com/view.php?ud=202612070814188217923c501012_1",
+      "title_key": "kb금융한국금융지주심텍한국캐피탈ls일렉트",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "[개장 전 주요 공시] KB금융·한국금융지주·심텍·한국캐피탈·LS일렉트...",
+      "story": "kis-capital-expansion-trend",
+      "event_group": "kis-perpetual-bond-repayment",
+      "kind": "new_fact",
+      "summary": "5000억 신종자본증권 발행, CP 상환 투입"
+    },
+    {
+      "url_key": "https://sateconomy.co.kr/news/view/1065621186157345",
+      "title_key": "산업은행kdb생명팔아도1328억지급보증남나구상권도후순위",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "산업은행, KDB생명 팔아도 1328억 지급보증 남나…구상권도 후순위",
+      "story": "kih-kdb-life-exit",
+      "event_group": "kih-kdb-life-guarantee",
+      "kind": "new_fact",
+      "summary": "KDB생명 매각 종료 후 1328억 지급보증 잔존"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174116",
+      "title_key": "엔키화이트햇코스닥상장이나인페이제",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "[IPO 캘린더] [12월 7~11일] 엔키화이트햇 코스닥 상장…이나인페이·제...",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": "엔키화이트햇·피지티 등 12월 IPO 주관 본격화"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448243",
+      "title_key": "지난주증권사cp전단채11조7천840억원발행금주만기6조2천193억",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "지난주 증권사 CP·전단채 11조7천840억원 발행…금주 만기 6조2천193억",
+      "story": "kis-cp-issuance-stats",
+      "event_group": "kis-cp-issuance-weekly",
+      "kind": "new_fact",
+      "summary": "지난주 CP·전단채 3.6조 발행, 업계 1위"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/050/0000114212?sid=101",
+      "title_key": "거래소품고경쟁사와동맹금융권토큰증권大戰전예진의마켓인",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "거래소 품고 경쟁사와 동맹…금융권 '토큰증권 大戰'[전예진의 마켓 인...",
+      "story": "kis-sto-infrastructure-2026",
+      "event_group": "kis-crypto-exchange-investment",
+      "kind": "new_fact",
+      "summary": "코인원·OKX벤처스 지분 확보로 STO 선점"
+    },
+    {
+      "url_key": "https://newspost.kr/news/articleView.html?idxno=228144",
+      "title_key": "nhkb삼성證aa증권사신용도안정속개별사격차",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "NH·KB·삼성證, AA+…증권사 신용도 안정 속 개별사 격차",
+      "story": "kis-credit-rating-2027",
+      "event_group": "kis-credit-rating-aa",
+      "kind": "new_fact",
+      "summary": "나이스신평, 한투증권 신용등급 AA 유지"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004690038?sid=101",
+      "title_key": "자본시장대전환위유진의다올證인수코리아디스카운트사례",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "자본시장 대전환위 “유진의 다올證 인수, 코리아 디스카운트 사례”",
+      "story": "capital-market-reform-2026",
+      "event_group": "zdae-criticism-yujin-daol",
+      "kind": "new_fact",
+      "summary": "자대위, 유진의 다올증권 인수 방식 비판"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448249",
+      "title_key": "금융위금융정책국장누가될까손주형유력속김동환유영준거취변",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "금융위 금융정책국장 누가될까…손주형 유력 속 김동환·유영준 거취 변...",
+      "story": "fsc-personnel-2026",
+      "event_group": "fsc-personnel-candidates-2026",
+      "kind": "new_fact",
+      "summary": "금융위 차기 금융정책국장 인선 유력 후보군"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448233",
+      "title_key": "한국벤처투자대표출자심의회복귀한다배제이후3년만",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "한국벤처투자 대표, 출자심의회 복귀한다…배제 이후 3년만",
+      "story": "kvic-personnel-2026",
+      "event_group": "kvic-ceo-return-committee",
+      "kind": "new_fact",
+      "summary": "한국벤처투자 대표, 3년 만에 출자심의회 복귀"
+    },
+    {
+      "url_key": "https://asiatoday.co.kr/kn/view.php?key=20261207010002350",
+      "title_key": "미증시하루23시간거래시대한국등아시아증시와연동성커지나",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "미 증시, 하루 23시간 거래 시대…한국 등 아시아 증시와 연동성 커지나",
+      "story": "us-stock-trading-hours",
+      "event_group": "us-stock-23h-trading-start",
+      "kind": "new_fact",
+      "summary": "미국 주식 23시간 거래 시대 내년 1월 개막"
+    },
+    {
+      "url_key": "https://econovill.com/news/articleView.html?idxno=759772",
+      "title_key": "연준추가긴축경계감코스피프리마켓반등에도변동성주목",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "연준 추가 긴축 경계감…코스피, 프리마켓 반등에도 변동성 주목",
+      "story": "stock-stabilization-fund-2026",
+      "event_group": "stock-stabilization-fund-expansion-review",
+      "kind": "analysis",
+      "summary": "금융당국, 증안펀드 규모 확대 방안 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/648/0000053317?sid=101",
+      "title_key": "예금대출공식바뀌었다기업대출정기예금쏠림숙제로",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "'예금·대출 공식 바뀌었다' 기업대출·정기예금 쏠림…숙제로",
+      "story": "bank-loan-deposit-trend",
+      "event_group": "bank-loan-deposit-shift-trend",
+      "kind": "new_fact",
+      "summary": "가계대출 규제에 기업대출·정기예금 쏠림 심화"
+    },
+    {
+      "url_key": "https://straightnews.co.kr/news/articleView.html?idxno=317061",
+      "title_key": "gpu후발주자서npu시장선점노린다안도걸ai반도체육성법발의",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "GPU 후발주자서 NPU 시장 선점 노린다...안도걸, AI반도체 육성법 발의",
+      "story": "ai-semiconductor-act",
+      "event_group": "ai-semiconductor-vc-support-act",
+      "kind": "new_fact",
+      "summary": "안도걸 의원, AI반도체 육성 및 VC 지원법 발의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004013839?sid=101",
+      "title_key": "코람코등리츠자전거래논란에주가급락주주들피해호소",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "코람코 등 리츠 ‘자전거래’ 논란에 주가 급락, 주주들 피해 호소",
+      "story": "reits-self-dealing-issue",
+      "event_group": "reits-self-dealing-controversy",
+      "kind": "new_fact",
+      "summary": "코람코 등 리츠 자전거래 논란에 주가 급락"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005852676?sid=101",
+      "title_key": "한화운용시큐리타이즈와미국내토큰화상품유통협력mou체결",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "한화운용, 시큐리타이즈와 미국내 토큰화 상품 유통 협력 MOU 체결",
+      "story": "sto-asset-management-trend",
+      "event_group": "hanwha-securitize-tokenization-mou",
+      "kind": "new_fact",
+      "summary": "한화운용, 美 시큐리타이즈와 토큰화 MOU"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/005/0001889615?sid=101",
+      "title_key": "홀로배채운은행이자이익48조사회적책임요구커진다",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "홀로 배채운 은행? 이자이익 48조, 사회적 책임 요구 커진다",
+      "story": "bank-social-responsibility",
+      "event_group": "bank-interest-profit-social-responsibility",
+      "kind": "analysis",
+      "summary": "은행권 이자이익 48조에 사회적 책임 요구"
+    },
+    {
+      "url_key": "https://g-enews.com/view.php?ud=202612070906329642153ddfb15a_1",
+      "title_key": "kb증권발행어음활용해기업성장단계별모험자본공급",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "KB증권 \"발행어음 활용해 기업 성장 단계별 모험자본 공급\"",
+      "story": "kb-venture-fund-2026",
+      "event_group": "kb-securities-venture-capital-supply",
+      "kind": "new_fact",
+      "summary": "KB증권, 발행어음 활용 모험자본 공급 확대"
+    },
+    {
+      "url_key": "https://news.inochong.org/detail.php?number=6723&thread=14",
+      "title_key": "임직원기업인수와종업원지주제의가능성과과제",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "임직원 기업인수와 종업원지주제의 가능성과 과제",
+      "story": "trust-act-reform-2026",
+      "event_group": "employee-buyout-trust-reg",
+      "kind": "new_fact",
+      "summary": "임직원 기업인수 위한 신탁 규제 정합성 논의"
+    },
+    {
+      "url_key": "https://coinreaders.com/276456",
+      "title_key": "피델리티니어프로토콜nearetf신청알트코인시장영토확장",
+      "sent_at": "2026-12-07T09:12:39.940836+09:00",
+      "title_preview": "피델리티, 니어 프로토콜(NEAR) ETF 신청...알트코인 시장 영토 확장",
+      "story": "crypto-etf-trend",
+      "event_group": "fidelity-near-etf-application",
+      "kind": "new_fact",
+      "summary": "피델리티, 니어 프로토콜 ETF 출시 신청"
     }
   ]
 }
