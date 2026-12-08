@@ -879,6 +879,146 @@
       "event_group": "bithumb",
       "kind": "new_fact",
       "summary": "가상자산 거래소의 투자일임 유사 서비스 규제 사각지대 논란"
+    },
+    {
+      "url_key": "https://youthdaily.co.kr/news/article.html?no=230887",
+      "title_key": "투자수익은줄고조달비용은늘고저축은행들수익구조개선이",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "투자수익은 '줄고', 조달비용은 '늘고'...저축은행들, 수익구조 개선 \"이...",
+      "story": "kisb-q3-earnings-2026",
+      "event_group": "kisb-earnings-structure-2026",
+      "kind": "analysis",
+      "summary": "증시 조정에 투자손익 급감하며 수익구조 악화"
+    },
+    {
+      "url_key": "https://datanews.co.kr/news/article.html?no=148041",
+      "title_key": "한국투자증권토큰증권1단계허용대상상품발행추진",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "한국투자증권, 토큰증권 1단계 허용 대상 상품 발행 추진",
+      "story": "kis-sto-infrastructure-2026",
+      "event_group": "kis-sto-product-plan",
+      "kind": "new_fact",
+      "summary": "내년 STO 1단계 허용 전 유형 상품 발행 추진"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612071323032320103722",
+      "title_key": "미국향인버터단가대폭개선4분기흑자전환",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "[더벨][데스틴파워 IPO] 미국향 인버터 단가 대폭 개선…4분기 흑자 전환...",
+      "story": "kis-ipo-calendar-dec",
+      "event_group": "kis-ipo-destin-power",
+      "kind": "new_fact",
+      "summary": "데스틴파워 IPO 주관, 이달 코스닥 상장 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009331830?sid=101",
+      "title_key": "레인보우손잡은현대로템3000억베팅한ligda로봇개맞대결",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "레인보우 손잡은 현대로템, 3000억 베팅한 LIG D&A…'로봇개' 맞대결",
+      "story": "kipe-ghost-robotics-investment",
+      "event_group": "kipe-ghost-robotics-deal",
+      "kind": "new_fact",
+      "summary": "LIG와 공동 설립한 LNGR 통해 고스트로보틱스 인수"
+    },
+    {
+      "url_key": "https://joongangenews.com/news/articleView.html?idxno=569535",
+      "title_key": "신영증권내년회사채순발행전환가능성",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "신영증권 \"내년 회사채 순발행 전환 가능성\"",
+      "story": "kis-cp-issuance-stats",
+      "event_group": "kis-bond-issuance-success",
+      "kind": "analysis",
+      "summary": "수요예측 흥행으로 회사채 발행 규모 확대"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2657964",
+      "title_key": "대신증권합병가액산정에자산수익가치반영저평가기업주목",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "대신증권 \"합병가액 산정에 자산·수익가치 반영…저평가 기업 주목\"",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "merger-price-rule-change",
+      "kind": "new_fact",
+      "summary": "합병가액 시가 산정 의무 폐지 시행령 적용"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005853216?sid=101",
+      "title_key": "의무공개매수대주주1주일반주주1주자본시장위주장맞나해외는",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "의무공개매수 '대주주 1주=일반주주 1주' 자본시장위 주장 맞나…해외는...",
+      "story": "mandatory-tender-offer-reform",
+      "event_group": "mto-one-share-one-vote",
+      "kind": "new_fact",
+      "summary": "의무공개매수제 '1주=1주' 가치 논의 확산"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000094404?sid=101",
+      "title_key": "마이다스대체투자블라인드펀드릴레이출격10조목표본궤도",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "마이다스, 대체투자 블라인드펀드 '릴레이 출격'…10조 목표 본궤도",
+      "story": "pf-capital-ratio-regulation",
+      "event_group": "pf-capital-ratio-relief",
+      "kind": "new_fact",
+      "summary": "주거 사업장 PF 자기자본비율 규제 유예"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016485455?sid=101",
+      "title_key": "렌터카업계장기렌터카증세안철회해야업체줄폐업우려",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "렌터카업계 \"장기렌터카 증세안 철회해야…업체 줄폐업 우려\"",
+      "story": "rent-a-car-tax-reform",
+      "event_group": "rent-a-car-tax-hike",
+      "kind": "new_fact",
+      "summary": "장기렌터카 지방세 인상안에 업계 반발"
+    },
+    {
+      "url_key": "https://news.mtn.co.kr/article/2026120710383637682",
+      "title_key": "k콘텐츠예산순증액72가펀드제작넘어투자생태계키운다엔터코",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "K콘텐츠 예산 순증액 72%가 펀드…제작 넘어 투자 생태계 키운다 [엔터코...",
+      "story": "k-content-fund-budget-2026",
+      "event_group": "k-content-fund-2026",
+      "kind": "new_fact",
+      "summary": "K콘텐츠 펀드 예산 증액 및 투자 활성화"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174184",
+      "title_key": "금융사ma책임엑시트없다",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "[기자수첩] 금융사 M&A 책임 엑시트 없다",
+      "story": "savings-bank-ma-exit-policy",
+      "event_group": "ma-exit-responsibility",
+      "kind": "new_fact",
+      "summary": "금융사 M&A 부실 책임 엑시트 방지 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004014055?sid=105",
+      "title_key": "메가딜0건연말앞두고식은스타트업투자시장ai투자도쏠림",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "‘메가딜’ 0건, 연말 앞두고 식은 스타트업 투자 시장...AI 투자도 쏠림...",
+      "story": "startup-investment-market-trend",
+      "event_group": "ai-startup-investment-bias",
+      "kind": "analysis",
+      "summary": "국내 AI 벤처 투자 상위 기업 쏠림 심화"
+    },
+    {
+      "url_key": "https://thepowernews.co.kr/view.php?ud=202612071403391078de3f0aa1be_7",
+      "title_key": "배임죄로처벌해도주주에겐돌아오는돈",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "[코리아 프리미엄의 조건②] 배임죄로 처벌해도 주주에겐 돌아오는 돈 ...",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "dual-law-regulation-cost",
+      "kind": "analysis",
+      "summary": "상법·자본시장법 이원화에 따른 규제 비용"
+    },
+    {
+      "url_key": "https://gukjenews.com/news/articleView.html?idxno=3775132",
+      "title_key": "인천tp대학펀드2호투자프로그램운영",
+      "sent_at": "2026-12-08T09:12:19.048385+09:00",
+      "title_preview": "인천TP, 대학펀드 2호 투자 프로그램 운영",
+      "story": "regional-venture-fund-incheon",
+      "event_group": "incheon-university-fund-2",
+      "kind": "new_fact",
+      "summary": "인천시, 대학·VC 결합 2호 펀드 운영"
     }
   ]
 }
