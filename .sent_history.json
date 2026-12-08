@@ -1339,6 +1339,176 @@
       "event_group": "efta-reform-failure",
       "kind": "new_fact",
       "summary": "해킹 과징금 강화 전금법 개정안 정무위 처리 불발"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003164018?sid=101",
+      "title_key": "8만6000명털린한투저축은행앱2주째먹통재개시점도",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[단독] 8만6000명 털린 한투저축은행, 앱 2주째 ‘먹통’…재개 시점도...",
+      "story": "kisb-security-incident-2026",
+      "event_group": "kisb-app-service-suspension",
+      "kind": "new_fact",
+      "summary": "해킹 사고 여파로 모바일 앱 2주째 중단"
+    },
+    {
+      "url_key": "https://biztribune.co.kr/news/articleView.html?idxno=363989",
+      "title_key": "현대건설옛힐튼호텔개발사업금융자문료의혹에압수수색",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[이슈+] 현대건설, 옛 힐튼호텔 개발사업 금융자문료 의혹에 압수수색",
+      "story": "kis-hilton-project-loan",
+      "event_group": "kis-hilton-project-search-impact",
+      "kind": "new_fact",
+      "summary": "참여한 힐튼 부지 대출 관련 압수수색"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226626",
+      "title_key": "①운용수익률뚝마진율뒷걸음",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[발행어음 점검] ①운용수익률 뚝, 마진율 뒷걸음",
+      "story": "kis-issuance-draft-profitability",
+      "event_group": "kis-issuance-draft-margin-drop",
+      "kind": "new_fact",
+      "summary": "발행어음 마진율 0.59%p 하락하며 악화"
+    },
+    {
+      "url_key": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612081401019860433",
+      "title_key": "티메프방지법시행임박10조pg정산자금시장주목",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "‘티메프 방지법’ 시행 임박…10조 PG 정산자금 시장 주목",
+      "story": "kis-pg-settlement-mgmt",
+      "event_group": "kis-pg-settlement-mgmt",
+      "kind": "new_fact",
+      "summary": "티메프 방지법 관련 PG 정산자금 관리 수행"
+    },
+    {
+      "url_key": "https://fetv.co.kr/news/articleView.html?idxno=315009",
+      "title_key": "한투증권지주지원자본확충실탄확보공격투자태세",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "한투증권, 지주 지원 '자본확충'…실탄 확보 '공격 투자 태세'",
+      "story": "kis-capital-expansion-2026",
+      "event_group": "kis-500bn-capital-support",
+      "kind": "new_fact",
+      "summary": "지주로부터 5000억 자금 수혈 및 투자 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/123/0002395725?sid=101",
+      "title_key": "한투증권토큰증권시장선점나서정형비정형상품동시추진",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "한투증권, 토큰증권 시장 선점 나서…정형·비정형 상품 동시 추진",
+      "story": "kis-sto-infrastructure-2026",
+      "event_group": "kis-sto-all-types-prep",
+      "kind": "new_fact",
+      "summary": "내년 2월 STO 전 유형 상품 발행 추진"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2658017",
+      "title_key": "72조실탄확보한pef내년중견기업ma노린다",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "7.2조 실탄 확보한 PEF…내년 중견기업 M&A 노린다",
+      "story": "kip-investment-fund-2026",
+      "event_group": "kip-580bn-investment-dry-powder",
+      "kind": "new_fact",
+      "summary": "5800억 규모 투자 실탄 확보 및 M&A 공략"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612071440236360105530",
+      "title_key": "ai로기업분석하는vc출자자보고엔수작",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[더벨][VC ERP 리스크 점검] AI로 기업 분석하는 VC…출자자 보고엔 수작...",
+      "story": "kip-ai-kfi-system",
+      "event_group": "kip-ai-kfi-erp",
+      "kind": "new_fact",
+      "summary": "자체 AI '키파이' 활용해 기업 분석 효율화"
+    },
+    {
+      "url_key": "https://seoulfn.com/news/articleView.html?idxno=645272",
+      "title_key": "연말채권etf만기잇따라운용사재투자수요확보나서",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "연말 채권 ETF 만기 잇따라···운용사, 재투자 수요 확보 나서",
+      "story": "kim-ace-etf-aum-growth",
+      "event_group": "kim-ace-bond-etf-aum",
+      "kind": "new_fact",
+      "summary": "회사채 액티브 ETF 순자산 상장 후 64% 급증"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612041548567880105523",
+      "title_key": "조건형종합금융본부장복귀운용",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[더벨][하우스 분석 | 한국투자증권] 조건형 종합금융본부장 복귀, 운용...",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-personnel-jo-return",
+      "kind": "new_fact",
+      "summary": "조건형 본부장 복귀로 발행어음 운용 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003164142?sid=101",
+      "title_key": "남용수한투운용본부장ai투자2막돈버는기업에주목해야진",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "남용수 한투운용 본부장 “AI 투자 2막, 돈 버는 기업에 주목해야” [진...",
+      "story": "kim-ai-investment-strategy",
+      "event_group": "kim-nam-interview-ai",
+      "kind": "new_fact",
+      "summary": "AI 투자 2막, 수익성 기반 옥석 가리기 강조"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003768394?sid=101",
+      "title_key": "nhn데이터센터뚫은해커페이코606만명개인정보털어",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "NHN 데이터센터 뚫은 해커, 페이코 606만명 개인정보 털어",
+      "story": "financial-security-incident-2026",
+      "event_group": "nhn-payco-hacking-2026",
+      "kind": "new_fact",
+      "summary": "NHN페이코 606만명 정보 유출, 금감원 점검"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/081/0003707111?sid=101",
+      "title_key": "금융사해킹과징금매출3개정안처리불발",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "금융사 해킹 과징금 ‘매출 3%’ 개정안 처리 불발",
+      "story": "digital-asset-basic-law-2026",
+      "event_group": "hacking-fine-law-failure",
+      "kind": "new_fact",
+      "summary": "금융사 해킹 과징금 강화법 처리 불발"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004181652?sid=101",
+      "title_key": "국세청세무사시험부정행위세무냥이합격취소한강로경제브",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "국세청, 세무사 시험 부정행위 ‘세무냥이’ 합격 취소 [한강로 경제브...",
+      "story": "kis-sto-infrastructure-2026",
+      "event_group": "fractional-investment-law-delay",
+      "kind": "new_fact",
+      "summary": "조각투자 확대법 연내 입법 불투명"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003768313?sid=101",
+      "title_key": "501주의무공개매수제다시고치나그대로가나",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "‘50%+1주’ 의무공개매수제 다시 고치나, 그대로 가나",
+      "story": "mandatory-tender-offer-reform",
+      "event_group": "mandatory-tender-offer-debate",
+      "kind": "analysis",
+      "summary": "의무공개매수제 보완 논의 확산"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/215/0001275470?sid=101",
+      "title_key": "우리가1위etf단기수익률자랑못한다",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "[단독] \"우리가 1위\"…ETF 단기 수익률 자랑 못한다",
+      "story": "fss-etf-marketing-regulation",
+      "event_group": "fss-etf-marketing-regulation",
+      "kind": "new_fact",
+      "summary": "금감원, ETF 단기 수익률 광고 규제 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009334046?sid=101",
+      "title_key": "125조벤처투자외형성장ai에뭉칫돈초기기업엔한파2026년결",
+      "sent_at": "2026-12-09T07:42:30.060849+09:00",
+      "title_preview": "'12.5조' 벤처투자 외형 성장…AI에 뭉칫돈, 초기기업엔 한파 [2026년 결...",
+      "story": "vc-market-trend-2026",
+      "event_group": "vc-market-wrapup-2026",
+      "kind": "new_fact",
+      "summary": "2026년 벤처투자 12.5조원, 초기기업 위축"
     }
   ]
 }
