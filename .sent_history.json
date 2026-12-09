@@ -1,146 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://ppss.kr/news/articleView.html?idxno=325097",
-      "title_key": "국회금융사해킹과징금최대매출3추진esg공시디지털자산법",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "국회, 금융사 해킹 과징금 '최대 매출 3%' 추진…ESG 공시·디지털자산법...",
-      "story": "kisb-security-incident-2026",
-      "event_group": "kisb-data-leak-penalty",
-      "kind": "new_fact",
-      "summary": "한투저축은행, 개인정보 유출로 과징금 위기"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005773944?sid=101",
-      "title_key": "etf400조시대삼성은국내형미래에셋은해외형1위",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "ETF 400조시대 … 삼성은 국내형, 미래에셋은 해외형 1위",
-      "story": "kim-etf-market-share-2026",
-      "event_group": "kim-etf-ranking-drop",
-      "kind": "new_fact",
-      "summary": "한투운용, ETF 순자산 3위 KB에 내줘"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005451295?sid=101",
-      "title_key": "서울서100억빌려주면105억수도권저축은행속앓이",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "서울서 100억 빌려주면 105억?… 수도권 저축은행 속앓이",
-      "story": "savings-bank-liquidity-issue",
-      "event_group": "kisb-loan-deposit-ratio",
-      "kind": "new_fact",
-      "summary": "한투저축은행, 예대율 100% 육박해 건전성 우려"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005451339?sid=101",
-      "title_key": "상장기대주에뭉칫돈ai반도체로보틱스열기도지속",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "'상장 기대주'에 뭉칫돈…AI·반도체·로보틱스 열기도 지속",
-      "story": "kia-investment-activities-2026",
-      "event_group": "kia-inv-home-and-co",
-      "kind": "new_fact",
-      "summary": "한투AC, 홈앤코 시리즈A 투자 참여"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/081/0003706341?sid=101",
-      "title_key": "임광현李지시로주가누르기방지법독소조항삭제",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "임광현 “李 지시로 ‘주가 누르기 방지법’ 독소조항 삭제”",
-      "story": "capital-market-act-reform-2026",
-      "event_group": "capital-market-act-clause-removal",
-      "kind": "new_fact",
-      "summary": "국회, 주가 누르기 방지법 독소조항 삭제"
-    },
-    {
-      "url_key": "https://viva100.com/article/20261206500527",
-      "title_key": "증안펀드출자부담커진금융권당국규제완화검토",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "증안펀드 출자 부담 커진 금융권…당국, 규제 완화 검토",
-      "story": "stock-stabilization-fund-2026",
-      "event_group": "stock-stabilization-fund-reg-relief",
-      "kind": "new_fact",
-      "summary": "금융당국, 증안펀드 출자 규제 완화 검토"
-    },
-    {
-      "url_key": "https://etoday.co.kr/news/view/2657333",
-      "title_key": "예산끝낸與금융입법드라이브디지털자산법esg심사대",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "예산 끝낸 與, 금융입법 드라이브...디지털자산법·ESG 심사대",
-      "story": "digital-asset-basic-law-2026",
-      "event_group": "fsc-digital-asset-penalty-discussion",
-      "kind": "new_fact",
-      "summary": "국회, 해킹 금융사 과징금 등 금융법 심사"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006420916?sid=101",
-      "title_key": "금융권특별기여금15조원더걷혀예보료율낮춰야",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "금융권 특별기여금 15조원 더 걷혀...\"예보료율 낮춰야\"",
-      "story": "deposit-insurance-premium-reform",
-      "event_group": "deposit-insurance-rate-negotiation",
-      "kind": "new_fact",
-      "summary": "예보, 업권별 예보료율 인상 폭 논의 착수"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005451336?sid=100",
-      "title_key": "793조문대통령령등에규제위임코인법정부안또위헌성지적",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "79.3% 조문, 대통령령 등에 규제 위임…코인법 정부안 또 위헌성 지적",
-      "story": "digital-asset-basic-law-2026",
-      "event_group": "digital-asset-law-delegation-issue",
-      "kind": "new_fact",
-      "summary": "디지털자산법 정부안, 위헌성 및 위임 논란"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/014/0005614869?sid=101",
-      "title_key": "글로벌vc와k스타트업잇는다k벤처인베스트먼트커넥트개최",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "글로벌 VC와 K-스타트업 잇는다...'K-벤처 인베스트먼트 커넥트' 개최",
-      "story": "k-venture-investment-connect-2026",
-      "event_group": "k-venture-investment-connect-event",
-      "kind": "new_fact",
-      "summary": "중기부, 글로벌 VC 협력 투자 행사 개최"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/029/0003062984?sid=101",
-      "title_key": "새은행장3人3色첫일성내년금융트렌드는ai기업금융wm",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "새 은행장 ‘3人3色’ 첫 일성…내년 금융 트렌드는 ‘AI·기업금융·WM’",
-      "story": "financial-group-strategy-2027",
-      "event_group": "major-bank-ceo-2027-strategy",
-      "kind": "new_fact",
-      "summary": "은행권, 내년 전략으로 AI·기업금융 제시"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006420918?sid=101",
-      "title_key": "ai신흥거점떠오른중남미코트라韓기업시장진출지원",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "‘AI 신흥 거점’ 떠오른 중남미…코트라, 韓기업 시장 진출 지원",
-      "story": "korea-latam-trade-forum-2026",
-      "event_group": "korea-latam-ai-trade-forum",
-      "kind": "new_fact",
-      "summary": "코트라, 중남미 AI 시장 진출 지원 포럼 개최"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005773933?sid=101",
-      "title_key": "녹아내린금은동지금살타이밍",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "녹아내린 금은동 … 지금 살 타이밍?",
-      "story": "commodity-etf-market-trend",
-      "event_group": "commodity-etf-loss-trend",
-      "kind": "new_fact",
-      "summary": "원자재 가격 하락에 관련 ETF 수익률 악화"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/025/0003570417?sid=101",
-      "title_key": "비트코인추락의2막비트코인자산회사發재쇼크우려",
-      "sent_at": "2026-12-06T17:02:48.234162+09:00",
-      "title_preview": "비트코인 ‘추락의 2막’...비트코인 자산회사發 ‘재쇼크’ 우려",
-      "story": "crypto-market-volatility",
-      "event_group": "bitcoin-etf-outflow-shock",
-      "kind": "new_fact",
-      "summary": "비트코인 ETF 자금 이탈 및 가격 하락세"
-    },
-    {
       "url_key": "https://goodkyung.com/news/articleView.html?idxno=294226",
       "title_key": "유가증권순익3500억대박냈는데ok저축은행은자본줄고한투저축은",
       "sent_at": "2026-12-07T07:42:34.797443+09:00",
@@ -1949,6 +1809,186 @@
       "event_group": "vc-association-pension-fund-reaction",
       "kind": "analysis",
       "summary": "벤처기업협회, 연기금 벤처투자 확대 및 40조 시장 기대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/025/0003571474?sid=101",
+      "title_key": "죄다짠듯이수익률3증권사퇴직연금이수상하다",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "죄다 짠 듯이 수익률 3%…증권사 퇴직연금이 수상하다",
+      "story": "kis-pension-collusion-probe",
+      "event_group": "kis-pension-collusion-yields",
+      "kind": "new_fact",
+      "summary": "퇴직연금 수익률 담합 의혹 현장조사 실시"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004691281?sid=101",
+      "title_key": "일곱번매각무산된kdb생명ibk연금보험과합병검토",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "일곱 번 매각 무산된 KDB생명…IBK연금보험과 합병 검토",
+      "story": "kih-kdb-life-exit",
+      "event_group": "kih-kdb-life-merger-alt",
+      "kind": "new_fact",
+      "summary": "KDB생명-IBK연금보험 합병 검토 소식"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612081327380280101143",
+      "title_key": "신설ib4본부놓고커버리지교통",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[더벨][하우스 분석 | 한국투자증권] 신설 IB4본부 놓고 커버리지 교통...",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-ib4-division-reorg",
+      "kind": "new_fact",
+      "summary": "IB4본부 신설 등 IB 조직 확대 개편"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/09/2026120980081.html",
+      "title_key": "총체적난국증안펀드돈내는이도받는이도어수선한데",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[Invest]'총체적 난국' 증안펀드, 돈 내는 이도 받는 이도 어수선한데 '...",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": "증안펀드 약정액 2.4배 확대 방안 타진"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612081712530760105967",
+      "title_key": "ai데이터센터띄운이우성sgc부회장승진",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[더벨][2026 SGC 인사] 'AI 데이터센터' 띄운 이우성, SGC 부회장 승진…...",
+      "story": "kis-sgc-pef-datacentre",
+      "event_group": "kis-sgc-pef-datacentre",
+      "kind": "new_fact",
+      "summary": "SGC에너지와 AI 데이터센터 PEF 결성"
+    },
+    {
+      "url_key": "https://econovill.com/news/articleView.html?idxno=759675",
+      "title_key": "이코노믹리뷰제1343호표지한국투자금융지주asiasno1을향해",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[이코노믹리뷰 제1343호 표지] 한국투자금융지주, ASIA's No.1을 향해",
+      "story": "kih-asia-no1-vision",
+      "event_group": "kih-asia-no1-vision",
+      "kind": "new_fact",
+      "summary": "김남구 회장 'Why Not' 경영 철학 조명"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005616813?sid=101",
+      "title_key": "유진다올證합병시일반주주도제값받는다",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "유진·다올證 합병시 일반주주도 제값 받는다",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "capital-market-act-merger-price-start",
+      "kind": "new_fact",
+      "summary": "개정 자본시장법 시행으로 상장사 합병가액 산정 방식 변경"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004181997?sid=101",
+      "title_key": "개발지역1500억대탈세혐의국세청84명세무조사한강로경제브리",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "개발지역 1500억대 탈세 혐의…국세청, 84명 세무조사 [한강로 경제브리...",
+      "story": "fss-broker-internal-control",
+      "event_group": "fss-broker-pe-internal-control-standard",
+      "kind": "new_fact",
+      "summary": "금감원, 사모펀드 겸영 증권사 내부통제 강화 표준안 마련"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004181892?sid=101",
+      "title_key": "예보기금60조원화두던진김성식사장업권과협의해확정",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "예보기금 ‘60조원’ 화두 던진 김성식 사장…“업권과 협의해 확정”",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "kdic-fund-expansion-60tn",
+      "kind": "new_fact",
+      "summary": "예보 사장, 예보기금 60조 원 확대 및 기금체계 개편 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006422950?sid=100",
+      "title_key": "정기국회마지막본회의도파행민생법안임시회의로",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "정기국회 마지막 본회의도 파행…민생법안 임시회의로",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "savings-bank-special-account-delay",
+      "kind": "new_fact",
+      "summary": "국회 파행으로 저축은행 특별계정 연장 담은 예보법 처리 불발"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002734904?sid=101",
+      "title_key": "반도체수익성논란은계속기업신용도k자형양극화",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "“반도체 수익성 논란은 계속…기업 신용도 ‘K자형 양극화’”",
+      "story": "credit-rating-outlook-2027",
+      "event_group": "nice-credit-outlook-2027-neg",
+      "kind": "analysis",
+      "summary": "나신평, 내년 저축은행·부동산신탁 신용등급 부정적 전망 유지"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004691198?sid=101",
+      "title_key": "토큰증권두달뒤시행하는데조각투자넓힐입법해넘긴다",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "토큰증권 두 달 뒤 시행하는데…조각투자 넓힐 입법 해 넘긴다",
+      "story": "trust-act-reform-2026",
+      "event_group": "sto-legislation-delay-2026",
+      "kind": "new_fact",
+      "summary": "자본시장법 개정 지연으로 조각투자 수익증권 입법 해 넘겨"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/024/0000110203?sid=101",
+      "title_key": "단타는일상분산투자는착시ketf안녕한가요",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "단타는 일상, 분산 투자는 착시…K-ETF 안녕한가요? [스페셜리포트]",
+      "story": "fss-etf-lp-inspection",
+      "event_group": "fss-etf-lp-lending-management",
+      "kind": "new_fact",
+      "summary": "금감원, ETF LP 대차거래 분리 관리 및 현장검사 결과 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016489973?sid=101",
+      "title_key": "정부모두의창업연2만명으로실패창업자재도전문턱낮춰",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "정부, 모두의 창업 연 2만명으로…실패 창업자 재도전 문턱 낮춰",
+      "story": "vc-regulation-reform-2026",
+      "event_group": "gov-startup-support-expansion-2026",
+      "kind": "new_fact",
+      "summary": "정부, 창업 지원 범위 확대 및 1조 원 규모 재도전 펀드 조성"
+    },
+    {
+      "url_key": "https://startuptoday.co.kr/news/articleView.html?idxno=821438",
+      "title_key": "금융사각지대안전한가직접통제힘든유관기관비상등",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[줌업] 금융 '사각지대' 안전한가... 직접통제 힘든 유관기관 비상등",
+      "story": "financial-security-incident-2026",
+      "event_group": "fss-security-incident-response",
+      "kind": "analysis",
+      "summary": "금감원, 금융권 해킹 사고 잇따르자 유관기관 보안 점검 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003164649?sid=101",
+      "title_key": "2400억흔든대부업이중담보한발늦은방지책실효성물음표",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "2400억 흔든 대부업 이중담보…한 발 늦은 방지책 실효성 ‘물음표’",
+      "story": "capital-installment-finance-inspection",
+      "event_group": "double-collateral-risk-impact",
+      "kind": "analysis",
+      "summary": "대부업 이중담보 부실 여파로 2금융권 자금 공급 위축 우려"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006423066?sid=101",
+      "title_key": "돈이없는게아닌데연기금출자확대에속앓는운용사들",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "[마켓인]\"돈이 없는 게 아닌데\"…연기금 출자 확대에 속앓는 운용사들",
+      "story": "vc-market-trend-2026",
+      "event_group": "pef-exit-difficulty-analysis",
+      "kind": "analysis",
+      "summary": "정책자금 유입에도 PEF 엑시트 난항 및 공모가 하회 속앓이"
+    },
+    {
+      "url_key": "https://efnews.co.kr/news/articleView.html?idxno=134658",
+      "title_key": "자본시장대전환위국제자문단3명위촉자본시장개혁박차",
+      "sent_at": "2026-12-10T07:42:27.646420+09:00",
+      "title_preview": "자본시장대전환위, 국제자문단 3명 위촉 ... 자본시장 개혁 박차",
+      "story": "capital-market-reform-2026",
+      "event_group": "zadaewi-international-advisors-appoint",
+      "kind": "new_fact",
+      "summary": "자본시장대전환위, 글로벌 시각 반영할 국제자문단 3명 위촉"
     }
   ]
 }
