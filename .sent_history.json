@@ -1509,6 +1509,76 @@
       "event_group": "vc-market-wrapup-2026",
       "kind": "new_fact",
       "summary": "2026년 벤처투자 12.5조원, 초기기업 위축"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612061831140320108631",
+      "title_key": "한국증권글로벌사업기능별분산배치",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "[더벨][WM 풍향계] 한국증권, 글로벌사업…기능별 ‘분산 배치’",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-2027-org-restructuring",
+      "kind": "new_fact",
+      "summary": "글로벌사업본부 폐지 및 기능별 분산 배치"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612081542534600107493",
+      "title_key": "소바젠뇌전증신약국내투여기평재도전근거쌓기",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "[더벨]소바젠, 뇌전증 신약 국내 투여…기평 재도전 근거 쌓기",
+      "story": "kis-ipo-lead-manager-2026",
+      "event_group": "kis-soba-gen-ipo-lead",
+      "kind": "new_fact",
+      "summary": "소바젠 IPO 대표주관사 추가 선정"
+    },
+    {
+      "url_key": "https://ikld.kr/news/articleView.html?idxno=345579",
+      "title_key": "여의도신축복합공간조성더클라브60워크앤스테이여의도공급",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "여의도 신축 복합공간 조성 '더클라브60 워크앤 스테이 여의도' 공급",
+      "story": "kit-real-estate-project-2026",
+      "event_group": "kit-yeouido-project",
+      "kind": "new_fact",
+      "summary": "여의도 더클라브60 복합공간 시행 및 신탁"
+    },
+    {
+      "url_key": "https://dailyt.co.kr/newsView/dlt202612090003",
+      "title_key": "내년중기부예산18조2869억원확정소상공인예산27그런데폐",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "내년 중기부 예산 18조2869억원 확정…소상공인 예산 27%↑, 그런데 '폐...",
+      "story": "k-venture-investment-connect-2026",
+      "event_group": "mss-budget-2026-final",
+      "kind": "new_fact",
+      "summary": "내년 중기부 예산 확정, 모태펀드 1.1조 원 편성"
+    },
+    {
+      "url_key": "https://nongaek.com/news/articleView.html?idxno=97770",
+      "title_key": "생계비노후자금까지묶여하루하루가고통",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "[기자회견] \"생계비,노후자금까지 묶여 하루하루가 고통\"",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "private-settlement-legal",
+      "kind": "new_fact",
+      "summary": "자본시장법상 사적 화해 통한 손실보상 명시적 허용"
+    },
+    {
+      "url_key": "https://enewstoday.co.kr/news/articleView.html?idxno=2501964",
+      "title_key": "성큼다가온토큰증권조각투자흥행은물음표",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "성큼 다가온 토큰증권···조각투자 흥행은 '물음표'",
+      "story": "kis-sto-infrastructure-2026",
+      "event_group": "sto-law-implementation-feb",
+      "kind": "analysis",
+      "summary": "내년 2월 토큰증권 법적 근거 마련 및 시행 예정"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014371595?sid=101",
+      "title_key": "자본시장대전환위국제자문위원3명위촉글로벌투자자의견반영",
+      "sent_at": "2026-12-09T09:12:37.547893+09:00",
+      "title_preview": "자본시장대전환위, 국제자문위원 3명 위촉…글로벌 투자자 의견 반영",
+      "story": "capital-market-reform-2026",
+      "event_group": "capital-market-intl-advisors",
+      "kind": "new_fact",
+      "summary": "자본시장대전환위, 글로벌 시각 반영할 국제자문단 위촉"
     }
   ]
 }
