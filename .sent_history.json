@@ -1799,6 +1799,156 @@
       "event_group": "trust-act-reform-deliberation",
       "kind": "analysis",
       "summary": "국회, 유언대용신탁 등 신탁 재산 범위 확대 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/469/0000970446?sid=101",
+      "title_key": "퇴직연금수익률담합의혹증권사6곳에공정위현장조사",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "'퇴직연금 수익률 담합 의혹' 증권사 6곳에 공정위 현장조사",
+      "story": "kis-pension-collusion-probe",
+      "event_group": "kis-pension-collusion-probe",
+      "kind": "new_fact",
+      "summary": "공정위, 퇴직연금 수익률 담합 의혹 현장조사"
+    },
+    {
+      "url_key": "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120901865.html",
+      "title_key": "제주의2년텅빈424가구유령아파트반값폭락에도주인못찾아",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "제주의 2년 텅빈 424가구 유령아파트…반값 폭락에도 주인 못찾아",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": "제주 아파트 PF 대출 기한이익상실 위기"
+    },
+    {
+      "url_key": "https://newstomato.com/ReadNews.aspx?no=1323517",
+      "title_key": "단독한투증권글로벌사업부지주이관내년ima모험자본힘싣는다",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "(단독)한투증권, 글로벌사업부 지주 이관…내년 IMA·모험자본 힘싣는다",
+      "story": "kis-global-biz-transfer",
+      "event_group": "kis-global-biz-transfer",
+      "kind": "new_fact",
+      "summary": "글로벌사업부 지주 이관 및 IMA 사업 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004691131?sid=101",
+      "title_key": "kdb생명꼼수처리ibk연금보험과합병추진",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "KDB생명 ‘꼼수 처리’…IBK연금보험과 합병 추진",
+      "story": "kih-kdb-life-exit",
+      "event_group": "kih-kdb-life-exit-ibk",
+      "kind": "new_fact",
+      "summary": "KDB생명 매각 결렬 후 IBK 합병 추진 논란"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004691108?sid=101",
+      "title_key": "한국투자증권현대차dc형퇴직연금사업자로선정",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "한국투자증권, 현대차 DC형 퇴직연금 사업자로 선정",
+      "story": "kis-hyundai-pension-dc",
+      "event_group": "kis-hyundai-pension-dc",
+      "kind": "new_fact",
+      "summary": "현대차 DC형 퇴직연금 사업자 신규 선정"
+    },
+    {
+      "url_key": "https://thepowernews.co.kr/view.php?ud=202612091500344624de3f0aa1be_7",
+      "title_key": "주가만으로합병비율정하던시대끝났다중복상장기업일반주주보호",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "주가만으로 합병비율 정하던 시대 끝났다…중복상장 기업 일반주주 보호...",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "merger-fair-value-rule-start",
+      "kind": "new_fact",
+      "summary": "상장사 합병 시 시가 대신 공정가액 적용 제도 본격 시행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/417/0001167332?sid=101",
+      "title_key": "계좌비밀번호마저해킹금감원현장점검경찰내사착수",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "계좌 비밀번호마저 해킹…금감원 현장점검·경찰 내사 착수",
+      "story": "financial-security-incident-2026",
+      "event_group": "fss-hacking-inspection-start",
+      "kind": "new_fact",
+      "summary": "금감원, 증권사 해킹 사고 현장점검 및 경찰 내사 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/055/0001409253?sid=101",
+      "title_key": "금감원사모펀드운용증권사내부통제허점개선주문",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "금감원, 사모펀드 운용 증권사 '내부통제 허점' 개선 주문",
+      "story": "fss-broker-internal-control",
+      "event_group": "fss-private-fund-internal-control-manual",
+      "kind": "new_fact",
+      "summary": "금감원, 사모펀드 겸영 증권사 내부통제 표준안 배포"
+    },
+    {
+      "url_key": "https://hansbiz.co.kr/news/articleView.html?idxno=892214",
+      "title_key": "esg공시의무화법소위통과환경투자위축우려도",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "ESG 공시 의무화법 소위 통과…환경투자 위축 우려도",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "esg-disclosure-bill-passed-subcommittee",
+      "kind": "new_fact",
+      "summary": "ESG 공시 의무화 담은 자본시장법 개정안 정무위 통과"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/079/0004218634?sid=101",
+      "title_key": "예보기금3배로키우나위기수습기금매듭짓고새판",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "예보 기금 3배로 키우나…위기 수습 기금 매듭 짓고 '새판'",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "kdic-fund-expansion-plan",
+      "kind": "new_fact",
+      "summary": "예보 사장, 예보기금 60조 확대 및 예보료율 개편 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005854224?sid=100",
+      "title_key": "국회ai부정행위10년제한법안부터상정국힘은필버로대치",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "국회, 'AI 부정행위 10년 제한' 법안부터 상정…국힘은 필버로 대치",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "savings-bank-special-account-extension-bill",
+      "kind": "new_fact",
+      "summary": "국회, 저축은행 특별계정 1년 연장 담은 예보법 상정"
+    },
+    {
+      "url_key": "https://topdaily.kr/articles/113402",
+      "title_key": "법원헤리티지펀드운용사80책임판결판매사독박공식깨지나",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "법원, 헤리티지 펀드 '운용사 80% 책임' 판결…판매사 독박 공식 깨지나",
+      "story": "heritage-fund-court-ruling",
+      "event_group": "heritage-fund-manager-liability-ruling",
+      "kind": "new_fact",
+      "summary": "법원, 헤리티지 펀드 손실에 운용사 80% 배상 책임 판결"
+    },
+    {
+      "url_key": "https://newsfreezone.co.kr/news/articleView.html?idxno=723695",
+      "title_key": "이사회재편앞둔신한하나외국인독립이사3월주총안건오를까",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "이사회 재편 앞둔 신한·하나…'외국인 독립이사' 3월 주총 안건 오를까",
+      "story": "financial-group-governance-2026",
+      "event_group": "capital-group-foreign-director-demand",
+      "kind": "new_fact",
+      "summary": "캐피탈그룹, 국내 금융지주에 외국인 독립이사 선임 제안"
+    },
+    {
+      "url_key": "https://hansbiz.co.kr/news/articleView.html?idxno=892130",
+      "title_key": "etf분할병합제도추진저가상품거래효율높인다",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "[마켓H] ETF 분할·병합 제도 추진…저가 상품 거래 효율 높인다",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "etf-split-merge-bill-proposed",
+      "kind": "new_fact",
+      "summary": "국회, ETF·ETN 분할 및 병합 허용 자본시장법 개정 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002734733?sid=101",
+      "title_key": "벤처기업협회연기금벤처투자확대환영40조투자시대기대",
+      "sent_at": "2026-12-09T17:02:36.895844+09:00",
+      "title_preview": "벤처기업협회 “연기금 벤처투자 확대 환영…40조 투자시대 기대”",
+      "story": "k-venture-investment-connect-2026",
+      "event_group": "vc-association-pension-fund-reaction",
+      "kind": "analysis",
+      "summary": "벤처기업협회, 연기금 벤처투자 확대 및 40조 시장 기대"
     }
   ]
 }
