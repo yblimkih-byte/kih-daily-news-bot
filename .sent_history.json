@@ -2169,6 +2169,186 @@
       "event_group": "nuveen-2027-outlook",
       "kind": "analysis",
       "summary": "누빈자산운용, 내년 사모대출 및 전력 인프라 투자 강조"
+    },
+    {
+      "url_key": "https://pennmike.com/news/articleView.html?idxno=134082",
+      "title_key": "李대통령은금융약자보호주문했는데금감원부산울산지원은실직자",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "李 대통령은 금융약자 보호 주문했는데…금감원 부산울산지원은 실직자...",
+      "story": "kisb-debt-collection-complaint",
+      "event_group": "kisb-debt-collection-complaint",
+      "kind": "new_fact",
+      "summary": "대출 채권의 대부업체 매각 및 추심 관련 민원 발생"
+    },
+    {
+      "url_key": "https://the-stock.kr/news/articleView.html?idxno=34058",
+      "title_key": "떠날뻔한에이스김해광ipo구원투수로",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[격변의 한투 IPO] 떠날 뻔한 에이스 김해광, IPO 구원투수로",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-ipo-head-change",
+      "kind": "new_fact",
+      "summary": "IPO 수장에 김해광 상무 확정하며 조직 쇄신"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174435",
+      "title_key": "한투증권ib다시짜는김성환썼다지우는長考",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[In&Out] 한투증권 IB 다시 짜는 김성환…썼다 지우는 長考",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-ib-reorganization-2027",
+      "kind": "new_fact",
+      "summary": "김성환 사장, IB 조직 개편 및 인사 재편 고심"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/10/2026121080135.html",
+      "title_key": "시가합병막차탄sk이노3000억prs정리놓고물밑채비",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[Invest]시가합병 막차 탄 SK이노…'3000억 PRS' 정리 놓고 물밑 채비",
+      "story": "fss-prs-loan-classification",
+      "event_group": "kis-sk-innovation-advisory",
+      "kind": "analysis",
+      "summary": "SK이노베이션 합병 자문 및 PRS 정리 지원"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612090041495240104317",
+      "title_key": "나노약물개발에스엔바이오800억밸류로공모가시험대",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[더벨]'나노약물 개발' 에스엔바이오, 800억 밸류로 공모가 시험대",
+      "story": "kis-ipo-calendar-dec",
+      "event_group": "kis-ipo-sn-bio",
+      "kind": "new_fact",
+      "summary": "에스엔바이오 IPO 주관 및 상장 예심 준비"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174391",
+      "title_key": "한국투자증권pe담당신설방한철본부장영전",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "한국투자증권 PE담당 신설…방한철 본부장 영전",
+      "story": "kis-personnel-2027",
+      "event_group": "kis-pe-division-new",
+      "kind": "new_fact",
+      "summary": "PE담당 신설 및 방한철 본부장 영전으로 투자 강화"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226652",
+      "title_key": "빚투걷어내니증권사10곳중7곳역성장",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "빚투 걷어내니…증권사 10곳 중 7곳 역성장",
+      "story": "kis-trading-profit-drop",
+      "event_group": "kis-interest-profit-growth",
+      "kind": "analysis",
+      "summary": "운용자산 이자수익 증가로 순이자손익 방어 성공"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612081722595520103442",
+      "title_key": "삼성운용하위운용사재선정생략18곳확정",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[더벨][증안펀드 재가동] 삼성운용, 하위운용사 재선정 생략…18곳 확정",
+      "story": "kis-stock-stabilization-fund-add",
+      "event_group": "kim-stock-stabilization-sub",
+      "kind": "new_fact",
+      "summary": "증안펀드 재가동 시 하위운용사 지위 유지"
+    },
+    {
+      "url_key": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065562283310515",
+      "title_key": "나스닥23시간개막첫주성적표엇갈린서학개미수급과",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "[메가이슈] 나스닥 23시간 개막 첫주 성적표…엇갈린 서학개미 수급과 ...",
+      "story": "kis-nasdaq-trading-upgrade",
+      "event_group": "kis-nasdaq-trading-upgrade",
+      "kind": "new_fact",
+      "summary": "나스닥 23시간 거래 맞춰 SOR 기능 등 고도화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014377081?sid=101",
+      "title_key": "연말절세계좌쟁탈전불붙었다증권가isa연금유치총력",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "연말 '절세 계좌' 쟁탈전 불붙었다…증권가, ISA·연금 유치 총력",
+      "story": "kis-isa-pension-event",
+      "event_group": "kis-isa-pension-event",
+      "kind": "new_fact",
+      "summary": "연말 절세 계좌 유치 위해 특판 발행어음 제공"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005453897?sid=102",
+      "title_key": "머니투데이오프라인헤드라인11일",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "머니투데이 오프라인 헤드라인-11일",
+      "story": "elb-collusion-probe-2026",
+      "event_group": "elb-collusion-probe-2026",
+      "kind": "new_fact",
+      "summary": "ELB 담합 조사에 증권사 자금조달 비상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004182256?sid=101",
+      "title_key": "카드캐피털사귀책사유도고객에책임떠넘기기제동경제레이",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "카드·캐피털사 귀책 사유도 고객에 ‘책임 떠넘기기’ 제동 [경제 레이...",
+      "story": "credit-finance-unfair-terms-correction",
+      "event_group": "credit-finance-unfair-terms-correction",
+      "kind": "analysis",
+      "summary": "공정위, 카드·캐피탈사 불공정 약관 시정 요청"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003768926?sid=101",
+      "title_key": "기준금리인상에도은행가계대출지난달4조7000억증가",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가",
+      "story": "bok-household-debt-nov2026",
+      "event_group": "bok-household-debt-nov2026",
+      "kind": "analysis",
+      "summary": "은행 가계대출 증가 속 자산운용사 수신 감소"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004014701?sid=101",
+      "title_key": "가짜주식앱사기알고도못막는금융당국",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "‘가짜 주식앱 사기’ 알고도 못 막는 금융 당국",
+      "story": "fake-stock-app-scam-fss",
+      "event_group": "fake-stock-app-scam-fss",
+      "kind": "new_fact",
+      "summary": "금감원, 가짜 주식앱 사기 대응 한계 노출"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1734382",
+      "title_key": "내년한국성장률40전망반도체호황에고용온도차",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "\"내년 한국 성장률 4.0% 전망…반도체 호황에 '고용 온도차'\"",
+      "story": "amro-korea-report-2026",
+      "event_group": "amro-korea-report-2026",
+      "kind": "new_fact",
+      "summary": "AMRO, 한국 레버리지 ETF 규제 과도 평가"
+    },
+    {
+      "url_key": "https://finomy.com/news/articleView.html?idxno=269592",
+      "title_key": "저축은행4예금확산불구단기쏠림수익성부담가중",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "저축은행 4% 예금 확산 불구···단기 쏠림·수익성 부담 '가중'",
+      "story": "savings-bank-deposit-rate-war",
+      "event_group": "savings-bank-deposit-rate-war",
+      "kind": "new_fact",
+      "summary": "저축은행 연 4% 예금 확산에 수익성 부담"
+    },
+    {
+      "url_key": "https://newspim.com/news/view/20261210001102",
+      "title_key": "국민성장펀드출범1년외형성장넘어성과입증과제",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "국민성장펀드 출범 1년...외형 성장 넘어 '성과 입증' 과제",
+      "story": "kis-national-growth-fund-2026",
+      "event_group": "national-growth-fund-1year",
+      "kind": "analysis",
+      "summary": "국민성장펀드 출범 1년 성과 입증 과제"
+    },
+    {
+      "url_key": "https://jeonmin.co.kr/news/articleView.html?idxno=452099",
+      "title_key": "2차공공기관이전초읽기금융기관서울잔류설확산에전북도고심",
+      "sent_at": "2026-12-11T07:41:28.128293+09:00",
+      "title_preview": "2차 공공기관 이전 초읽기...금융기관 서울 잔류설 확산에 전북도 고심",
+      "story": "kvic-relocation-issue",
+      "event_group": "regional-financial-hub-jeonbuk",
+      "kind": "analysis",
+      "summary": "전북도, 예보·한국벤처투자 등 금융기관 유치 추진"
     }
   ]
 }
