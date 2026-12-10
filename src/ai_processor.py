@@ -184,15 +184,69 @@ def _format_sent_context(sent_context: list[dict] | None) -> str:
         "(예: 애널리스트의 실적 영향 추정, 사건 경과를 묶은 해설 기사).\n"
         "  - \"repeat\": 목록 속 사건의 이미 알려진 사실을 다시 전한 기사 (늦은 재보도, 주간 정리, 반응·인용문만 바꾼 기사).\n"
         "- 판단 근거는 제목과 description뿐이므로, 거기에 새 주체·새 결정·새 수치가 드러나지 않으면 new_fact로 판정하지 말 것.\n"
-        "- repeat 기사는 filtered 배열에서 제외하고, 그 idx를 skipped_repeat 배열에 넣을 것.\n\n"
+        "- repeat는 위 [최근 발송 목록]에 같은 사건의 기사가 실제로 있을 때만 쓸 것. "
+        "목록에서 대응하는 기사를 짚을 수 없으면 repeat가 아님 (새 사건이면 new_fact).\n"
+        "- repeat 기사는 filtered 배열에서 제외하고, 그 idx를 skipped_repeat 배열에 넣을 것.\n"
+        "- skipped_repeat에는 repeat로 판정한 기사만 넣을 것. 관련성 부족, 단순 홍보, 타사·무관 기사 등 "
+        "다른 이유로 제외한 기사는 skipped_repeat에 넣지 말고 어느 배열에도 넣지 말 것.\n\n"
     )
 
 
-def _log_skipped_repeat(result: dict, selected: list[dict], tag: str) -> None:
-    for idx in result.get("skipped_repeat") or []:
-        if isinstance(idx, int) and 0 <= idx < len(selected):
-            print(f"[INFO][novelty][{tag}] AI judged repeat (excluded): "
-                  f"'{(selected[idx].get('title') or '')[:45]}'", flush=True)
+# 반복 판정 검증용 제목 유사도 기준 (글자 2-gram 겹침 비율).
+# 12-10 수동 실행의 반복 판정 102건을 발송 이력과 대조해 정함: 실제 재보도는 대부분 0.5 이상,
+# 무관 기사는 대부분 0.3 미만. 경계 구간 기사는 '확인 필요'로 표시될 수 있음 (판정 자체는 바꾸지 않음).
+REPEAT_MATCH_MIN = 0.35
+
+
+def _title_bigrams(s: str) -> set:
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s or "")
+    s = re.sub(r"[^0-9A-Za-z가-힣]", "", s).lower()
+    return {s[i:i + 2] for i in range(len(s) - 1)}
+
+
+def _title_overlap(a: set, b: set) -> float:
+    return len(a & b) / min(len(a), len(b)) if a and b else 0.0
+
+
+def _best_sent_match(title: str, sent_context: list[dict] | None):
+    """발송 이력 중 제목(또는 요약)이 가장 비슷한 항목과 그 유사도."""
+    t = _title_bigrams(title)
+    best, best_e = 0.0, None
+    for e in sent_context or []:
+        s = max(_title_overlap(t, _title_bigrams(e.get("title_preview"))),
+                _title_overlap(t, _title_bigrams(e.get("summary"))))
+        if s > best:
+            best, best_e = s, e
+    return best, best_e
+
+
+def _log_skipped_repeat(result: dict, selected: list[dict], tag: str,
+                        sent_context: list[dict] | None = None) -> None:
+    """AI가 repeat로 제외한 기사를 발송 이력과 대조해 로그로 남김. 발송 여부에는 영향 없음."""
+    raw = result.get("skipped_repeat") if isinstance(result, dict) else None
+    idxs = []
+    for v in raw if isinstance(raw, list) else []:
+        if isinstance(v, dict):
+            v = v.get("idx")
+        if isinstance(v, str) and v.strip().isdigit():
+            v = int(v.strip())
+        if isinstance(v, int) and 0 <= v < len(selected) and v not in idxs:
+            idxs.append(v)
+    unverified = 0
+    for idx in idxs:
+        title = (selected[idx].get("title") or "")[:45]
+        score, e = _best_sent_match(selected[idx].get("title") or "", sent_context)
+        if e is not None and score >= REPEAT_MATCH_MIN:
+            ts = (e.get("sent_at") or "")[5:16].replace("T", " ")
+            print(f"[INFO][novelty][{tag}] AI judged repeat (excluded): '{title}' "
+                  f"≈ [{ts}] '{(e.get('title_preview') or '')[:40]}' (유사도 {score:.2f})", flush=True)
+        else:
+            unverified += 1
+            print(f"[WARN][novelty][{tag}] 확인 필요: repeat 판정이나 발송 이력에 유사 제목 없음 "
+                  f"(최고 유사도 {score:.2f}): '{title}'", flush=True)
+    if idxs:
+        print(f"[INFO][novelty][{tag}] AI repeat 판정 {len(idxs)}건 "
+              f"(이력 대조 확인 {len(idxs) - unverified}, 확인 필요 {unverified})", flush=True)
 
 
 def _apply_sent_policy(items: list[dict], sent_context: list[dict] | None, tag: str) -> list[dict]:
@@ -325,11 +379,19 @@ def _is_auth_error(exc: Exception) -> bool:
                                       "PERMISSION_DENIED", "API_KEY_INVALID"))
 
 
+# thinking_level을 지원하는 모델 계열. 2.5 이하는 thinking_budget 방식이라 설정하지 않음.
+THINKING_LEVEL_MODEL_PREFIXES = ("gemini-3", "gemini-4")
+
+
+def _uses_thinking_level(model: str) -> bool:
+    return model.startswith(THINKING_LEVEL_MODEL_PREFIXES)
+
+
 def _call_gemini_once(model: str, system_prompt: str, user_message: str) -> str:
     """Single Gemini API call. May raise."""
     client = _get_client()
     thinking = None
-    if model.startswith("gemini-3") and GEMINI_THINKING_LEVEL in ("minimal", "low", "medium", "high"):
+    if _uses_thinking_level(model) and GEMINI_THINKING_LEVEL in ("minimal", "low", "medium", "high"):
         thinking = types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL.upper())
     response = client.models.generate_content(
         model=model,
@@ -352,7 +414,7 @@ def _log_gemini_usage(model: str, response) -> None:
         cand = (response.candidates or [None])[0]
         finish = str(getattr(cand, "finish_reason", "") or "").split(".")[-1]
         um = response.usage_metadata
-        print(f"[INFO][gemini] model={model} thinking={GEMINI_THINKING_LEVEL if model.startswith('gemini-3') else '-'} "
+        print(f"[INFO][gemini] model={model} thinking={GEMINI_THINKING_LEVEL if _uses_thinking_level(model) else '-'} "
               f"finish={finish} tokens: prompt={getattr(um, 'prompt_token_count', None)} "
               f"thoughts={getattr(um, 'thoughts_token_count', None)} "
               f"output={getattr(um, 'candidates_token_count', None)}", flush=True)
@@ -489,7 +551,7 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
         '      "novelty": "new_fact | analysis | repeat"\n'
         "    }\n"
         "  ],\n"
-        '  "skipped_repeat": [repeat로 판정해 제외한 기사의 idx 정수 목록]\n'
+        '  "skipped_repeat": [최근 발송 목록 속 기사와 같은 사건이라 repeat로 판정해 제외한 기사의 idx 정수 목록. 다른 이유로 제외한 기사는 넣지 말 것]\n'
         "}\n\n"
         "main_company는 반드시 다음 11개 중 하나의 정확한 회사명으로 응답:\n"
         "- 한국투자금융지주\n"
@@ -616,7 +678,7 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
     if reclass_count:
         print(f"[INFO] Total reclassifications: {reclass_count}", flush=True)
 
-    _log_skipped_repeat(result, selected, "company")
+    _log_skipped_repeat(result, selected, "company", sent_context)
     enriched = _apply_sent_policy(enriched, sent_context, "company")
 
     n_naver_pre = sum(1 for it in enriched if it.get("is_naver"))
@@ -711,7 +773,7 @@ def process_sector_news(articles: list[dict], sent_context: list[dict] | None = 
         '      "novelty": "new_fact | analysis | repeat"\n'
         "    }\n"
         "  ],\n"
-        '  "skipped_repeat": [repeat로 판정해 제외한 기사의 idx 정수 목록]\n'
+        '  "skipped_repeat": [최근 발송 목록 속 기사와 같은 사건이라 repeat로 판정해 제외한 기사의 idx 정수 목록. 다른 이유로 제외한 기사는 넣지 말 것]\n'
         "}\n\n"
         "업권 뉴스는 정책·규제·시장 구조 변경 정보가 대부분이므로 감성(긍정/부정) 분류는 하지 않음. "
         "회사 입장에 따라 같은 정책이 기회일 수도 위협일 수도 있어 일률적 감성 부여가 부적절. "
@@ -809,7 +871,7 @@ def process_sector_news(articles: list[dict], sent_context: list[dict] | None = 
             "novelty": _norm_novelty(ai_item.get("novelty")),
         })
 
-    _log_skipped_repeat(result, selected, "sector")
+    _log_skipped_repeat(result, selected, "sector", sent_context)
     enriched = _apply_sent_policy(enriched, sent_context, "sector")  # 업권별 3건 제한 전에 적용
 
     # --- Event-group dedupe (방어적) ---
