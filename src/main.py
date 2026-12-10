@@ -381,11 +381,22 @@ def main():
     sent_ctx = load_recent_sent()
     print(f"[STEP 2] Sent context for AI: {len(sent_ctx)} recent item(s).", flush=True)
 
+    # 회사·업권 AI 단계는 서로 격리: 한쪽이 실패해도 다른 쪽은 발송하고,
+    # 실행 끝에 실패(exit 1)로 표시해 GitHub 실패 알림이 가도록 함.
+    stage_errors = []
+
     # 3. AI filter — 회사 카테고리
     daily_items = []
     if daily_articles:
         print("[STEP 3] Processing daily (company) news with AI...", flush=True)
-        daily_items = process_daily_news(daily_articles, sent_ctx)
+        try:
+            daily_items = process_daily_news(daily_articles, sent_ctx)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            print(f"[ERROR][STEP 3] Company AI stage failed: {type(e).__name__}: {e}", flush=True)
+            stage_errors.append(f"company: {type(e).__name__}")
+            daily_items = []
         daily_items = _link_items_to_articles(daily_items, daily_articles)
         print(f"[STEP 3] After AI filter (company): {len(daily_items)} items.", flush=True)
         # 진단: 입력에 회사 기사가 있었는데 AI 결과가 0이면 비정상 가능성 강조
@@ -403,7 +414,14 @@ def main():
         print("[STEP 3b] Processing sector news with AI...", flush=True)
         # 이번 회차에 회사 뉴스로 선정된 기사도 '발송 예정'으로 넘겨 업권 쪽 중복 방지
         sector_ctx = sent_ctx + [to_context_entry(it, now.isoformat()) for it in daily_items]
-        sector_items = process_sector_news(daily_articles, sector_ctx)
+        try:
+            sector_items = process_sector_news(daily_articles, sector_ctx)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            print(f"[ERROR][STEP 3b] Sector AI stage failed: {type(e).__name__}: {e}", flush=True)
+            stage_errors.append(f"sector: {type(e).__name__}")
+            sector_items = []
         sector_items = _link_items_to_articles(sector_items, daily_articles)
         print(f"[STEP 3b] After AI filter (sector): {len(sector_items)} items.", flush=True)
 
@@ -490,6 +508,10 @@ def main():
         f"Telegram: {sent_summary['telegram']} (통합).",
         flush=True,
     )
+    if stage_errors:
+        print(f"[ERROR] Run finished with stage errors: {stage_errors}. "
+              f"Marking run as failed (exit 1) for notification.", flush=True)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

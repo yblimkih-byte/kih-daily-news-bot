@@ -38,6 +38,11 @@ GEMINI_API_VERSION = os.environ.get("GEMINI_API_VERSION", "v1beta").strip() or "
 
 # Retry policy for transient Gemini errors (503 UNAVAILABLE, 429 RESOURCE_EXHAUSTED, etc).
 # 3 attempts on primary model + 1 attempt on fallback model = 최대 4 attempts total.
+# Gemini 3 사고(thinking) 수준. 기본값(high)에서는 사고 토큰이 출력 한도를 소모해
+# JSON 응답이 약 1,500자에서 잘리는 현상이 반복됨 (2026-11~12, 회차의 약 58%).
+# 기사 분류 작업에는 low로 충분. Gemini 3 계열에만 적용 (2.5 폴백 모델은 미적용).
+GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "low").strip().lower()
+
 RETRY_ATTEMPTS_PRIMARY = 3
 RETRY_WAIT_SECONDS = [2, 4]  # 1차 실패 후 2초, 2차 실패 후 4초 대기
 
@@ -123,6 +128,21 @@ NOVELTY_RANK = {"new_fact": 2, "analysis": 1, "repeat": 0}
 SENT_CONTEXT_MAX = 300  # AI에 넘길 최근 발송 목록 상한 (토큰 관리)
 
 
+def _to_importance(v) -> int:
+    """AI가 준 중요도를 1~10 정수로 정규화. 문자열·빈값·범위 밖 값 대응 (TypeError 5회 원인)."""
+    try:
+        n = int(float(str(v).strip()))
+    except (TypeError, ValueError):
+        return 5
+    return max(1, min(10, n))
+
+
+def _is_complete_item(ai_item) -> bool:
+    """잘린 응답을 json-repair로 복구하면 마지막 항목이 빈 값으로 채워짐 → 제외."""
+    return (isinstance(ai_item, dict) and isinstance(ai_item.get("idx"), int)
+            and bool(str(ai_item.get("summary") or "").strip()))
+
+
 def _norm_slug(v) -> str:
     return (v or "").strip().lower()
 
@@ -202,6 +222,22 @@ def _apply_sent_policy(items: list[dict], sent_context: list[dict] | None, tag: 
 
 
 def _extract_json(text: str) -> dict | None:
+    """_extract_json_raw 결과를 항상 dict(또는 None)로 정규화."""
+    result = _extract_json_raw(text)
+    if result is None or isinstance(result, dict):
+        return result
+    if isinstance(result, list):
+        dicts = [x for x in result if isinstance(x, dict)]
+        if len(dicts) == 1 and ("filtered" in dicts[0] or "by_company" in dicts[0]):
+            return dicts[0]
+        if dicts and all("idx" in x for x in dicts):
+            print("[WARN] AI JSON was a bare list; treating it as 'filtered'.", flush=True)
+            return {"filtered": dicts}
+    print(f"[ERROR] AI JSON has unexpected type: {type(result).__name__}", flush=True)
+    return None
+
+
+def _extract_json_raw(text: str):
     """Try to extract a JSON object from Gemini's response.
 
     Even with response_mime_type='application/json', occasionally need to handle
@@ -292,6 +328,9 @@ def _is_auth_error(exc: Exception) -> bool:
 def _call_gemini_once(model: str, system_prompt: str, user_message: str) -> str:
     """Single Gemini API call. May raise."""
     client = _get_client()
+    thinking = None
+    if model.startswith("gemini-3") and GEMINI_THINKING_LEVEL in ("minimal", "low", "medium", "high"):
+        thinking = types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL.upper())
     response = client.models.generate_content(
         model=model,
         contents=user_message,
@@ -300,9 +339,28 @@ def _call_gemini_once(model: str, system_prompt: str, user_message: str) -> str:
             max_output_tokens=MAX_TOKENS,
             temperature=0.2,
             response_mime_type="application/json",
+            thinking_config=thinking,
         ),
     )
+    _log_gemini_usage(model, response)
     return response.text or ""
+
+
+def _log_gemini_usage(model: str, response) -> None:
+    """종료 사유와 토큰 사용량 기록. 응답 잘림(MAX_TOKENS) 진단용. 실패해도 무시."""
+    try:
+        cand = (response.candidates or [None])[0]
+        finish = str(getattr(cand, "finish_reason", "") or "").split(".")[-1]
+        um = response.usage_metadata
+        print(f"[INFO][gemini] model={model} thinking={GEMINI_THINKING_LEVEL if model.startswith('gemini-3') else '-'} "
+              f"finish={finish} tokens: prompt={getattr(um, 'prompt_token_count', None)} "
+              f"thoughts={getattr(um, 'thoughts_token_count', None)} "
+              f"output={getattr(um, 'candidates_token_count', None)}", flush=True)
+        if finish == "MAX_TOKENS":
+            print(f"[WARN][gemini] Response truncated at max_output_tokens={MAX_TOKENS}; "
+                  f"trailing items may be lost.", flush=True)
+    except Exception:
+        pass
 
 
 def _call_gemini(system_prompt: str, user_message: str) -> str:
@@ -502,7 +560,13 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
             print(f"[ERROR_DUMP {i}-{i+chunk_size}] {text[i:i+chunk_size]}", flush=True)
         return []
 
-    ai_items = result.get("filtered", [])
+    ai_items = result.get("filtered") or []
+    if not isinstance(ai_items, list):
+        ai_items = []
+    n_incomplete = sum(1 for x in ai_items if not _is_complete_item(x))
+    if n_incomplete:
+        print(f"[WARN] Skipping {n_incomplete} incomplete AI item(s) (truncated response).", flush=True)
+    ai_items = [x for x in ai_items if _is_complete_item(x)]
     print(f"[STEP 3][diag] AI returned 'filtered' array with {len(ai_items)} items.", flush=True)
     if not ai_items:
         # 진단: 어떤 키들이 응답에 있는지
@@ -544,7 +608,7 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
             "media": src.get("media", ""),
             "sentiment": ai_item.get("sentiment", "neutral"),
             "summary": ai_item.get("summary", ""),
-            "importance": ai_item.get("importance", 5),
+            "importance": _to_importance(ai_item.get("importance")),
             "event_group": _norm_slug(ai_item.get("event_group")),
             "story": _norm_slug(ai_item.get("story")) or _norm_slug(ai_item.get("event_group")),
             "novelty": _norm_novelty(ai_item.get("novelty")),
@@ -703,7 +767,13 @@ def process_sector_news(articles: list[dict], sent_context: list[dict] | None = 
         print(f"[ERROR] Failed to parse Gemini sector response. Length={len(text)}", flush=True)
         return []
 
-    ai_items = result.get("filtered", [])
+    ai_items = result.get("filtered") or []
+    if not isinstance(ai_items, list):
+        ai_items = []
+    n_incomplete = sum(1 for x in ai_items if not _is_complete_item(x))
+    if n_incomplete:
+        print(f"[WARN] Skipping {n_incomplete} incomplete AI item(s) (truncated response).", flush=True)
+    ai_items = [x for x in ai_items if _is_complete_item(x)]
 
     VALID_SECTORS = {
         "증권업", "자산운용업", "신탁업", "저축은행업",
@@ -733,7 +803,7 @@ def process_sector_news(articles: list[dict], sent_context: list[dict] | None = 
             # 다운스트림 렌더러는 sentiment가 빈 문자열/None이면 이모지 표시 안 함.
             "sentiment": "",
             "summary": ai_item.get("summary", ""),
-            "importance": ai_item.get("importance", 5),
+            "importance": _to_importance(ai_item.get("importance")),
             "event_group": _norm_slug(ai_item.get("event_group")),
             "story": _norm_slug(ai_item.get("story")) or _norm_slug(ai_item.get("event_group")),
             "novelty": _norm_novelty(ai_item.get("novelty")),
