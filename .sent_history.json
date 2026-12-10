@@ -1809,6 +1809,196 @@
       "event_group": "ev-charging-finance-mou",
       "kind": "new_fact",
       "summary": "SK시그넷, 할부금융 연계한 전기차 충전 인프라 확대 추진"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1734332",
+      "title_key": "수익률꼴찌인데가입자는늘었다퇴직연금디폴트옵션의민낯",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "수익률 꼴찌인데 가입자는 늘었다…퇴직연금 디폴트옵션의 민낯",
+      "story": "kis-pension-performance-2026",
+      "event_group": "kis-pension-performance-2026",
+      "kind": "new_fact",
+      "summary": "퇴직연금 디폴트옵션 수익률 최하위 기록"
+    },
+    {
+      "url_key": "https://thevaluenews.co.kr/news/view.php?idx=204222",
+      "title_key": "나이스신용평가sp내년고금리부담지속ai發산업양극화",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "[현장] 나이스신용평가·S&P \"내년 고금리 부담 지속…AI發 산업 양극화...",
+      "story": "",
+      "event_group": "",
+      "kind": "new_fact",
+      "summary": "S&"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026121011483460266",
+      "title_key": "40조국민성장펀드대출보다투자에방점서정진위험도감수해야",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "40조 국민성장펀드, 대출보다 투자에 방점…서정진 \"위험도 감수해야\"",
+      "story": "kis-national-growth-fund-2026",
+      "event_group": "kis-national-growth-fund-2026",
+      "kind": "new_fact",
+      "summary": "국민성장펀드 회의 참석, 40조 공급 논의"
+    },
+    {
+      "url_key": "https://sisacast.kr/news/articleView.html?idxno=102794",
+      "title_key": "신한은행기후테크전담사업화지원하며기술경쟁력확",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "[生기업TALK] 신한은행, 기후테크 전담 사업화 지원하며 기술 경쟁력 확...",
+      "story": "kis-climate-tech-pf-2026",
+      "event_group": "kis-climate-tech-pf-2026",
+      "kind": "new_fact",
+      "summary": "5천억 규모 기후테크 PF 공동 주선 참여"
+    },
+    {
+      "url_key": "https://thebigdata.co.kr/view.php?ud=202612101012266813d0a8833aad_23",
+      "title_key": "한국투자증권10대증권사중11월mz지수1위20대관심",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "[BDN MZ지수] 한국투자증권, 10대 증권사중 11월 'MZ지수' 1위...20대 관심...",
+      "story": "kis-mz-index-2026",
+      "event_group": "kis-mz-index-2026",
+      "kind": "new_fact",
+      "summary": "11월 MZ지수 1위, 젊은층 관심도 최고"
+    },
+    {
+      "url_key": "https://choicenews.co.kr/news/articleView.html?idxno=173935",
+      "title_key": "kb증권장애인의생산품구매해아동지원증권사들esg강화",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "KB증권, 장애인의 생산품 구매해 '아동 지원'…증권사들, ESG '강화'",
+      "story": "kis-esg-donation-2026",
+      "event_group": "kis-esg-donation-2026",
+      "kind": "new_fact",
+      "summary": "발달장애인 제작 물품 1.8억 후원"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005453512?sid=100",
+      "title_key": "조희대탄핵대치에민생법안줄줄이표류연말국회올스톱",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "조희대 탄핵 대치에 민생법안 줄줄이 표류…연말 국회 '올스톱'",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "savings-bank-special-account-fail",
+      "kind": "new_fact",
+      "summary": "국회 파행으로 저축은행 특별계정 연장 예보법 처리 불발"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006423281?sid=101",
+      "title_key": "공청회임박박상혁비금전신탁수익증권관련법개정할것",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "공청회 임박…박상혁 “비금전신탁 수익증권 관련법 개정할 것”",
+      "story": "trust-act-reform-2026",
+      "event_group": "non-monetary-trust-bill-2026",
+      "kind": "new_fact",
+      "summary": "박상혁 의원, 비금전신탁 수익증권 발행 근거법 개정 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016490626?sid=101",
+      "title_key": "카드캐피탈사잘못에도고객이책임공정위시정요청",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "카드·캐피탈사 잘못에도 고객이 책임?…공정위 시정 요청",
+      "story": "credit-finance-unfair-terms-correction",
+      "event_group": "ftc-credit-finance-unfair-terms",
+      "kind": "new_fact",
+      "summary": "공정위, 카드·캐피탈사 불공정 금융약관 30개 시정 요청"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001210722?sid=100",
+      "title_key": "與권칠승501주의무공개매수제일반주주주식매각제한우려",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "與권칠승 “‘50%+1주’ 의무공개매수제, 일반 주주 주식 매각 제한 우려...",
+      "story": "mandatory-tender-offer-reform",
+      "event_group": "kwon-criticism-tender-offer",
+      "kind": "new_fact",
+      "summary": "권칠승 의원, '50%+1주' 의무공개매수제 방식 비판"
+    },
+    {
+      "url_key": "https://newsworker.co.kr/news/articleView.html?idxno=518989",
+      "title_key": "부실채권정리에도수익성악화재무",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "[진단_저축은행 ⑬KB저축은행] 부실채권 정리에도 수익성 악화... 재무·...",
+      "story": "savings-bank-internal-control",
+      "event_group": "kb-savings-bank-it-audit-fail",
+      "kind": "new_fact",
+      "summary": "KB저축은행, 외부 IT 위탁 업무 내부감사 누락 적발"
+    },
+    {
+      "url_key": "https://newskr.kr/news/articleView.html?idxno=108744",
+      "title_key": "진양곤의hlb합병에제동개정법적용받나",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "진양곤의 HLB 합병에 제동…개정법 적용받나",
+      "story": "capital-market-act-reform-2026",
+      "event_group": "hlb-merger-capital-market-act",
+      "kind": "new_fact",
+      "summary": "HLB 합병, 개정 자본시장법 소급 적용 여부 쟁점 부상"
+    },
+    {
+      "url_key": "https://lawtv.kr/news/articleView.html?idxno=61674",
+      "title_key": "고려아연이사6명직무정지여부이르면이달말결론12대7이사회",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "고려아연 이사 6명 직무정지 여부 이르면 이달 말 결론... '12대 7' 이사회...",
+      "story": "korea-zinc-governance-dispute",
+      "event_group": "korea-zinc-injunction-ruling",
+      "kind": "new_fact",
+      "summary": "고려아연 이사 직무정지 가처분 여부 이달 말 결론 전망"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016491213?sid=101",
+      "title_key": "11월가계대출58조원늘어주담대증가폭확대",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "11월 가계대출 5.8조원 늘어…주담대 증가 폭 확대",
+      "story": "bok-household-debt-nov2026",
+      "event_group": "bok-household-debt-nov-data",
+      "kind": "new_fact",
+      "summary": "11월 은행 가계대출 4.7조원 증가...주담대 확대 지속"
+    },
+    {
+      "url_key": "https://the-biz.co.kr/news/articleView.html?idxno=733197",
+      "title_key": "예보료율개편앞둔2금융권위험관리따라부담격차커지나",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "예보료율 개편 앞둔 2금융권…위험관리 따라 부담 격차 커지나",
+      "story": "deposit-insurance-premium-reform",
+      "event_group": "kdic-premium-reform-analysis",
+      "kind": "analysis",
+      "summary": "예보공사, 저축은행·보험사 차등보험료율제 확대 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/028/0002836219?sid=101",
+      "title_key": "중국판증안펀드국가대표팀존재드러나중국증시시총5비중",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "중국판 증안펀드 ‘국가대표팀’ 존재 드러나…중국 증시 시총 5% 비중",
+      "story": "china-stock-stabilization-fund",
+      "event_group": "china-stabilization-fund-etf",
+      "kind": "new_fact",
+      "summary": "중국 증안펀드 규모 공개...상장지수펀드 매입액 역대 최대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005854541?sid=101",
+      "title_key": "누빈운용2027년포트폴리오5대테마발표ai2차수혜사모지",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "누빈운용, '2027년 포트폴리오 5대 테마' 발표… \"AI 2차 수혜·사모·지...",
+      "story": "nuveen-2027-outlook",
+      "event_group": "nuveen-2027-investment-themes",
+      "kind": "new_fact",
+      "summary": "누빈운용, 2027년 글로벌 경제 5대 투자 테마 발표"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002735229?sid=101",
+      "title_key": "김용범자본시장대전환위원장에게바란다",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "[특별기고] 김용범 자본시장대전환위원장에게 바란다",
+      "story": "leverage-etf-regulation-debate",
+      "event_group": "leverage-etf-regulation-debate",
+      "kind": "analysis",
+      "summary": "레버리지 상장지수펀드 도입 과정 규제 적절성 논란"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/079/0004218955?sid=102",
+      "title_key": "여수시여수미래펀드1호운용사공개모집",
+      "sent_at": "2026-12-10T13:32:37.003262+09:00",
+      "title_preview": "여수시 '여수미래펀드 1호' 운용사 공개 모집",
+      "story": "regional-venture-fund-yeosu",
+      "event_group": "yeosu-future-fund-recruitment",
+      "kind": "new_fact",
+      "summary": "여수시, 2027년 결성 목표 '여수미래펀드' 운용사 모집"
     }
   ]
 }
