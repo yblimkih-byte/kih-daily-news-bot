@@ -1,7 +1,12 @@
 name: KIH Daily News Bot
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      gemini_model:
+        description: '이번 실행에만 쓸 Gemini 모델 ID (비우면 기본값 사용)'
+        required: false
+        default: ''
 
 jobs:
   send-news:
@@ -31,7 +36,7 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3-flash-preview' }}
+          GEMINI_MODEL: ${{ inputs.gemini_model || vars.GEMINI_MODEL || 'gemini-3-flash-preview' }}
 
           # ----- 채널 토글 -----
           ENABLE_KAKAO: ${{ vars.ENABLE_KAKAO || secrets.ENABLE_KAKAO || 'true' }}
