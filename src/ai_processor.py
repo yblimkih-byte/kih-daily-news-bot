@@ -488,6 +488,10 @@ def _call_gemini(system_prompt: str, user_message: str) -> str:
     raise last_exc if last_exc else RuntimeError("All Gemini call attempts failed without raising")
 
 
+class AIStageError(RuntimeError):
+    """AI 호출·응답 처리 실패. main에서 받아 해당 단계를 0건으로 두고 실행을 실패(exit 1)로 표시."""
+
+
 def process_daily_news(articles: list[dict], sent_context: list[dict] | None = None) -> list[dict]:
     """회사 카테고리(category='company') 기사만 필터링·요약하여 반환.
 
@@ -605,14 +609,12 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
         text = _call_gemini(system_prompt, user_message)
     except Exception as e:
         print(f"[ERROR][STEP 3] Gemini API call failed: {type(e).__name__}: {e}", flush=True)
-        import traceback
-        traceback.print_exc()
-        return []
+        raise AIStageError(f"company Gemini call failed: {type(e).__name__}") from e
 
     print(f"[STEP 3][diag] Gemini response received (length: {len(text)} chars).", flush=True)
     if not text or len(text) < 20:
         print(f"[ERROR][STEP 3] Gemini response is empty or too short: {text!r}", flush=True)
-        return []
+        raise AIStageError("company Gemini response empty")
 
     result = _extract_json(text)
     if result is None:
@@ -620,7 +622,7 @@ def process_daily_news(articles: list[dict], sent_context: list[dict] | None = N
         chunk_size = 2000
         for i in range(0, len(text), chunk_size):
             print(f"[ERROR_DUMP {i}-{i+chunk_size}] {text[i:i+chunk_size]}", flush=True)
-        return []
+        raise AIStageError("company Gemini response unparseable")
 
     ai_items = result.get("filtered") or []
     if not isinstance(ai_items, list):
@@ -822,12 +824,12 @@ def process_sector_news(articles: list[dict], sent_context: list[dict] | None = 
         text = _call_gemini(system_prompt, user_message)
     except Exception as e:
         print(f"[ERROR] Gemini sector API call failed: {type(e).__name__}: {e}", flush=True)
-        return []
+        raise AIStageError(f"sector Gemini call failed: {type(e).__name__}") from e
 
     result = _extract_json(text)
     if result is None:
         print(f"[ERROR] Failed to parse Gemini sector response. Length={len(text)}", flush=True)
-        return []
+        raise AIStageError("sector Gemini response unparseable")
 
     ai_items = result.get("filtered") or []
     if not isinstance(ai_items, list):
