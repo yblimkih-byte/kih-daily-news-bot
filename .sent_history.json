@@ -2079,6 +2079,96 @@
       "event_group": "kibo-new-standing-director",
       "kind": "new_fact",
       "summary": "기술보증기금 조희수 신임 상임이사 선임"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005453721?sid=101",
+      "title_key": "근거없는자본시장위금융위설치훈령만든다",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "[단독]'근거 없는' 자본시장위…금융위, 설치 훈령 만든다",
+      "story": "capital-market-reform-2026",
+      "event_group": "capital-market-reform-2026",
+      "kind": "new_fact",
+      "summary": "금융위, 자본시장대전환위원회 설치 훈령 제정 추진"
+    },
+    {
+      "url_key": "https://econovill.com/news/articleView.html?idxno=760386",
+      "title_key": "금감원연말조직개편서it보안국신설유력",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "[단독] 금감원, 연말 조직개편서 'IT보안국' 신설 유력",
+      "story": "financial-security-incident-2026",
+      "event_group": "financial-security-incident-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 연말 조직개편 통해 'IT보안국' 신설 유력"
+    },
+    {
+      "url_key": "https://ftoday.co.kr/news/articleView.html?idxno=371753",
+      "title_key": "24조털어도남은부실77조저축은행공동amc승부수",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "2.4조 털어도 남은 부실 7.7조…저축은행 '공동 AMC' 승부수",
+      "story": "-",
+      "event_group": "savings-bank-amc-2026",
+      "kind": "new_fact",
+      "summary": "저축은행중앙회, 부실채권 정리를 위한 공동 AMC 추진"
+    },
+    {
+      "url_key": "https://news.mtn.co.kr/article/2026121015353197597",
+      "title_key": "밑빠진독된라온저축은행kbi인수후벌써250억원증자",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "[단독] '밑 빠진 독' 된 라온저축은행…KBI 인수 후 벌써 250억원 증자",
+      "story": "savings-bank-ma-trend",
+      "event_group": "savings-bank-ma-trend",
+      "kind": "new_fact",
+      "summary": "라온저축은행, 인수 후 부실 심화로 대규모 증자 단행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005617557?sid=101",
+      "title_key": "덜어내도또쌓이네캐피탈사신규부실채권공포",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "덜어내도 또 쌓이네… 캐피탈사 신규 부실채권 공포",
+      "story": "-",
+      "event_group": "capital-nonperforming-loans-2026",
+      "kind": "new_fact",
+      "summary": "캐피탈사, 신규 부실채권 증가로 건전성 관리 비상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005364279?sid=101",
+      "title_key": "공정위여신금융사불공정약관개선나섰다",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "공정위, 여신금융사 불공정 약관 개선 나섰다",
+      "story": "credit-finance-unfair-terms-correction",
+      "event_group": "credit-finance-unfair-terms-correction",
+      "kind": "new_fact",
+      "summary": "공정위, 여신전문금융사 불공정 약관 30개 시정 요구"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/448/0000656569?sid=101",
+      "title_key": "amro韓내년4성장혜택반도체에집중확산엔시간걸려",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "AMRO \"韓 내년 4% 성장…혜택 반도체에 집중, 확산엔 시간 걸려\"",
+      "story": "-",
+      "event_group": "amro-korea-gdp-2026",
+      "kind": "new_fact",
+      "summary": "AMRO, 한국 내년 성장률 4% 전망 및 증시 규제 평가"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003768858?sid=101",
+      "title_key": "금리인상에도지난달가계대출4조7000억원늘어대부분주담대",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "금리 인상에도 지난달 가계대출 4조7000억원 늘어…대부분 주담대",
+      "story": "-",
+      "event_group": "bank-deposit-fund-nov2026",
+      "kind": "new_fact",
+      "summary": "11월 은행 가계대출 증가 속 자산운용사 수신 감소"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005617449?sid=101",
+      "title_key": "3531조굴리는누빈ai빅테크넘어전력인프라로내년사모대출주",
+      "sent_at": "2026-12-10T19:14:06.620737+09:00",
+      "title_preview": "3531조 굴리는 누빈 \"AI 빅테크 넘어 전력·인프라로…내년 사모대출 주...",
+      "story": "nuveen-2027-outlook",
+      "event_group": "nuveen-2027-outlook",
+      "kind": "analysis",
+      "summary": "누빈자산운용, 내년 사모대출 및 전력 인프라 투자 강조"
     }
   ]
 }
