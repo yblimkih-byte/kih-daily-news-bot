@@ -45,12 +45,18 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.gemini_model || vars.GEMINI_MODEL || 'gemini-3-flash-preview' }}
+          GEMINI_MODEL: ${{ inputs.gemini_model || vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'medium' }}
+          GEMINI_MAX_OUTPUT_TOKENS: ${{ vars.GEMINI_MAX_OUTPUT_TOKENS || '32000' }}
+          GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3-flash-preview,gemini-2.5-flash' }}
           COMPARE_CONFIGS: ${{ inputs.compare }}
           COMPARE_HOURS: ${{ inputs.compare_hours }}
 
           # ----- 채널 토글 -----
-          ENABLE_KAKAO: ${{ vars.ENABLE_KAKAO || secrets.ENABLE_KAKAO || 'true' }}
+          # 카카오: 리프레시 토큰 만료로 일시정지 (2026-12-11).
+          # 재개 방법: 토큰 재발급 후 아래 값을 원래 식(vars.ENABLE_KAKAO || secrets.ENABLE_KAKAO || 'true',
+          # 달러·중괄호 표현식으로 감쌀 것)으로 되돌림
+          ENABLE_KAKAO: 'false'
           ENABLE_EMAIL: ${{ vars.ENABLE_EMAIL || secrets.ENABLE_EMAIL || 'false' }}
           ENABLE_TELEGRAM: ${{ vars.ENABLE_TELEGRAM || secrets.ENABLE_TELEGRAM || 'false' }}
 

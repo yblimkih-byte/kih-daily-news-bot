@@ -26,25 +26,28 @@ except ImportError:
 
 
 # Default model. Override via GEMINI_MODEL env var.
-DEFAULT_MODEL = "gemini-3-flash-preview"
+DEFAULT_MODEL = "gemini-4-hydrogen"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
 
-# Fallback model when primary fails with transient errors (503 etc).
-# 안정 버전이라 preview보다 가용성 높음.
-FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-2.5-flash").strip()
+# 예비 모델 목록 (쉼표 구분, 앞에서부터 1회씩 시도). 무료 한도는 모델별로 따로 잡히므로
+# 기본 모델이 혼잡(503)하거나 한도(429)에 걸려도 다음 모델의 한도로 처리됨.
+# 무료 등급 하루 한도 (2026-12-11 AI Studio 확인): Hydrogen·3 Flash 각 20회.
+# gemini-2.5-flash 요청은 현재 3.5 Flash Lite(하루 500회)로 처리되는 것으로 보임.
+FALLBACK_MODELS = [m.strip() for m in os.environ.get(
+    "GEMINI_FALLBACK_MODEL", "gemini-3-flash-preview,gemini-2.5-flash").split(",") if m.strip()]
 
 # Gemini API 버전. preview 모델 사용 시 반드시 v1beta.
 GEMINI_API_VERSION = os.environ.get("GEMINI_API_VERSION", "v1beta").strip() or "v1beta"
 
-# Retry policy for transient Gemini errors (503 UNAVAILABLE, 429 RESOURCE_EXHAUSTED, etc).
-# 3 attempts on primary model + 1 attempt on fallback model = 최대 4 attempts total.
-# Gemini 3 사고(thinking) 수준. 기본값(high)에서는 사고 토큰이 출력 한도를 소모해
-# JSON 응답이 약 1,500자에서 잘리는 현상이 반복됨 (2026-11~12, 회차의 약 58%).
-# 기사 분류 작업에는 low로 충분. Gemini 3 계열에만 적용 (2.5 폴백 모델은 미적용).
-GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "low").strip().lower()
+# 사고(thinking) 수준. Gemini 3·4 계열에만 적용 (2.5 예비 모델은 미적용).
+# 2026-12-11 비교 시험: low는 사고를 거의 하지 않아 중복 판정 오류가 잦았고,
+# medium은 출력 한도 32,000에서 잘림 없이 응답 30초 안팎. Hydrogen은 minimal 미지원.
+GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "medium").strip().lower()
 
-RETRY_ATTEMPTS_PRIMARY = 3
-RETRY_WAIT_SECONDS = [2, 4]  # 1차 실패 후 2초, 2차 실패 후 4초 대기
+# 재시도 정책. 실패한 요청(503 등)도 하루 한도(20회)를 차감하므로 기본 모델 재시도는 2회로 제한하고
+# 이후 예비 모델로 넘김. 최악의 경우 기본 모델 사용: 평일 하루 16회, 금요일 18회.
+RETRY_ATTEMPTS_PRIMARY = max(1, int(os.environ.get("GEMINI_PRIMARY_ATTEMPTS", "2") or 2))
+RETRY_WAIT_SECONDS = [5]  # 1차 실패 후 5초 대기
 
 def _env_int(name: str, default: int) -> int:
     try:
@@ -54,7 +57,7 @@ def _env_int(name: str, default: int) -> int:
 
 
 # 출력 토큰 한도 (사고 토큰 포함으로 보고됨). GEMINI_MAX_OUTPUT_TOKENS 로 조정.
-MAX_TOKENS = _env_int("GEMINI_MAX_OUTPUT_TOKENS", 16000)
+MAX_TOKENS = _env_int("GEMINI_MAX_OUTPUT_TOKENS", 32000)
 
 # 모델 비교 시험용 계측. 정상 발송 경로의 동작에는 영향 없음.
 CALL_LOG: list[dict] = []      # Gemini 호출 시도별 결과 (모델, 성공 여부, 소요 시간, 토큰)
@@ -456,8 +459,7 @@ def _call_gemini(system_prompt: str, user_message: str) -> str:
     Strategy:
       1. Try primary model (GEMINI_MODEL) up to RETRY_ATTEMPTS_PRIMARY times
          with exponential-ish backoff (2s, 4s).
-      2. If all primary attempts fail with transient errors, fall back to
-         FALLBACK_MODEL (안정 버전) once.
+      2. If all primary attempts fail, try each of FALLBACK_MODELS once, in order.
       3. Permanent errors (401, 400 etc) abort immediately without retry.
 
     Returns raw response text. Raises only after all retries exhausted.
@@ -484,7 +486,7 @@ def _call_gemini(system_prompt: str, user_message: str) -> str:
                 # 모델 미존재(404)·요청 형식(400) 등은 primary 재시도는 무의미하나
                 # 다른 모델에서는 성공할 수 있으므로 폴백 단계로 진행.
                 print(f"[WARN][gemini] Skipping remaining primary attempts; "
-                      f"trying fallback {FALLBACK_MODEL}.", flush=True)
+                      f"trying fallbacks {FALLBACK_MODELS}.", flush=True)
                 break
             if attempt < RETRY_ATTEMPTS_PRIMARY:
                 wait = RETRY_WAIT_SECONDS[attempt - 1] if (attempt - 1) < len(RETRY_WAIT_SECONDS) else RETRY_WAIT_SECONDS[-1]
@@ -494,20 +496,26 @@ def _call_gemini(system_prompt: str, user_message: str) -> str:
                 time.sleep(wait)
             else:
                 print(f"[WARN][gemini] Primary model exhausted "
-                      f"({RETRY_ATTEMPTS_PRIMARY} attempts). Falling back to {FALLBACK_MODEL}.",
+                      f"({RETRY_ATTEMPTS_PRIMARY} attempts). Falling back to {FALLBACK_MODELS}.",
                       flush=True)
 
-    # Phase 2: fallback model (single attempt)
-    if FALLBACK_MODEL and FALLBACK_MODEL != GEMINI_MODEL:
+    # Phase 2: fallback models (single attempt each, in order)
+    tried = {GEMINI_MODEL}
+    for fb in FALLBACK_MODELS:
+        if fb in tried:
+            continue
+        tried.add(fb)
         try:
-            print(f"[INFO][gemini] Attempting fallback model: {FALLBACK_MODEL}", flush=True)
-            text = _call_gemini_once(FALLBACK_MODEL, system_prompt, user_message)
-            print(f"[INFO][gemini] Fallback model {FALLBACK_MODEL} succeeded.", flush=True)
+            print(f"[INFO][gemini] Attempting fallback model: {fb}", flush=True)
+            text = _call_gemini_once(fb, system_prompt, user_message)
+            print(f"[INFO][gemini] Fallback model {fb} succeeded.", flush=True)
             return text
         except Exception as e:
-            print(f"[ERROR][gemini] Fallback model also failed: {type(e).__name__}: {e}",
+            print(f"[ERROR][gemini] Fallback model {fb} failed: {type(e).__name__}: {e}",
                   flush=True)
             last_exc = e
+            if _is_auth_error(e):
+                raise
 
     # All attempts failed
     raise last_exc if last_exc else RuntimeError("All Gemini call attempts failed without raising")

@@ -9,7 +9,7 @@
 - 한 채널 발송 실패가 다른 채널에 영향을 주지 않음 (try/except 격리)
 - 카카오 사용 시: 액세스 토큰/리프레시 토큰 자동 갱신 파이프라인 구축
 - 스케줄러: 한국시간(KST, UTC+9) 기준 **평일 4회** (07:40 / 09:10 / 13:30 / 17:00). 주말·공휴일은 17:00 1회.
-- AI 백엔드: Google Gemini API (기본: gemini-3-flash-preview). 무료 한도 일 1,500 요청 안에서 운영.
+- AI 백엔드: Google Gemini API (기본: gemini-4-hydrogen, 사고 수준 medium. 예비: gemini-3-flash-preview → gemini-2.5-flash). 무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰 안에서 운영.
 
 ---
 
@@ -461,7 +461,7 @@ https://www.example.com/news/abc
 | GitHub Actions cron 누락 | 외부 cron(cron-job.org) 사용으로 무관 |
 | 같은 슬롯 중복 트리거 | 락 파일이 차단 |
 | 한 채널 발송 실패 | 다른 채널은 정상 진행 (try/except 격리) |
-| AI API 일 한도 초과 | Gemini 무료 한도 1500/일은 거의 도달 불가. 도달 시 다음 날 자연 회복 |
+| AI API 일 한도 초과 | 모델별 일 20회. 평소 평일 8회·금요일 9회 사용. 초과 시 예비 모델로 처리되고 한국 17:00에 초기화 |
 
 ---
 
@@ -494,7 +494,7 @@ https://www.example.com/news/abc
 - [ ] 4슬롯 자동 트리거 정상 (cron-job.org Last execution 모니터링)
 - [ ] 락 파일이 매 슬롯 commit되는지 확인
 - [ ] `.sent_history.json`이 commit되어 회차 간 중복 차단이 동작하는지 확인
-- [ ] Gemini API 사용량이 일 1500 한도 안에 있는지 (https://aistudio.google.com/apikey)
+- [ ] Gemini API 사용량이 모델별 일 20회 한도 안에 있는지 (https://aistudio.google.com/rate-limit)
 
 ### 채널별 점검
 - [ ] 카카오 발송: 토큰 만료 임박 여부

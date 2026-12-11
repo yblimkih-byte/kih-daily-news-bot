@@ -86,8 +86,8 @@ def run_compare(spec: str, hours_back: float) -> None:
     print(f"[COMPARE] 입력: 최근 {hours_back}h 기사 {len(articles)}건 (회사 {n_company}, "
           f"업권 {len(articles) - n_company}, 이력 중복 제외 {dropped}건), 발송 이력 {len(sent_ctx)}건", flush=True)
 
-    saved = (ap.GEMINI_MODEL, ap.GEMINI_THINKING_LEVEL, ap.MAX_TOKENS, ap.FALLBACK_MODEL)
-    ap.FALLBACK_MODEL = ""
+    saved = (ap.GEMINI_MODEL, ap.GEMINI_THINKING_LEVEL, ap.MAX_TOKENS, ap.FALLBACK_MODELS)
+    ap.FALLBACK_MODELS = []
     rows = []
     try:
         for i, cfg in enumerate(configs):
@@ -119,7 +119,7 @@ def run_compare(spec: str, hours_back: float) -> None:
                 _print_items(label, stage, items)
             rows.append(row)
     finally:
-        ap.GEMINI_MODEL, ap.GEMINI_THINKING_LEVEL, ap.MAX_TOKENS, ap.FALLBACK_MODEL = saved
+        ap.GEMINI_MODEL, ap.GEMINI_THINKING_LEVEL, ap.MAX_TOKENS, ap.FALLBACK_MODELS = saved
 
     print("\n[COMPARE] ===== 요약 =====", flush=True)
     for r in rows:

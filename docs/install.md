@@ -90,7 +90,7 @@
 4. 기존 Google Cloud 프로젝트가 있으면 선택, 없으면 새로 생성
 5. 발급된 API 키 (보통 `AIzaSy...`로 시작) 메모장에 저장
 
-**무료 한도**: 일 1,500 요청. 본 봇은 일 4~5회 사용 (0.3%). **결제 정보 등록 불필요.**
+**무료 한도**: 무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰 (AI Studio > 비율 제한 화면에서 확인). 본 봇은 평일 일 8회, 금요일 9회 사용. **결제 정보 등록 불필요.**
 
 > 만약 Anthropic Claude API를 쓰고 싶다면 TROUBLESHOOTING.md의 "AI 백엔드 변경" 섹션 참조. 본 가이드는 무료 운영을 위해 Gemini 기준입니다.
 
@@ -541,7 +541,7 @@ GitHub Actions 로그의 마지막 부분 확인. 다음과 같은 줄을 찾으
 
 ## 월 1회 사용량 확인
 
-- **Google AI Studio**: 일 사용량이 1500 한도의 0.3% 수준인지 (https://aistudio.google.com/apikey)
+- **Google AI Studio**: 모델별 일 사용량이 20회 한도 안인지 (https://aistudio.google.com/rate-limit)
 - **GitHub**: Actions 사용 시간 (무료 한도 2,000분/월 안에 있는지)
 
 ## 모니터링 대상 회사 변경
@@ -562,7 +562,7 @@ GitHub Actions 로그의 마지막 부분 확인. 다음과 같은 줄을 찾으
 | 항목 | 무료 한도 | 본 봇 사용 | 비용 |
 |---|---|---|---|
 | 네이버 검색 API | 일 25,000회 | 일 40회 | **무료** |
-| **Google Gemini API** | **일 1,500 요청** | **일 5회** | **무료** |
+| **Google Gemini API** | **모델별 일 20 요청** | **평일 일 8회, 금요일 9회** | **무료** |
 | GitHub Actions | 월 2,000분 | 월 30분 | **무료** |
 | 카카오 API | 충분히 큼 | 일 평균 ~30회 | **무료** |
 | Gmail SMTP | 일 500건 | 일 약 4건 | **무료** |
@@ -589,9 +589,9 @@ A. `prompt/kih_daily_news_agent.md`의 필터링 규칙(§4) 또는 `src/ai_proc
 
 **Q. 더 좋은 AI 모델을 쓰려면?**
 A. GitHub Variables에 `GEMINI_MODEL`을 추가:
-- `gemini-3-pro-preview`: 더 정확하지만 유료 (무료 한도 없음)
-- `gemini-2.5-flash`: 안정 버전
-- `gemini-2.5-flash-lite`: 가장 저렴
+- 기본값은 `gemini-4-hydrogen` (사고 수준 medium). 예비 모델은 `GEMINI_FALLBACK_MODEL`로 지정
+- 모델별 무료 한도는 AI Studio > 비율 제한 화면에서 확인 (대부분 일 20회)
+- 수동 실행 입력 `compare`로 여러 모델을 발송 없이 비교 가능
 
 **Q. 봇이 갑자기 멈췄어요.**
 A. 가장 흔한 원인:

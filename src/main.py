@@ -217,28 +217,13 @@ def _dispatch_kakao_sector(sector_items, header_title) -> int:
         return 0
 
 
-def _dispatch_kakao_weekly(now: datetime) -> int:
-    if not ENABLE_KAKAO:
+def _dispatch_kakao_weekly(digest: dict, now: datetime) -> int:
+    """STEP 6에서 만든 주간 종합(digest)을 카카오로 발송. 기사 수집·AI 호출을 다시 하지 않음."""
+    if not ENABLE_KAKAO or not digest.get("by_company"):
         return 0
     try:
         from token_manager import refresh_kakao_access_token
         from kakao_sender import send_weekly_digest_text
-        print("[CH:KAKAO][weekly] Fetching weekly news...", flush=True)
-        weekly_articles = fetch_recent_news(hours_back=24 * 7)
-        if not weekly_articles:
-            print("[CH:KAKAO][weekly] No articles. Skipping.", flush=True)
-            return 0
-        # 주간 종합은 회사별 이슈만 다루므로 업권 기사 제외.
-        company_weekly = _company_only(weekly_articles)
-        print(f"[CH:KAKAO][weekly] Filtered to {len(company_weekly)} company articles "
-              f"(from {len(weekly_articles)} total).", flush=True)
-        if not company_weekly:
-            print("[CH:KAKAO][weekly] No company articles. Skipping.", flush=True)
-            return 0
-        digest = process_weekly_digest(company_weekly)
-        if not digest.get("by_company"):
-            print("[CH:KAKAO][weekly] Digest empty. Skipping.", flush=True)
-            return 0
         token_data = refresh_kakao_access_token()
         weekly_text = format_weekly_digest_text(digest, now)
         msgs = send_weekly_digest_text(token_data["access_token"], weekly_text)
@@ -492,9 +477,8 @@ def main():
             else:
                 print("[STEP 6] No company articles. Skipping digest generation.", flush=True)
         weekly_summary = {"kakao": 0, "email": 0, "telegram": 0}
-        if ENABLE_KAKAO:
-            weekly_summary["kakao"] = _dispatch_kakao_weekly(now)
         if digest.get("by_company"):
+            weekly_summary["kakao"] = _dispatch_kakao_weekly(digest, now)
             weekly_summary["email"] = _dispatch_email_weekly(digest, now)
             weekly_summary["telegram"] = _dispatch_telegram_weekly(digest, now)
         print(f"[STEP 6] Weekly summary: {weekly_summary}", flush=True)

@@ -259,7 +259,7 @@ GitHub Actions 로그에서 다음 확인:
 | 에러 키워드 | 원인 | 해결 |
 |---|---|---|
 | `API key not valid` | 키 무효 | Google AI Studio에서 키 재발급 |
-| `429 RESOURCE_EXHAUSTED` | 일 1500 요청 한도 초과 | 다음 날까지 대기 또는 다른 모델로 전환 |
+| `429 RESOURCE_EXHAUSTED` | 모델별 일 20 요청 또는 분당 5 요청 초과 | 예비 모델로 자동 처리됨. 일 한도는 한국 17:00 초기화 |
 | `403 PERMISSION_DENIED` | API 비활성화 | Google Cloud Console에서 Generative Language API 활성화 |
 | `Model not found` | 모델명 오류 | `GEMINI_MODEL` Variable 확인 |
 
@@ -294,10 +294,9 @@ GitHub Variables에 `GEMINI_MODEL` 추가:
 
 | 값 | 특징 |
 |---|---|
-| `gemini-3-flash-preview` | 기본. 최신, 무료 한도 1500/일 |
-| `gemini-2.5-flash` | 안정 버전, 무료 한도 있음 |
-| `gemini-2.5-flash-lite` | 가장 빠르고 저렴 |
-| `gemini-3-pro-preview` | 더 정확, 무료 한도 **없음** |
+| `gemini-4-hydrogen` | 기본 (사고 수준 medium). 무료 일 20회 |
+| `gemini-3-flash-preview` | 1차 예비. 무료 일 20회 |
+| `gemini-2.5-flash` | 2차 예비. 현재 3.5 Flash Lite로 처리되는 것으로 보임 (무료 일 500회) |
 
 ### C-3. 카카오 토큰 만료 (KOE322)
 
@@ -410,7 +409,7 @@ GitHub Variables에 `GEMINI_MODEL` 추가:
 
 ### 월 1회 점검
 
-- [ ] Google AI Studio Usage 페이지에서 일 사용량 1500 한도 안에 있는지 확인
+- [ ] Google AI Studio 비율 제한 페이지에서 모델별 일 사용량이 20회 한도 안에 있는지 확인
 - [ ] GitHub Actions 사용 시간 (Settings > Actions > Usage)
 - [ ] 카카오 토큰 만료까지 남은 일수 (60일 주기 알림)
 
