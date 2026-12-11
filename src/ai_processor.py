@@ -46,7 +46,19 @@ GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "low").strip().l
 RETRY_ATTEMPTS_PRIMARY = 3
 RETRY_WAIT_SECONDS = [2, 4]  # 1차 실패 후 2초, 2차 실패 후 4초 대기
 
-MAX_TOKENS = 16000
+def _env_int(name: str, default: int) -> int:
+    try:
+        return int(os.environ.get(name, "").strip() or default)
+    except ValueError:
+        return default
+
+
+# 출력 토큰 한도 (사고 토큰 포함으로 보고됨). GEMINI_MAX_OUTPUT_TOKENS 로 조정.
+MAX_TOKENS = _env_int("GEMINI_MAX_OUTPUT_TOKENS", 16000)
+
+# 모델 비교 시험용 계측. 정상 발송 경로의 동작에는 영향 없음.
+CALL_LOG: list[dict] = []      # Gemini 호출 시도별 결과 (모델, 성공 여부, 소요 시간, 토큰)
+STAGE_STATS: dict = {}         # 단계별 repeat 판정·정책 적용 집계
 
 # 입력 기사 한도. 네이버 + 외부 모두 합쳐서.
 MAX_ARTICLES_PER_CALL = 90
@@ -245,6 +257,7 @@ def _log_skipped_repeat(result: dict, selected: list[dict], tag: str,
             print(f"[WARN][novelty][{tag}] 확인 필요: repeat 판정이나 발송 이력에 유사 제목 없음 "
                   f"(최고 유사도 {score:.2f}): '{title}'", flush=True)
     if idxs:
+        STAGE_STATS[f"{tag}_repeat"] = (len(idxs), unverified)
         print(f"[INFO][novelty][{tag}] AI repeat 판정 {len(idxs)}건 "
               f"(이력 대조 확인 {len(idxs) - unverified}, 확인 필요 {unverified})", flush=True)
 
@@ -270,6 +283,7 @@ def _apply_sent_policy(items: list[dict], sent_context: list[dict] | None, tag: 
             analysis_stories.add(story)
         kept.append(it)
     counts = {k: sum(1 for it in kept if it.get("novelty") == k) for k in ("new_fact", "analysis")}
+    STAGE_STATS[f"{tag}_policy"] = (len(items), len(kept), counts["new_fact"], counts["analysis"])
     print(f"[INFO][novelty][{tag}] {len(items)} → {len(kept)} kept "
           f"(new_fact={counts['new_fact']}, analysis={counts['analysis']})", flush=True)
     return kept
@@ -393,36 +407,47 @@ def _call_gemini_once(model: str, system_prompt: str, user_message: str) -> str:
     thinking = None
     if _uses_thinking_level(model) and GEMINI_THINKING_LEVEL in ("minimal", "low", "medium", "high"):
         thinking = types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL.upper())
-    response = client.models.generate_content(
-        model=model,
-        contents=user_message,
-        config=types.GenerateContentConfig(
-            system_instruction=system_prompt,
-            max_output_tokens=MAX_TOKENS,
-            temperature=0.2,
-            response_mime_type="application/json",
-            thinking_config=thinking,
-        ),
-    )
-    _log_gemini_usage(model, response)
+    t0 = time.monotonic()
+    try:
+        response = client.models.generate_content(
+            model=model,
+            contents=user_message,
+            config=types.GenerateContentConfig(
+                system_instruction=system_prompt,
+                max_output_tokens=MAX_TOKENS,
+                temperature=0.2,
+                response_mime_type="application/json",
+                thinking_config=thinking,
+            ),
+        )
+    except Exception as e:
+        CALL_LOG.append({"model": model, "ok": False, "elapsed": round(time.monotonic() - t0, 1),
+                         "error": f"{type(e).__name__}: {str(e)[:90]}"})
+        raise
+    stats = _log_gemini_usage(model, response, time.monotonic() - t0)
+    CALL_LOG.append({"model": model, "ok": True, **stats})
     return response.text or ""
 
 
-def _log_gemini_usage(model: str, response) -> None:
-    """종료 사유와 토큰 사용량 기록. 응답 잘림(MAX_TOKENS) 진단용. 실패해도 무시."""
+def _log_gemini_usage(model: str, response, elapsed: float = 0.0) -> dict:
+    """종료 사유·토큰 사용량·소요 시간 기록. 응답 잘림(MAX_TOKENS) 진단용. 실패해도 무시."""
+    stats = {"elapsed": round(elapsed, 1)}
     try:
         cand = (response.candidates or [None])[0]
         finish = str(getattr(cand, "finish_reason", "") or "").split(".")[-1]
         um = response.usage_metadata
+        stats.update(finish=finish, prompt=getattr(um, "prompt_token_count", None),
+                     thoughts=getattr(um, "thoughts_token_count", None),
+                     output=getattr(um, "candidates_token_count", None))
         print(f"[INFO][gemini] model={model} thinking={GEMINI_THINKING_LEVEL if _uses_thinking_level(model) else '-'} "
-              f"finish={finish} tokens: prompt={getattr(um, 'prompt_token_count', None)} "
-              f"thoughts={getattr(um, 'thoughts_token_count', None)} "
-              f"output={getattr(um, 'candidates_token_count', None)}", flush=True)
+              f"finish={finish} tokens: prompt={stats['prompt']} "
+              f"thoughts={stats['thoughts']} output={stats['output']} elapsed={elapsed:.1f}s", flush=True)
         if finish == "MAX_TOKENS":
             print(f"[WARN][gemini] Response truncated at max_output_tokens={MAX_TOKENS}; "
                   f"trailing items may be lost.", flush=True)
     except Exception:
         pass
+    return stats
 
 
 def _call_gemini(system_prompt: str, user_message: str) -> str:

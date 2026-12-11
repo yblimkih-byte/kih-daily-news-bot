@@ -7,11 +7,20 @@ on:
         description: '이번 실행에만 쓸 Gemini 모델 ID (비우면 기본값 사용)'
         required: false
         default: ''
+      compare:
+        description: '모델 비교 시험(발송 없음). 모델:사고수준:출력한도 를 쉼표로 구분. 비우면 정상 발송'
+        required: false
+        default: ''
+      compare_hours:
+        description: '비교 시험에 쓸 기사 수집 기간(시간)'
+        required: false
+        default: '6'
 
 jobs:
   send-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # 비교 시험은 사고 수준이 높은 호출이 여러 번 있어 시간을 더 줌
+    timeout-minutes: ${{ fromJSON(inputs.compare != '' && '45' || '20') }}
     permissions:
       contents: write  # 락 파일 + 발송 이력 파일 commit/push 용
 
@@ -37,6 +46,8 @@ jobs:
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ inputs.gemini_model || vars.GEMINI_MODEL || 'gemini-3-flash-preview' }}
+          COMPARE_CONFIGS: ${{ inputs.compare }}
+          COMPARE_HOURS: ${{ inputs.compare_hours }}
 
           # ----- 채널 토글 -----
           ENABLE_KAKAO: ${{ vars.ENABLE_KAKAO || secrets.ENABLE_KAKAO || 'true' }}
@@ -67,7 +78,8 @@ jobs:
         run: python src/main.py
 
       - name: Commit state files if updated
-        if: always()
+        # 비교 시험(compare)은 발송하지 않으므로 상태 파일을 올리지 않음
+        if: always() && inputs.compare == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

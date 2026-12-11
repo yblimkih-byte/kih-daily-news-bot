@@ -335,6 +335,11 @@ def _link_items_to_articles(items: list[dict], articles: list[dict]) -> list[dic
 # --------------------------------------------------------------------------- #
 
 def main():
+    # 모델 비교 시험(수동 실행 입력 compare)이면 발송 없이 비교만 하고 종료
+    from model_compare import maybe_run_from_env
+    if maybe_run_from_env():
+        return
+
     now = datetime.now(KST)
     slot = determine_slot(now)
     off, off_reason = is_off_day(now)
