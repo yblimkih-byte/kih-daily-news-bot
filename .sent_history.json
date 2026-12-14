@@ -719,6 +719,126 @@
       "event_group": "regional-vc-policy-challenge",
       "kind": "new_fact",
       "summary": "지역 벤처투자 확대에도 기술창업 위축에 성과 제한"
+    },
+    {
+      "url_key": "https://it.chosun.com/news/articleView.html?idxno=3000000003300",
+      "title_key": "해킹막는다며해외거래차단나선증권사보안실효성글쎄",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "해킹 막는다며 해외거래 차단 나선 증권사… 보안 실효성 '글쎄'",
+      "story": "kis-overseas-ip-block",
+      "event_group": "kis-overseas-ip-block",
+      "kind": "new_fact",
+      "summary": "한투증권 해외 IP 접속 제한, 이용 불편·실효성 논란"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261214500247",
+      "title_key": "카디프생명자산늘수록적자커져한투품에서체질개선과제",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "카디프생명, 자산 늘수록 적자 커져…한투 품에서 체질 개선 과제",
+      "story": "kih-cardiff-life-acquisition",
+      "event_group": "kih-cardiff-financials",
+      "kind": "new_fact",
+      "summary": "한투지주 인수 카디프생명, 적자 확대·건전성 개선 과제"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261214500267",
+      "title_key": "원금지급을넘어투자자신뢰확보과제는",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "[IMA 출시 1년②] 원금 지급을 넘어…투자자 신뢰 확보 과제는",
+      "story": "kis-ima-1yr-4tn",
+      "event_group": "kis-ima-1yr-part2",
+      "kind": "analysis",
+      "summary": "한투증권 등 IMA 3사, 운용정보 공시·비교 편의 개선 과제"
+    },
+    {
+      "url_key": "https://enetnews.co.kr/news/articleView.html?idxno=57454",
+      "title_key": "미래에셋자산운용자산운용사12월1위삼성자산운용",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "[브랜드평판] 미래에셋자산운용, 자산운용사 12월 1위... 삼성자산운용...",
+      "story": "kim-brand-reputation-dec26",
+      "event_group": "kim-brand-reputation-dec26",
+      "kind": "new_fact",
+      "summary": "한투운용, 12월 자산운용사 브랜드평판 3위 유지"
+    },
+    {
+      "url_key": "https://jbnews.com/news/articleView.html?idxno=1518334",
+      "title_key": "청주대농지구복합개발본궤도아파트996세대조성",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "청주 대농지구 복합개발 본궤도…아파트 996세대 조성",
+      "story": "kis-cheongju-daenong-dev",
+      "event_group": "kis-cheongju-daenong-dev",
+      "kind": "new_fact",
+      "summary": "한투증권 컨소시엄, 23일 청주 대농지구 개발 사업협약 체결"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009344463?sid=101",
+      "title_key": "삼성전자주가해외서먼저결정될라주식토큰화경쟁",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "\"삼성전자 주가, 해외서 먼저 결정될라\"…주식 토큰화 경쟁",
+      "story": "kis-sto-strategy-2026",
+      "event_group": "kis-sto-prep-progress",
+      "kind": "new_fact",
+      "summary": "한투증권, 토큰증권 발행사·투자자 확보 및 비상장주 선정 완료"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004692713?sid=101",
+      "title_key": "매매유인없나시황방송도사전검토증권사유튜브규제",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "[단독] ‘매매 유인 없나’ 시황 방송도 사전 검토…증권사 유튜브 규제...",
+      "story": "kofia-youtube-etf-ad-review",
+      "event_group": "kofia-youtube-etf-ad-review",
+      "kind": "new_fact",
+      "summary": "금융당국·금투협, 증권사 유튜브·ETF 광고 사전심사"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/374/0000549337?sid=101",
+      "title_key": "공개매수참여개인주주세부담줄인다양도세완화추진",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "공개매수 참여 개인주주 세 부담 줄인다…양도세 완화 추진",
+      "story": "tender-offer-tax-relief",
+      "event_group": "tender-offer-tax-relief",
+      "kind": "new_fact",
+      "summary": "공개매수 참여 개인주주 양도세 완화 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016498897?sid=101",
+      "title_key": "모태펀드도초기기업투자위축청산지연에2조원넘게묶여",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
+      "story": "fof-early-stage-slump",
+      "event_group": "fof-early-stage-slump",
+      "kind": "new_fact",
+      "summary": "모태펀드 초기투자 위축에 정부 전용예산 7.5배 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/469/0000971422?sid=101",
+      "title_key": "증시부양에도동원미래기금130조여유자금투자처사실상무제한",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "증시 부양에도 동원?… 미래기금 130조 여유자금 투자처 사실상 무제한",
+      "story": "future-fund-130tn-investment",
+      "event_group": "future-fund-130tn-investment",
+      "kind": "new_fact",
+      "summary": "미래기금 130조 여유자금 증시 등 투자 확대 논란"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/215/0001276198?sid=101",
+      "title_key": "외국계10곳에물었다韓금융주저평가의이유",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "외국계 10곳에 물었다…韓금융주 저평가의 이유",
+      "story": "korean-finance-undervaluation",
+      "event_group": "korean-finance-undervaluation",
+      "kind": "new_fact",
+      "summary": "외국계 운용사, 자본규제 등 韓금융주 저평가 지적"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/022/0004183035?sid=110",
+      "title_key": "단종레에막힌etf구제",
+      "sent_at": "2026-12-15T07:42:30.125378+09:00",
+      "title_preview": "[기자가만난세상] ‘단종레’에 막힌 ETF 구제",
+      "story": "single-stock-lev-etf-2026",
+      "event_group": "single-stock-lev-etf-delay",
+      "kind": "analysis",
+      "summary": "단종레 사태 여파로 ETF 규제 완화 지연"
     }
   ]
 }
