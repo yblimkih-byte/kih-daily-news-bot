@@ -1,176 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://n.news.naver.com/mnews/article/138/0002251802?sid=101",
-      "title_key": "3분기순익72급감현대차證한국금융지주목표가176하향",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "“3분기 순익 72% 급감”…현대차證, 한국금융지주 목표가 17.6% 하향",
-      "story": "kih-q3-earnings-2026",
-      "event_group": "kivam-q3-loss-2026",
-      "kind": "new_fact",
-      "summary": "3분기 순이익 400억원 적자 전환"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/003/0014378000?sid=101",
-      "title_key": "거래소지분제한시끄러운데도묵묵부답닥사무대응에눈총",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "거래소 지분 제한 시끄러운데도 '묵묵부답'…닥사, 무대응에 눈총",
-      "story": "kis-crypto-strategy",
-      "event_group": "kis-crypto-exchange-stake-issue",
-      "kind": "new_fact",
-      "summary": "코인원 주요 주주로서 거래소 지분 제한 논란"
-    },
-    {
-      "url_key": "https://newsmap.co.kr/news/articleView.html?idxno=6728",
-      "title_key": "한국투자증권가락동교육센터서오프라인주식투자자교육실시",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "한국투자증권, 가락동 교육센터서 오프라인 주식 투자자 교육 실시",
-      "story": "kis-investor-education-2027",
-      "event_group": "kis-investor-education-2027",
-      "kind": "new_fact",
-      "summary": "내년 1월 개인 고객 대상 주식 투자자 교육"
-    },
-    {
-      "url_key": "https://smarttoday.co.kr/ko-kr/articles/114538",
-      "title_key": "한국투자신탁운용ace월중배당etf12월분배금내역",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "[표] 한국투자신탁운용 ACE 월중 배당 ETF 12월 분배금 내역",
-      "story": "kim-ace-etf-dividend-dec",
-      "event_group": "kim-ace-etf-dividend-dec",
-      "kind": "new_fact",
-      "summary": "ACE 월중 배당 ETF 4종 12월 분배금 공지"
-    },
-    {
-      "url_key": "https://cbci.co.kr/news/articleView.html?idxno=635408",
-      "title_key": "저축은행브랜드평판2026년12월빅데이터1위교보sbi저축은행2위",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "저축은행 브랜드평판 2026년 12월 빅데이터…1위 교보SBI저축은행·2위 ...",
-      "story": "kisb-brand-reputation-dec",
-      "event_group": "kisb-brand-reputation-dec",
-      "kind": "new_fact",
-      "summary": "12월 저축은행 브랜드평판 6위 기록"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/015/0005364690?sid=101",
-      "title_key": "한투2년숙고끝에카디프생명인수본계약보험업진출결",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "[단독] 한투, 2년 숙고 끝에 카디프생명 인수 본계약…보험업 진출 ‘결...",
-      "story": "kih-cardiff-life-acquisition",
-      "event_group": "kih-cardiff-life-acquisition",
-      "kind": "new_fact",
-      "summary": "BNP파리바카디프생명 인수 본계약 체결"
-    },
-    {
-      "url_key": "https://press9.kr/news/articleView.html?idxno=88208",
-      "title_key": "미래에셋증권발행어음잔액10조원돌파2위kb증권과격차좁혀",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "미래에셋증권 발행어음 잔액 10조원 돌파, 2위 KB증권과 격차 좁혀",
-      "story": "kis-issuance-draft-no1",
-      "event_group": "kis-issuance-draft-no1",
-      "kind": "new_fact",
-      "summary": "발행어음 잔액 21조원 기록하며 업계 1위"
-    },
-    {
-      "url_key": "https://finomy.com/news/articleView.html?idxno=269654",
-      "title_key": "증권사퇴직연금적립금160조원돌파점유율30육박",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "증권사, 퇴직연금 적립금 160조원 돌파···점유율 30% 육박",
-      "story": "kis-pension-aum-growth-2026",
-      "event_group": "kis-pension-aum-growth-2026",
-      "kind": "new_fact",
-      "summary": "증권사 퇴직연금 적립금 160조원 돌파"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005454030?sid=102",
-      "title_key": "법무법인바른제2회esgopl라운드테이블성료",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "법무법인 바른, '제2회 ESG OPL 라운드테이블' 성료",
-      "story": "capital-market-act-reform-2026",
-      "event_group": "esg-disclosure-act-pass",
-      "kind": "new_fact",
-      "summary": "ESG 공시 의무화 자본시장법 개정안 정무위 통과"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006423911?sid=101",
-      "title_key": "토큰증권열리는데담을상품없다오늘與대책토론회",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "“토큰증권 열리는데 담을 상품 없다”…오늘 與 대책 토론회",
-      "story": "kis-sto-infrastructure-2026",
-      "event_group": "sto-policy-debate-2026",
-      "kind": "new_fact",
-      "summary": "여당, 토큰증권 하위법령 보완 과제 점검 토론회 개최"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/374/0000548844?sid=101",
-      "title_key": "카드사중도상환1고정비없앤다내년1분기부담뚝",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "[단독] 카드사, 중도상환 1% 고정비 없앤다…내년 1분기 부담 '뚝'",
-      "story": "credit-finance-unfair-terms-correction",
-      "event_group": "card-prepayment-fee-cut",
-      "kind": "new_fact",
-      "summary": "금감원, 내년 1분기 카드사 대출 중도상환수수료 인하"
-    },
-    {
-      "url_key": "https://news.mtn.co.kr/article/2026121110154998898",
-      "title_key": "금감원nhn클라우드금융고객사점검금융권피해확산차단",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "금감원, NHN클라우드 금융 고객사 점검…금융권 피해 확산 차단",
-      "story": "financial-security-incident-2026",
-      "event_group": "nhn-cloud-security-check",
-      "kind": "new_fact",
-      "summary": "금감원, NHN클라우드 해킹 관련 저축은행 등 현장점검"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/008/0005454115?sid=101",
-      "title_key": "중기부산업부현대차85조원규모미래차전환협력사상생협력",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 ...",
-      "story": "k-venture-investment-connect-2026",
-      "event_group": "hyundai-future-car-fund",
-      "kind": "new_fact",
-      "summary": "정부·현대차, 8.5조 규모 미래차 상생 펀드 조성"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/123/0002395966?sid=101",
-      "title_key": "생산적금융대기업쏠림지적에금융위자금조달특성고려해야",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "생산적금융 '대기업 쏠림' 지적에…금융위 \"자금조달 특성 고려해야\"",
-      "story": "capital-market-reform-2026",
-      "event_group": "fsc-immunity-expansion",
-      "kind": "new_fact",
-      "summary": "금융위, 정책 펀드 참여 금융사 면책 범위 확대"
-    },
-    {
-      "url_key": "https://thelec.kr/news/articleView.html?idxno=66705",
-      "title_key": "거래소파두상장전두달매출1600만원자료받았었다",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "거래소, 파두 상장 전 '두 달 매출 1600만원' 자료 받았었다",
-      "story": "fadu-ipo-fraud-case",
-      "event_group": "fadu-ipo-lawsuit-update",
-      "kind": "new_fact",
-      "summary": "거래소, 파두 상장 전 매출 급감 자료 수령 정황 포착"
-    },
-    {
-      "url_key": "https://naeil.com/news/read/612087",
-      "title_key": "사모대출구원투수된미퇴직연금",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "사모대출 구원투수 된 미 퇴직연금",
-      "story": "global-pension-regulation-trend",
-      "event_group": "us-pension-private-debt",
-      "kind": "new_fact",
-      "summary": "미국 트럼프 행정부, 퇴직연금 사모대출 편입 규제 완화"
-    },
-    {
-      "url_key": "https://the-biz.co.kr/news/articleView.html?idxno=733259",
-      "title_key": "금융위출범이후최대폭1급승진예고정책자본시장실무진재",
-      "sent_at": "2026-12-11T13:31:41.892981+09:00",
-      "title_preview": "금융위, 출범 이후 최대 폭 1급 승진 예고… 정책·자본시장 실무진 재...",
-      "story": "fsc-governance-2026",
-      "event_group": "fsc-personnel-reshuffle",
-      "kind": "new_fact",
-      "summary": "금융위, 자본시장 실무진 포함 대규모 1급 승진 예고"
-    },
-    {
       "url_key": "https://ftoday.co.kr/news/articleView.html?idxno=371838",
       "title_key": "증권사신용공여이자26조빚투감소에수익증가세꺾이나",
       "sent_at": "2026-12-11T17:03:12.929726+09:00",
@@ -639,6 +469,86 @@
       "event_group": "daejeon-venture-fund-2026",
       "kind": "new_fact",
       "summary": "대전시, 올해 안에 235억 벤처 출자사업 공고 예정"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449446",
+      "title_key": "만스피간다더니반토막극과극달린여의도",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "[증권가 10대 뉴스] 만스피 간다더니 반토막…'극과극' 달린 여의도",
+      "story": "kis-year-end-top10-news",
+      "event_group": "kis-year-end-top10-news",
+      "kind": "new_fact",
+      "summary": "한투증권 등 5개사 중수청 고발…증권가 10대 뉴스"
+    },
+    {
+      "url_key": "https://job-post.co.kr/news/articleView.html?idxno=244890",
+      "title_key": "hl디앤아이한라라비움한강1년째계약0건1300억책임분양부담",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "HL디앤아이한라, '라비움 한강' 1년째 계약 0건… 1300억 책임분양 부담...",
+      "story": "kiret-ravium-hangang-unsold",
+      "event_group": "kiret-ravium-hangang-unsold",
+      "kind": "new_fact",
+      "summary": "한투부동산신탁 수탁 '라비움 한강' 1년째 계약 0건"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026121410554746429",
+      "title_key": "허리줄이고실무조직키우고대형증권사경영효율화속도",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "'허리' 줄이고 실무조직 키우고…대형 증권사 경영 효율화 속도",
+      "story": "kis-org-restructure-2026",
+      "event_group": "kis-org-restructure-2026",
+      "kind": "new_fact",
+      "summary": "한투증권 실무조직 확대·글로벌 기획 지주 이관"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174596",
+      "title_key": "앤트로픽나스닥100입성국내etf25조원도재편",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편",
+      "story": "kim-nasdaq100-etf-rebalance",
+      "event_group": "kim-nasdaq100-etf-rebalance",
+      "kind": "new_fact",
+      "summary": "앤트로픽 나스닥100 입성에 ACE ETF 등 재편"
+    },
+    {
+      "url_key": "https://platum.kr/archives/300986",
+      "title_key": "알리타메드14억원시드투자유치차세대심혈관의료기기국산화도",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "알리타메드, 14억원 시드 투자유치… 차세대 심혈관 의료기기 국산화 도...",
+      "story": "kiac-alitamed-seed-invest",
+      "event_group": "kiac-alitamed-seed-invest",
+      "kind": "new_fact",
+      "summary": "한투AC, 의료기기 개발사 알리타메드 시드 투자 참여"
+    },
+    {
+      "url_key": "https://theguru.co.kr/news/article.html?no=111008",
+      "title_key": "신한은행한투운용베트남자산관리사업맞손고액자산가공략",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "신한은행·한투운용, 베트남 자산관리 사업 맞손…고액 자산가 공략",
+      "story": "kim-shinhan-vietnam-coop",
+      "event_group": "kim-shinhan-vietnam-coop",
+      "kind": "new_fact",
+      "summary": "한투운용 베트남법인, 신한베트남은행과 자산관리 협력"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014381498?sid=101",
+      "title_key": "리포트내고차명계좌로주식매도현대차證과징금과태료17억",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "리포트 내고 차명계좌로 주식 매도…현대차證, 과징금·과태료 17억",
+      "story": "hmc-sec-sanction-2026",
+      "event_group": "hmc-sec-sanction-2026",
+      "kind": "new_fact",
+      "summary": "금융당국, 자본시장법 위반 현대차증권에 17억 제재"
+    },
+    {
+      "url_key": "https://metroseoul.co.kr/article/20261214500424",
+      "title_key": "상법개정에도주주보호제자리조직개편공시7건중1건정정",
+      "sent_at": "2026-12-14T13:33:21.065209+09:00",
+      "title_preview": "상법 개정에도 주주보호 ‘제자리’...조직개편 공시 7건 중 1건 정정",
+      "story": "fss-reorg-disclosure-2026",
+      "event_group": "fss-reorg-disclosure-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 조직개편 공시 13.6% 정정 및 안내 강화"
     }
   ]
 }
