@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://n.news.naver.com/mnews/article/016/0002736126?sid=101",
-      "title_key": "2028년디지털자산기본법시행전토큰화인프라갖춰야크립토360",
-      "sent_at": "2026-12-12T17:02:13.604205+09:00",
-      "title_preview": "“2028년 디지털자산기본법 시행 전 토큰화 인프라 갖춰야” [크립토360...",
-      "story": "kis-sto-infrastructure-2026",
-      "event_group": "sto-tokenization-forum-2026",
-      "kind": "analysis",
-      "summary": "토큰증권 정책토론회서 MMF·채권 토큰화 및 인가 필요성 논의"
-    },
-    {
       "url_key": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612131111588580044",
       "title_key": "한국투자금융지주카디프생명인수한투증권공조늘어날까",
       "sent_at": "2026-12-13T17:02:00.871064+09:00",
@@ -1119,6 +1109,196 @@
       "event_group": "kofia-re-finance-course-open",
       "kind": "new_fact",
       "summary": "금투협, 부동산 개발·금융 실무 교육생 모집"
+    },
+    {
+      "url_key": "https://m-i.kr/news/articleView.html?idxno=2031333",
+      "title_key": "해킹뒤보안투자계획그대로상장만서두르는이나인페이",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "해킹 뒤 보안 투자 계획 그대로 상장만 서두르는 '이나인페이'",
+      "story": "kis-ipo-e9pay-hacking",
+      "event_group": "kis-ipo-e9pay-hacking-update",
+      "kind": "new_fact",
+      "summary": "한투증권, 해킹 사고 발생한 이나인페이 상장 주관 강행 논란"
+    },
+    {
+      "url_key": "https://the-stock.kr/news/articleView.html?idxno=34097",
+      "title_key": "김남구의ipo명가김성환체제서금갔다",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "[격변의 한국투자증권] 김남구의 'IPO 명가', 김성환 체제서 금 갔다",
+      "story": "kis-ipo-ranking-2026",
+      "event_group": "kis-ipo-reputation-analysis",
+      "kind": "analysis",
+      "summary": "김성환 사장 취임 후 한투증권 IPO 명가 위상 흔들린다는 분석 제기"
+    },
+    {
+      "url_key": "https://whitepaper.co.kr/news/articleView.html?idxno=269757",
+      "title_key": "한신평한투지주카디프생명지분인수가신용도에미치는영향제한",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "한신평 \"한투지주, 카디프생명 지분 인수가 신용도에 미치는 영향 제한...",
+      "story": "kih-cardiff-life-acquisition",
+      "event_group": "kih-cardiff-rating-hsp",
+      "kind": "new_fact",
+      "summary": "한신평, 카디프생명 인수가 한투지주 신용도에 미치는 영향 제한적"
+    },
+    {
+      "url_key": "https://newsfreezone.co.kr/news/articleView.html?idxno=724251",
+      "title_key": "kb금융금융공학통이현경주목연금etf돌파구찾을까",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "KB금융, '금융공학통' 이현경 주목···연금·ETF 돌파구 찾을까",
+      "story": "kim-kb-m-s-competition",
+      "event_group": "kim-kb-m-s-competition",
+      "kind": "new_fact",
+      "summary": "한투운용, KB자산운용과 ETF 시장 점유율 3위 확보 경쟁 치열"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006425820?sid=101",
+      "title_key": "상고하저뚜렷4분기주요증권사영업익4000억밑돌듯",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "‘상고하저’ 뚜렷…4분기 주요 증권사 영업익 4000억 밑돌 듯",
+      "story": "kis-q4-earnings-outlook",
+      "event_group": "kis-q4-earnings-outlook",
+      "kind": "new_fact",
+      "summary": "한투증권 등 주요 증권사 4분기 영업이익 4000억 하회 전망"
+    },
+    {
+      "url_key": "https://greenpostkorea.co.kr/news/articleView.html?idxno=308370",
+      "title_key": "한국투자증권비대면cma2주만에1000억주말금융수요잡는다",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "한국투자증권, 비대면 CMA 2주 만에 1000억··· 주말 금융 수요 잡는다",
+      "story": "kis-cma-100bn-milestone",
+      "event_group": "kis-cma-100bn-milestone",
+      "kind": "new_fact",
+      "summary": "한투증권, 비대면 CMA 잔고 서비스 출시 2주 만에 1000억 돌파"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005856771?sid=101",
+      "title_key": "질적성숙이룬자본시장혁신신뢰밸류업빛났",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "[2026자본투자대상]질적 성숙 이룬 자본시장…'혁신·신뢰·밸류업' 빛났...",
+      "story": "kih-capital-investment-awards-2026",
+      "event_group": "kih-capital-investment-awards-2026",
+      "kind": "new_fact",
+      "summary": "한투증권·운용, 2026 자본투자대상 퇴직연금·베스트펀드상 수상"
+    },
+    {
+      "url_key": "https://pennmike.com/news/articleView.html?idxno=134425",
+      "title_key": "대통령이재용최태원직거래에경제4단체무용지물",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "[재계핫이슈] 대통령, 이재용 최태원 '직거래'에 경제4단체 '무용지물'",
+      "story": "kih-chairman-fki-candidate",
+      "event_group": "kih-chairman-fki-candidate",
+      "kind": "new_fact",
+      "summary": "김남구 회장, 한경협 차기 회장 후보군으로 거론"
+    },
+    {
+      "url_key": "https://m-i.kr/news/articleView.html?idxno=2031113",
+      "title_key": "저축은행의귀환연4대예금들고돌아왔다",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "저축은행의 귀환…연 4%대 예금 들고 돌아왔다",
+      "story": "kisb-4pct-deposit",
+      "event_group": "kisb-4pct-deposit",
+      "kind": "new_fact",
+      "summary": "한투저축은행, 연 4.1% 금리 정기예금 출시로 금융지주 계열 중 최고"
+    },
+    {
+      "url_key": "https://e-science.co.kr/news/articleView.html?idxno=142323",
+      "title_key": "78리서치랩공격시뮬레이션넘어상시위협관리로ai보안솔루션",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "78리서치랩, 공격 시뮬레이션 넘어 '상시 위협 관리'로…AI 보안 솔루션...",
+      "story": "kiac-78researchlab-invest",
+      "event_group": "kiac-78researchlab-invest",
+      "kind": "new_fact",
+      "summary": "한투AC, AI 보안 솔루션 기업 78리서치랩 시리즈A 투자 참여"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/079/0004220467?sid=101",
+      "title_key": "김성환한투증권사장사람살리는금융릴레이캠페인동참",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "김성환 한투증권 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "story": "kis-ceo-relay-campaign",
+      "event_group": "kis-ceo-relay-campaign",
+      "kind": "new_fact",
+      "summary": "김성환 한투증권 사장, 불법사금융 예방 ‘사람 살리는 금융’ 캠페인 동참"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005455584?sid=101",
+      "title_key": "자본시장위재경부와회동주가누르기방지실효성논의",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "자본시장위, 재경부와 회동…'주가 누르기 방지' 실효성 논의",
+      "story": "capital-market-reform-2026",
+      "event_group": "capital-market-reform-meeting",
+      "kind": "new_fact",
+      "summary": "자본시장위-재경부 회동, 주가누르기 방지 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003497131?sid=101",
+      "title_key": "조희대탄핵후폭풍에디지털금융입법올스톱스테이코인sto활성",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "조희대 탄핵 후폭풍에 디지털금융 입법 '올스톱'…스테이코인·STO 활성...",
+      "story": "year-end-finance-bills-stall",
+      "event_group": "digital-finance-bill-stall",
+      "kind": "new_fact",
+      "summary": "조희대 탄핵 여파에 디지털금융·STO 입법 중단"
+    },
+    {
+      "url_key": "https://4th.kr/news/articleView.html?idxno=2124220",
+      "title_key": "esg공시의무화임박제약바이오데이터검증체계구축경쟁",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "ESG 공시 의무화 임박…제약바이오, 데이터 검증체계 구축 경쟁",
+      "story": "esg-disclosure-mandate-2026",
+      "event_group": "esg-disclosure-2028-timeline",
+      "kind": "new_fact",
+      "summary": "2028년부터 10조 이상 상장사 ESG 공시 의무화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005455677?sid=101",
+      "title_key": "ai가알아서예금갈아탄다금융당국도현재규제맞나고민",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "AI가 알아서 예금 갈아탄다…금융당국도 \"현재 규제 맞나 고민\"",
+      "story": "financial-holding-ai-data-reg",
+      "event_group": "ai-deposit-lcr-regulation",
+      "kind": "new_fact",
+      "summary": "금융당국, AI 예금 이동 대비 LCR 규제 보완 검토"
+    },
+    {
+      "url_key": "https://greened.kr/news/articleView.html?idxno=357530",
+      "title_key": "저축은행연체율622조4000억원털어내고도연초보다높아졌다",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "저축은행 연체율 6.2%, 2조4000억원 털어내고도 연초보다 높아졌다",
+      "story": "kisb-4pct-deposit",
+      "event_group": "savings-bank-delinquency-6pct",
+      "kind": "new_fact",
+      "summary": "저축은행 연체율 6.2% 기록, 건전성 관리 비상"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026121512483974210",
+      "title_key": "새마을금고중앙회저축은행중앙회수천억들여전산망재구축하는",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "새마을금고중앙회·저축은행중앙회, 수천억 들여 '전산망' 재구축하는 ...",
+      "story": "savings-bank-it-rebuild-2026",
+      "event_group": "savings-bank-it-overhaul",
+      "kind": "new_fact",
+      "summary": "저축은행중앙회, 보안관제 자체 운영 등 전산 재구축"
+    },
+    {
+      "url_key": "https://businesskorea.co.kr/news/articleView.html?idxno=283777",
+      "title_key": "미국ai투자부채급증한국반도체및금융시장에위험",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "[시장 분석] 미국 AI 투자 부채 급증…한국 반도체 및 금융시장에 위험...",
+      "story": "global-monetary-tightening",
+      "event_group": "kiep-ai-debt-risk-report",
+      "kind": "new_fact",
+      "summary": "KIEP, 미국 AI 투자 부채 급증에 따른 리스크 경고"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003497160?sid=102",
+      "title_key": "충북도창업펀드투자넘어기업성장까지지역창업생태계고도화",
+      "sent_at": "2026-12-15T17:05:30.958294+09:00",
+      "title_preview": "충북도, 창업펀드 투자 넘어 기업 성장까지…지역 창업생태계 고도화",
+      "story": "regional-vc-policy-challenge",
+      "event_group": "chungbuk-startup-fund-plan",
+      "kind": "new_fact",
+      "summary": "충북도, 지역 창업펀드 연계 성장 지원 고도화"
     }
   ]
 }
