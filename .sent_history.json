@@ -839,6 +839,96 @@
       "event_group": "single-stock-lev-etf-delay",
       "kind": "analysis",
       "summary": "단종레 사태 여파로 ETF 규제 완화 지연"
+    },
+    {
+      "url_key": "https://the-stock.kr/news/articleView.html?idxno=34086",
+      "title_key": "김성환ib체제수수료벌고투자로까먹나",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "[격변의 한투 IPO] 김성환 IB 체제, 수수료 벌고 투자로 까먹나",
+      "story": "kis-ib-investment-risk",
+      "event_group": "kis-ib-investment-risk",
+      "kind": "new_fact",
+      "summary": "한투증권 김성환 IB 체제, 투자 손익 우려 제기"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174629",
+      "title_key": "카디프생명품고투자재원기대한한투지주보험료유입부터숙제",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "카디프생명 품고 투자재원 기대한 한투지주, 보험료 유입부터 숙제",
+      "story": "kih-cardiff-life-acquisition",
+      "event_group": "kih-cardiff-premium-issue",
+      "kind": "new_fact",
+      "summary": "한투지주 인수 카디프생명, 일시납 97%·재원 한계"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005856333?sid=101",
+      "title_key": "한투운용aceetf투자키워드로sheep제시",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "한투운용, ACE ETF 투자 키워드로 'S.H.E.E.P' 제시",
+      "story": "kim-2027-etf-sheep",
+      "event_group": "kim-2027-etf-sheep",
+      "kind": "new_fact",
+      "summary": "한투운용, 2027년 ETF 투자 키워드 'SHEEP' 제시"
+    },
+    {
+      "url_key": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065570666265891",
+      "title_key": "미래에셋증권키움증권양강구도k브랜드지수증권사부문top10",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "미래에셋증권-키움증권 ‘양강 구도’…K-브랜드지수 증권사 부문 TOP10...",
+      "story": "kis-kbrand-index-dec26",
+      "event_group": "kis-kbrand-index-dec26",
+      "kind": "new_fact",
+      "summary": "한투증권, K-브랜드지수 증권사 부문 3위 기록"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005856347?sid=101",
+      "title_key": "리츠민원35배로늘었는데금감원10년간검사는한번각자도",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "[단독]리츠 민원 3.5배로 늘었는데…금감원, 10년간 검사는 한번[각자도...",
+      "story": "reits-fss-supervision-gap",
+      "event_group": "reits-fss-supervision-gap",
+      "kind": "new_fact",
+      "summary": "리츠 민원 급증에도 금감원 검사 10년간 1회"
+    },
+    {
+      "url_key": "https://straightnews.co.kr/news/articleView.html?idxno=317692",
+      "title_key": "ai기본법제재유예연장요구금융앱고지표시의무는유지",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "AI 기본법 제재 유예 연장 요구…금융 앱 고지·표시 의무는 유지",
+      "story": "ai-basic-act-finance-reg",
+      "event_group": "ai-basic-act-finance-reg",
+      "kind": "new_fact",
+      "summary": "AI 기본법 제재 유예 요구 속 금융 앱 고지 의무 유지"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/648/0000053526?sid=101",
+      "title_key": "벤처기업에더투자해달라는정부연기금의고민은",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "벤처기업에 더 투자해달라는 정부...연기금의 고민은",
+      "story": "pension-fund-vc-push",
+      "event_group": "pension-fund-vc-push",
+      "kind": "new_fact",
+      "summary": "정부 연기금 벤처투자 확대 주문에 수익률 고민"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009345012?sid=101",
+      "title_key": "홈플롯데카드이어미공개정보유출mbk내부통제역량또논란",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "홈플·롯데카드 이어 미공개정보 유출…MBK 내부통제 역량 또 논란",
+      "story": "mbk-insider-trading-ruling",
+      "event_group": "mbk-insider-trading-ruling",
+      "kind": "new_fact",
+      "summary": "대법원, MBK 계열사 직원 미공개정보 유죄 확정"
+    },
+    {
+      "url_key": "https://raonnews.com/news/article.html?no=63628",
+      "title_key": "美싱크탱크g20스테이블코인상호인정韓의장국때도논의",
+      "sent_at": "2026-12-15T09:12:08.687692+09:00",
+      "title_preview": "美 싱크탱크 \"G20 스테이블코인 상호인정\"…韓 의장국 때도 논의",
+      "story": "g20-stablecoin-fsc-rule",
+      "event_group": "g20-stablecoin-fsc-rule",
+      "kind": "new_fact",
+      "summary": "G20 스테이블코인 논의 속 국내 금융위 인가 기준 주목"
     }
   ]
 }
