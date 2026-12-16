@@ -1659,6 +1659,146 @@
       "event_group": "fh-prudential-reg-review",
       "kind": "new_fact",
       "summary": "한미일 금융주 하락 속 당국 건전성 규제 완화 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006426209?sid=101",
+      "title_key": "해킹피해반영했나리서치알음이나인페이공모가재산정해야",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "해킹 피해 반영했나…리서치알음 \"이나인페이 공모가 재산정해야\"",
+      "story": "kis-ipo-e9pay-hacking",
+      "event_group": "kis-e9pay-ipo-valuation",
+      "kind": "new_fact",
+      "summary": "리서치알음 \"이나인페이 공모가 고평가·재산정 필요\""
+    },
+    {
+      "url_key": "https://newsworks.co.kr/news/articleView.html?idxno=906862",
+      "title_key": "자산운용사ceo연임시험대실적보다지주사기류주목",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "자산운용사 CEO 연임 시험대…실적보다 지주사 기류 주목",
+      "story": "kim-ceo-bae-renewal-2027",
+      "event_group": "kim-ceo-bae-renewal-2027",
+      "kind": "new_fact",
+      "summary": "배재규 한투운용 대표, 내년 3월 임기 만료·5연임 도전"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261216500185",
+      "title_key": "해킹당한저축은행고객금융사기피해1000만원까지보상",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "해킹 당한 저축은행, 고객 금융사기 피해 1000만원까지 보상",
+      "story": "kisb-hacking-compensation",
+      "event_group": "kisb-hacking-compensation",
+      "kind": "new_fact",
+      "summary": "한투저축은행 등, 해킹 피싱 피해 최대 1000만원 보상"
+    },
+    {
+      "url_key": "https://newsfc.co.kr/news/articleView.html?idxno=83188",
+      "title_key": "씨메스로보틱스내년기존대형고객사내레퍼런스확산전략",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "씨메스로보틱스, 내년 '기존 대형 고객사 내' 레퍼런스 확산 전략",
+      "story": "kip-cmes-robotics-invest",
+      "event_group": "kip-cmes-robotics-invest",
+      "kind": "new_fact",
+      "summary": "한투파트너스 등, 씨메스로보틱스 200억 CB·CPS 투자"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014386299?sid=101",
+      "title_key": "투자열기사라진단일종목레버리지당국20주매매제한유보가닥",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "투자 열기 사라진 단일종목레버리지…당국 '20주 매매 제한' 유보 가닥",
+      "story": "single-stock-lev-etf-2026",
+      "event_group": "fsc-single-stock-etf-hold",
+      "kind": "new_fact",
+      "summary": "금융당국, 단일종목 레버리지 ETF 매매 제한 유보 가닥"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005857271?sid=101",
+      "title_key": "한은pf대출축소하면연쇄부실더키운다보험사는2배충격유발",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "한은 \"PF 대출 축소하면 연쇄 부실 더 키운다…보험사는 2배 충격 유발\"",
+      "story": "bok-pf-contagion-warning",
+      "event_group": "bok-pf-contagion-2026",
+      "kind": "new_fact",
+      "summary": "한은, 부동산 PF 대출 회수 시 금융권 연쇄 부실 경고"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001211989?sid=101",
+      "title_key": "금감원정보칸막이낮춘다옆부서직원도감독정보요청",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "금감원, ‘정보 칸막이’ 낮춘다… 옆 부서 직원도 감독정보 요청",
+      "story": "fss-info-sharing-reform",
+      "event_group": "fss-info-sharing-reform",
+      "kind": "new_fact",
+      "summary": "금감원, 부서 간 감독·검사 정보 공유 확대 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/215/0001276406?sid=100",
+      "title_key": "與정무위野정쟁에민생외면신탁업공청회무산",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "與정무위 \"野, 정쟁에 민생 외면\"…신탁업 공청회 무산",
+      "story": "trust-industry-innovation-bills",
+      "event_group": "trust-bills-hearing-cancel",
+      "kind": "new_fact",
+      "summary": "정무위, 신탁업 활성화 5법 공청회 여야 대치로 무산"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009348171?sid=101",
+      "title_key": "디지털자산법인거래etf규제풀고거래소지분제한재검토해야",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "\"디지털자산 법인 거래·ETF 규제 풀고 거래소 지분 제한 재검토해야\"",
+      "story": "digital-asset-ownership-cap",
+      "event_group": "kcci-digital-asset-proposal",
+      "kind": "new_fact",
+      "summary": "대한상의, 디지털자산 법인거래·현물 ETF 허용 건의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005619944?sid=101",
+      "title_key": "중복상장규제에fi엑시트비상삼일pwc투자단계부터대비fn마켓",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "중복상장 규제에 FI 엑시트 비상…삼일PwC \"투자 단계부터 대비\" [fn마켓...",
+      "story": "duplicate-listing-fi-exit",
+      "event_group": "samil-pwc-fi-exit-seminar",
+      "kind": "new_fact",
+      "summary": "삼일PwC, 중복상장 규제에 따른 FI 엑시트 대비 제언"
+    },
+    {
+      "url_key": "https://straightnews.co.kr/news/articleView.html?idxno=317829",
+      "title_key": "금리재인상속포용온렌딩추진중저신용자이자절감얼마나",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "금리 재인상 속 '포용 온렌딩' 추진…중저신용자 이자 절감 얼마나",
+      "story": "fsc-inclusive-onlending-2026",
+      "event_group": "fsc-inclusive-onlending-2026",
+      "kind": "new_fact",
+      "summary": "금융위, 중저신용자 이자 절감 포용 온렌딩 사업자 모집"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005619986?sid=101",
+      "title_key": "내년국고채3년물41전망금융권고금리發수익성건전성이중고",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "내년 국고채 3년물 4.1% 전망…금융권, 고금리發 수익성·건전성 '이중고...",
+      "story": "deloitte-finance-outlook-2027",
+      "event_group": "deloitte-2027-outlook",
+      "kind": "new_fact",
+      "summary": "딜로이트, 내년 고금리로 금융권 수익·건전성 악화 전망"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009347878?sid=101",
+      "title_key": "원화스테이블코인준비자산100여도코인런에취약법안보완필",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "원화 스테이블코인, 준비자산 100%여도 '코인런'에 취약…법안 보완 필...",
+      "story": "krw-stablecoin-run-risk",
+      "event_group": "krw-stablecoin-run-risk",
+      "kind": "new_fact",
+      "summary": "연구기관, 원화 스테이블코인 코인런 대비 법안 보완 제언"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449799",
+      "title_key": "전통ib부진속조단위ma로돌파구",
+      "sent_at": "2026-12-16T13:32:52.507746+09:00",
+      "title_preview": "[IB 10대 뉴스] 전통 IB 부진 속 '조 단위' M&A로 돌파구",
+      "story": "ib-2026-year-end-review",
+      "event_group": "moef-offshore-ib-crackdown",
+      "kind": "new_fact",
+      "summary": "재경부, 무인가 역외 외국계 IB 한국물 영업 단속 강화"
     }
   ]
 }
