@@ -1559,6 +1559,106 @@
       "event_group": "fh-ceo-reshuffle-2026",
       "kind": "new_fact",
       "summary": "4대 금융지주, 계열사 대표 인사·밸류업 변화 주목"
+    },
+    {
+      "url_key": "https://m-i.kr/news/articleView.html?idxno=2031584",
+      "title_key": "한투운용내년투자전략공개ai수익화휴머노이드주목",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "한투운용, 내년 투자전략 공개…AI 수익화·휴머노이드 주목",
+      "story": "kim-2027-strategy-seminar",
+      "event_group": "kim-2027-strategy-seminar",
+      "kind": "new_fact",
+      "summary": "한투운용, AI·휴머노이드 중심 내년 투자전략 세미나 개최"
+    },
+    {
+      "url_key": "https://cstimes.com/news/articleView.html?idxno=732136",
+      "title_key": "네이버페이코드박스한국투자파트너스와npay스타트업투자연계확",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "네이버페이, 코드박스-한국투자파트너스와 'Npay 스타트업' 투자 연계 확...",
+      "story": "kip-npay-startup-mou",
+      "event_group": "kip-npay-startup-mou",
+      "kind": "new_fact",
+      "summary": "한투파트너스, 네이버페이 등과 스타트업 투자 연계 MOU"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004015657?sid=101",
+      "title_key": "자산1조원이상중대형저축은행지방기업대출한도120억150억원",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "자산 1조원 이상 중·대형 저축은행, 지방 기업 대출 한도 120억→150억원...",
+      "story": "fsc-savings-bank-reg-2026",
+      "event_group": "fsc-savings-bank-reg-2026",
+      "kind": "new_fact",
+      "summary": "금융위, 저축은행 지방 기업대출 한도 150억으로 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000094844?sid=101",
+      "title_key": "pef7개중1개설립보고기한넘겼다유암코는273일",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "[단독] PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일",
+      "story": "pef-reporting-delay-2026",
+      "event_group": "pef-reporting-delay-2026",
+      "kind": "new_fact",
+      "summary": "국내 PEF 7개 중 1개, 자본시장법 설립보고 기한 위반"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005366214?sid=101",
+      "title_key": "흑자기업상폐구제전자주총의무화새해달라지는증시제도분석",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "흑자기업 상폐 구제·전자주총 의무화…새해 달라지는 증시제도 [분석+...",
+      "story": "new-year-stock-rules-2027",
+      "event_group": "new-year-stock-rules-2027",
+      "kind": "new_fact",
+      "summary": "새해 전자증권법·자본시장법 시행 등 증시제도 개편"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/173611",
+      "title_key": "정은보의승강제구상소외주에국민성장펀드지원요",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "[코스닥 리그제] 정은보의 승강제 구상…소외주에 국민성장펀드 지원요...",
+      "story": "krx-kosdaq-tier-system",
+      "event_group": "krx-kosdaq-tier-system",
+      "kind": "new_fact",
+      "summary": "거래소, 코스닥 승강제 도입·국민성장펀드 지원 구상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005856957?sid=101",
+      "title_key": "싱가포르亞부자가문투자유치봇물韓곳곳에규제패밀리오피스의",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "싱가포르 亞부자가문 투자유치 봇물…韓 곳곳에 규제[패밀리오피스의 ...",
+      "story": "pef-lp-qualification-reg",
+      "event_group": "pef-lp-qualification-reg",
+      "kind": "new_fact",
+      "summary": "자본시장법 사모펀드 적격 LP 규제로 가문자금 투자 제약"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/648/0000053564?sid=101",
+      "title_key": "금감원은무엇을고치라고했나합병공시21건뜯어보니",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "금감원은 무엇을 고치라고 했나...합병 공시 21건 뜯어보니",
+      "story": "fss-reorg-disclosure-2026",
+      "event_group": "fss-merger-disclosure-review",
+      "kind": "new_fact",
+      "summary": "금감원, 합병 공시 21건 이사회 의견서 등 심사 지적"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2660627",
+      "title_key": "나스닥23시간거래이어토큰화추진韓은상장주식실증채비",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "나스닥, 23시간 거래 이어 토큰화 추진⋯韓은 상장주식 실증 채비",
+      "story": "trust-industry-innovation-bills",
+      "event_group": "trust-sto-pilot-2026",
+      "kind": "new_fact",
+      "summary": "신탁 수익증권 발행 법안 계류 속 상장주식 토큰화 실증"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004015649?sid=101",
+      "title_key": "한미일금융주동반하락경기침체신호인가미근원생산물가급등",
+      "sent_at": "2026-12-16T09:12:08.066008+09:00",
+      "title_preview": "한미일 금융주 동반 하락 경기침체 신호인가... 미 근원 생산물가 급등...",
+      "story": "fh-stock-drop-rate-reg",
+      "event_group": "fh-prudential-reg-review",
+      "kind": "new_fact",
+      "summary": "한미일 금융주 하락 속 당국 건전성 규제 완화 검토"
     }
   ]
 }
