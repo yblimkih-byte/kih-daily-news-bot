@@ -1,86 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449446",
-      "title_key": "만스피간다더니반토막극과극달린여의도",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "[증권가 10대 뉴스] 만스피 간다더니 반토막…'극과극' 달린 여의도",
-      "story": "kis-year-end-top10-news",
-      "event_group": "kis-year-end-top10-news",
-      "kind": "new_fact",
-      "summary": "한투증권 등 5개사 중수청 고발…증권가 10대 뉴스"
-    },
-    {
-      "url_key": "https://job-post.co.kr/news/articleView.html?idxno=244890",
-      "title_key": "hl디앤아이한라라비움한강1년째계약0건1300억책임분양부담",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "HL디앤아이한라, '라비움 한강' 1년째 계약 0건… 1300억 책임분양 부담...",
-      "story": "kiret-ravium-hangang-unsold",
-      "event_group": "kiret-ravium-hangang-unsold",
-      "kind": "new_fact",
-      "summary": "한투부동산신탁 수탁 '라비움 한강' 1년째 계약 0건"
-    },
-    {
-      "url_key": "https://newsway.co.kr/news/view?ud=2026121410554746429",
-      "title_key": "허리줄이고실무조직키우고대형증권사경영효율화속도",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "'허리' 줄이고 실무조직 키우고…대형 증권사 경영 효율화 속도",
-      "story": "kis-org-restructure-2026",
-      "event_group": "kis-org-restructure-2026",
-      "kind": "new_fact",
-      "summary": "한투증권 실무조직 확대·글로벌 기획 지주 이관"
-    },
-    {
-      "url_key": "https://dealsite.co.kr/articles/174596",
-      "title_key": "앤트로픽나스닥100입성국내etf25조원도재편",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편",
-      "story": "kim-nasdaq100-etf-rebalance",
-      "event_group": "kim-nasdaq100-etf-rebalance",
-      "kind": "new_fact",
-      "summary": "앤트로픽 나스닥100 입성에 ACE ETF 등 재편"
-    },
-    {
-      "url_key": "https://platum.kr/archives/300986",
-      "title_key": "알리타메드14억원시드투자유치차세대심혈관의료기기국산화도",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "알리타메드, 14억원 시드 투자유치… 차세대 심혈관 의료기기 국산화 도...",
-      "story": "kiac-alitamed-seed-invest",
-      "event_group": "kiac-alitamed-seed-invest",
-      "kind": "new_fact",
-      "summary": "한투AC, 의료기기 개발사 알리타메드 시드 투자 참여"
-    },
-    {
-      "url_key": "https://theguru.co.kr/news/article.html?no=111008",
-      "title_key": "신한은행한투운용베트남자산관리사업맞손고액자산가공략",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "신한은행·한투운용, 베트남 자산관리 사업 맞손…고액 자산가 공략",
-      "story": "kim-shinhan-vietnam-coop",
-      "event_group": "kim-shinhan-vietnam-coop",
-      "kind": "new_fact",
-      "summary": "한투운용 베트남법인, 신한베트남은행과 자산관리 협력"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/003/0014381498?sid=101",
-      "title_key": "리포트내고차명계좌로주식매도현대차證과징금과태료17억",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "리포트 내고 차명계좌로 주식 매도…현대차證, 과징금·과태료 17억",
-      "story": "hmc-sec-sanction-2026",
-      "event_group": "hmc-sec-sanction-2026",
-      "kind": "new_fact",
-      "summary": "금융당국, 자본시장법 위반 현대차증권에 17억 제재"
-    },
-    {
-      "url_key": "https://metroseoul.co.kr/article/20261214500424",
-      "title_key": "상법개정에도주주보호제자리조직개편공시7건중1건정정",
-      "sent_at": "2026-12-14T13:33:21.065209+09:00",
-      "title_preview": "상법 개정에도 주주보호 ‘제자리’...조직개편 공시 7건 중 1건 정정",
-      "story": "fss-reorg-disclosure-2026",
-      "event_group": "fss-reorg-disclosure-2026",
-      "kind": "new_fact",
-      "summary": "금감원, 조직개편 공시 13.6% 정정 및 안내 강화"
-    },
-    {
       "url_key": "https://n.news.naver.com/mnews/article/277/0005856102?sid=101",
       "title_key": "한투인수추진카디프생명ga협력사고객개인정보약80건유출",
       "sent_at": "2026-12-14T17:08:22.555604+09:00",
@@ -2109,6 +2029,166 @@
       "event_group": "vc-2026-top10-news-review",
       "kind": "analysis",
       "summary": "VC업계, 올해 투자 확대에도 회수 절벽·AI 쏠림 심화 평가"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/025/0003573367?sid=101",
+      "title_key": "공정위조사여파elb발행1위한투증권12월물발행중단",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "공정위 조사 여파…‘ELB 발행 1위’ 한투증권, 12월물 발행 중단",
+      "story": "kis-pension-elb-collusion",
+      "event_group": "kis-elb-issuance-halt",
+      "kind": "new_fact",
+      "summary": "한투증권, 공정위 조사에 퇴직연금 ELB 발행 중단"
+    },
+    {
+      "url_key": "https://ppss.kr/news/articleView.html?idxno=327091",
+      "title_key": "한국투자증권고객원금100억전액손실1심서45억직접투자허위",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "한국투자증권 고객 원금 100억 전액 손실…1심서 '45억 직접 투자' 허위...",
+      "story": "kis-10bn-loss-lawsuit",
+      "event_group": "kis-10bn-loss-lawsuit",
+      "kind": "new_fact",
+      "summary": "한투증권 고객 100억 손실 소송 내부통제 논란"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005456891?sid=101",
+      "title_key": "내년5대증권사순익25뚝성장성보다는배당에주목해야",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "내년 5대 증권사 순익 25% 뚝…\"성장성보다는 배당에 주목해야\"",
+      "story": "kis-2027-earnings-outlook",
+      "event_group": "kis-2027-earnings-outlook",
+      "kind": "new_fact",
+      "summary": "내년 5대 증권사 순익 25% 감소 전망"
+    },
+    {
+      "url_key": "https://mdtoday.co.kr/news/articleView.html?idxno=632346",
+      "title_key": "한국투자증권더와이즈그룹에3000억투자의향서제출인수와무",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "﻿한국투자증권, 더와이즈그룹에 3000억 투자 의향서 제출...\"인수와 무...",
+      "story": "kis-homeplus-acquisition-loc",
+      "event_group": "kis-homeplus-loi-clarify",
+      "kind": "new_fact",
+      "summary": "한투증권, 더와이즈그룹 3000억 의향서 해명"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026121715043017745",
+      "title_key": "금융위늑장행정에뿔난저축은행규제완화효과사라져",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "금융위 '늑장 행정'에 뿔난 저축은행…\"규제 완화 효과 사라져\"",
+      "story": "kisb-mid-rate-loan-reg",
+      "event_group": "kisb-mid-rate-loan-reg",
+      "kind": "new_fact",
+      "summary": "한투저축은행 등 5대 저축銀 중금리대출 취급 위축"
+    },
+    {
+      "url_key": "https://newspim.com/news/view/20261217001186",
+      "title_key": "한국경영학회이달22일창립70주년기념식미래비전선포",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "한국경영학회, 이달 22일 창립 70주년 기념식…미래 비전 선포",
+      "story": "kih-hall-of-fame-2026",
+      "event_group": "kih-hall-of-fame-2026",
+      "kind": "new_fact",
+      "summary": "한투지주, 한국경영학회 기업 명예의 전당 헌액"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003498131?sid=105",
+      "title_key": "한국인터넷전문가협회아이어워즈2026수상작발표",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "한국인터넷전문가협회 아이어워즈 2026 수상작 발표",
+      "story": "kim-smart-app-award-2026",
+      "event_group": "kim-smart-app-award-2026",
+      "kind": "new_fact",
+      "summary": "한투운용 '투자플러스 TO+', 스마트앱어워드 대상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/088/0001046418?sid=101",
+      "title_key": "10월엔막았는데결국우리은행도뚫렸다ai해킹에개인정보1만4천17",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "10월엔 막았는데 결국 우리은행도 뚫렸다…AI 해킹에 개인정보 1만4천17...",
+      "story": "fss-digital-security-bureau",
+      "event_group": "woori-bank-hacking-2026",
+      "kind": "new_fact",
+      "summary": "우리은행, 외부 제휴 시스템 해킹으로 1.4만 명 정보 유출"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/025/0003573384?sid=102",
+      "title_key": "미공개정보이용혐의삼성레인보우로보틱스임직원12명기소",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "‘미공개정보 이용 혐의’ 삼성·레인보우로보틱스 임직원 12명 기소",
+      "story": "insider-trading-robotics-2026",
+      "event_group": "robotics-insider-trading-indict",
+      "kind": "new_fact",
+      "summary": "공소청, 레인보우로보틱스 미공개정보 이용 임직원 12명 기소"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002738553?sid=101",
+      "title_key": "금융위토큰증권에글로벌자금연결하려면퍼블릭체인전환필",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "금융위 “토큰증권에 글로벌 자금 연결하려면 ‘퍼블릭 체인’ 전환 필...",
+      "story": "kcmi-stock-tokenization-2026",
+      "event_group": "fsc-sto-public-chain-stance",
+      "kind": "new_fact",
+      "summary": "금융위, 토큰증권 글로벌 연계를 위한 퍼블릭 체인 전환 시사"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/009/0005779171?sid=101",
+      "title_key": "비상장오픈ai안두릴투자해볼까무기한선물etf미국출시시동",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "비상장 오픈AI·안두릴 투자해볼까…‘무기한선물 ETF’ 미국출시 시동",
+      "story": "sec-tokenized-etf-2026",
+      "event_group": "sec-perpetual-futures-etf",
+      "kind": "new_fact",
+      "summary": "미 SEC, 비상장사 투자 무기한선물 ETF 출시 허용 시동"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005620925?sid=101",
+      "title_key": "기업은행6천억규모re100생산적금융펀드가동개시",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "기업은행, 6천억 규모 'RE100 생산적 금융펀드' 가동 개시",
+      "story": "gov-green-finance-roadmap",
+      "event_group": "ibk-re100-fund-launch",
+      "kind": "new_fact",
+      "summary": "기업은행, 6천억 규모 RE100 생산적 금융펀드 가동 개시"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005456882?sid=101",
+      "title_key": "우리아이자립펀드내년하반기나온다재정지속성이관건",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "우리아이자립펀드 내년 하반기 나온다…재정 지속성이 관건",
+      "story": "gov-child-fund-2026",
+      "event_group": "gov-child-independence-fund",
+      "kind": "new_fact",
+      "summary": "정부, 내년 하반기 정책성 '우리아이자립펀드' 출시 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009351107?sid=102",
+      "title_key": "제주500억지역성장펀드조성청신호민간출자50억확보",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "제주, 500억 지역성장펀드 조성 '청신호'…민간출자 50억 확보",
+      "story": "regional-vc-policy-challenge",
+      "event_group": "jeju-growth-fund-private-cap",
+      "kind": "new_fact",
+      "summary": "제주도, 500억 지역성장펀드 조성 위해 민간출자 50억 확보"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005857868?sid=101",
+      "title_key": "한은노조선넘었다與발언에반발민주당지도부에면담요청종",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "한은 노조, '선 넘었다' 與 발언에 반발…민주당 지도부에 면담 요청(종...",
+      "story": "bok-relocation-conflict",
+      "event_group": "bok-union-dp-meeting-req",
+      "kind": "new_fact",
+      "summary": "한은 노조, 지방 이전 반대하며 민주당 지도부 면담 요청"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005857918?sid=101",
+      "title_key": "차기vc협회장후보내주모집회수시장활성화과제",
+      "sent_at": "2026-12-17T17:02:54.343409+09:00",
+      "title_preview": "차기 VC협회장 후보 내주 모집…회수 시장 활성화 과제",
+      "story": "vc-exit-market-slump-2026",
+      "event_group": "kvca-chairman-recruitment-2026",
+      "kind": "new_fact",
+      "summary": "VC협회, 차기 회장 후보 모집 착수... 회수 시장 활성화 과제"
     }
   ]
 }
