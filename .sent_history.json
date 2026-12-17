@@ -1909,6 +1909,96 @@
       "event_group": "elderly-trust-bill-focus-2026",
       "kind": "analysis",
       "summary": "고령자 병원비 등 신탁 범위 넓히는 자본시장법 개정안 논의"
+    },
+    {
+      "url_key": "https://dailybrief.co.kr/news/articleView.html?idxno=7613",
+      "title_key": "한투예가람저축은행서13만명유출대응도부실",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"",
+      "story": "kisb-hacking-compensation",
+      "event_group": "kisb-hacking-leak-130k",
+      "kind": "new_fact",
+      "summary": "한투저축은행 등 13만명 정보유출·대응 부실 지적"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612150813169240107411",
+      "title_key": "고도파트너스대형펀딩에마수걸이딜",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "[더벨][2026 PE 애뉴얼 리포트] 고도파트너스, 대형 펀딩에 마수걸이 딜...",
+      "story": "kis-godo-elisia-acq-fin",
+      "event_group": "kis-godo-elisia-fin",
+      "kind": "new_fact",
+      "summary": "한투증권, 고도파트너스 엘리시아 인수금융 주선"
+    },
+    {
+      "url_key": "https://raonnews.com/news/article.html?no=63707",
+      "title_key": "ai비서대리전화기관마다제각각차단정부기준은이달말",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "AI 비서 대리 전화, 기관마다 제각각 차단…정부 기준은 이달 말",
+      "story": "kis-ai-assistant-call-block",
+      "event_group": "kis-ai-call-block",
+      "kind": "new_fact",
+      "summary": "한투증권, AI 비서 대리 전화 상담 제한"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449999",
+      "title_key": "하나증권삼전닉스신용거래한도풀었다증권사빚투완화확산",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "하나증권, '삼전닉스' 신용거래 한도 풀었다…증권사 '빚투' 완화 확산",
+      "story": "kis-samsung-margin-cut",
+      "event_group": "kis-samsung-margin-cut",
+      "kind": "new_fact",
+      "summary": "한투증권, 삼성전자 증거금률 하향·신용한도 확대"
+    },
+    {
+      "url_key": "https://youthdaily.co.kr/news/article.html?no=231296",
+      "title_key": "증시불안에투자자발길잡아라증권업계연말세미나로고객잡기",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기...",
+      "story": "kis-investor-edu-dec26",
+      "event_group": "kis-investor-edu-dec26",
+      "kind": "new_fact",
+      "summary": "한투증권, 오프라인 투자자 교육 8500명 수료"
+    },
+    {
+      "url_key": "https://esgeconomy.com/news/articleView.html?idxno=17797",
+      "title_key": "금융지주이사회기관투자자에문연다국민연금해외운용사역할",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "금융지주 이사회, 기관투자자에 문 연다…국민연금·해외 운용사 역할 ...",
+      "story": "fh-governance-reform-2026",
+      "event_group": "fh-board-institutional-nom",
+      "kind": "new_fact",
+      "summary": "당국, 기관의 금융지주 이사 추천 규제 완화"
+    },
+    {
+      "url_key": "https://dailybrief.co.kr/news/articleView.html?idxno=7610",
+      "title_key": "금융복합기업집단지정5년의숙제",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "[금융그룹/최종회] 금융복합기업집단 지정 5년의 숙제",
+      "story": "fin-conglomerate-5yr-review",
+      "event_group": "fin-conglomerate-5yr-review",
+      "kind": "new_fact",
+      "summary": "금융복합기업집단 지정 5년, 감독 사각지대 숙제"
+    },
+    {
+      "url_key": "https://topdaily.kr/articles/113504",
+      "title_key": "모태펀드문화영화계정투자방식개편마이너스수익률벗어날까",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "모태펀드, 문화·영화계정 투자 방식 개편…마이너스 수익률 벗어날까",
+      "story": "fof-account-reform-2026",
+      "event_group": "fof-culture-account-reform",
+      "kind": "new_fact",
+      "summary": "중기부, 모태펀드 문화·영화계정 투자 방식 개편"
+    },
+    {
+      "url_key": "https://ntoday.co.kr/news/articleView.html?idxno=131720",
+      "title_key": "pf부실막으려다지역자금줄죄나지방은행2금융권규제부담",
+      "sent_at": "2026-12-17T09:12:10.497921+09:00",
+      "title_preview": "PF 부실 막으려다 지역 자금줄 죄나…지방은행·2금융권 규제 부담",
+      "story": "savings-bank-pf-reg-burden",
+      "event_group": "pf-reg-2nd-tier-burden",
+      "kind": "new_fact",
+      "summary": "PF 부실 규제에 지방·2금융권 자금 공급 위축 우려"
     }
   ]
 }
