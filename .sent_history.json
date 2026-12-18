@@ -1999,6 +1999,236 @@
       "event_group": "reit-dividend-tax-benefit",
       "kind": "analysis",
       "summary": "공모리츠 배당소득 분리과세 시행에도 한도·요건 과제 남아"
+    },
+    {
+      "url_key": "https://newsfreezone.co.kr/news/articleView.html?idxno=725076",
+      "title_key": "퇴직연금elb큰손한투의공백교차공급시장파장은",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "'퇴직연금 ELB 큰손' 한투의 공백…교차공급 시장 파장은",
+      "story": "kis-pension-elb-collusion",
+      "event_group": "kis-elb-halt-impact",
+      "kind": "analysis",
+      "summary": "한투증권 ELB 발행 중단에 퇴직연금 수급 파장"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001212581?sid=101",
+      "title_key": "ff테일러메이드우선매수권안쓴다공은엔트라다로",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "F&F, 테일러메이드 우선매수권 안 쓴다… 공은 엔트라다로",
+      "story": "ff-taylormade-loc-drop",
+      "event_group": "ff-taylormade-loc-drop",
+      "kind": "new_fact",
+      "summary": "F&F 테일러메이드 인수 포기로 한투 등 4조 LOC 무산"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1734779",
+      "title_key": "증권가해외주식담보대출재편서학개미만기연장빨간불",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "증권가 해외주식 담보대출 재편…서학개미 만기연장 '빨간불'",
+      "story": "kis-overseas-loan-cut",
+      "event_group": "kis-overseas-loan-cut",
+      "kind": "new_fact",
+      "summary": "한투증권, 해외주식·ETF 84종목 담보대출 제외"
+    },
+    {
+      "url_key": "https://newsworks.co.kr/news/articleView.html?idxno=907257",
+      "title_key": "대형딜품은삼성증권1위ipo주관경쟁희비",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "대형 딜 품은 삼성증권 1위…IPO 주관 경쟁 희비",
+      "story": "kis-ipo-ranking-2026",
+      "event_group": "kis-ipo-league-2026",
+      "kind": "new_fact",
+      "summary": "한투증권, 올해 IPO 공모 14건·단독주관 1위"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612160924323040102230",
+      "title_key": "자본잠식위기서대형ma까지소시어스의에어제타두번증자",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "[더벨]자본잠식 위기서 대형 M&A까지…소시어스의 에어제타 '두 번 증자...",
+      "story": "air-zeta-investigation",
+      "event_group": "kip-airzeta-deal-review",
+      "kind": "new_fact",
+      "summary": "한투파트너스 PE 컨소시엄, 에어제타 M&A 조명"
+    },
+    {
+      "url_key": "https://ebn.co.kr/news/articleView.html?idxno=1734794",
+      "title_key": "돈몰리는강남증권가판도바꿨다점포도인재도집결",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "돈 몰리는 강남, 증권가 판도 바꿨다…점포도 인재도 집결",
+      "story": "kis-gangnam-branch-share",
+      "event_group": "kis-gangnam-branch-share",
+      "kind": "new_fact",
+      "summary": "한투증권, 서울 영업점 절반 강남 3구에 집중"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009352619?sid=101",
+      "title_key": "수수료무료로몸집키운코인원보안고삐쿠팡페이출신ciso영입",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "'수수료 무료'로 몸집 키운 코인원, 보안 고삐…쿠팡페이 출신 CISO 영입",
+      "story": "kis-coinone-ownership-reg",
+      "event_group": "coinone-ciso-hiring",
+      "kind": "new_fact",
+      "summary": "한투증권 투자 코인원, 쿠팡페이 출신 CISO 영입"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005457296?sid=101",
+      "title_key": "ai에맡겼다사고나면ces사로잡은韓스타트업신뢰기술",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "\"AI에 맡겼다 사고나면?\"…CES 사로잡은 韓 스타트업 '신뢰기술'",
+      "story": "kis-ai-startup-skeeper",
+      "event_group": "kis-ai-startup-skeeper",
+      "kind": "new_fact",
+      "summary": "AI 스타트업, 한투증권 앱에 시황 서비스 제공"
+    },
+    {
+      "url_key": "https://newsclaim.co.kr/news/articleView.html?idxno=3087539",
+      "title_key": "김영섬담보대출60억이달만기증자자금",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "[코난테크놀로지 리스크] 김영섬 담보대출 60억 이달 만기… 증자자금 ...",
+      "story": "konan-ceo-kis-loan",
+      "event_group": "konan-ceo-kis-loan",
+      "kind": "new_fact",
+      "summary": "코난테크놀로지 대표 한투증권 담보대출 60억 만기"
+    },
+    {
+      "url_key": "https://futurechosun.com?p=169586",
+      "title_key": "창업이후어떻게성장할것인가선배창업가와투자자의조언",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "창업 이후, 어떻게 성장할 것인가…선배 창업가와 투자자의 조언",
+      "story": "kip-startup-panel-talk",
+      "event_group": "kip-startup-panel-talk",
+      "kind": "new_fact",
+      "summary": "강승희 한투파트너스 수석, 스타트업 패널토론 참여"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/18/2026121880056.html",
+      "title_key": "캠코pf정상화펀드판커진다운용사확대에사업장경쟁도치",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "[Invest]캠코 PF 정상화펀드 판 커진다…운용사 확대에 사업장 경쟁도 치...",
+      "story": "kire-kamco-pf-fund-gp",
+      "event_group": "kire-kamco-pf-fund-gp",
+      "kind": "new_fact",
+      "summary": "한투리얼에셋운용, 캠코 PF 정상화펀드 운용사 선정"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/665/0000008795?sid=101",
+      "title_key": "영화속죽은자는영화밖에도있다사모펀드규제입법의빈자리",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "영화 속 '죽은 자'는 영화 밖에도 있다… 사모펀드 규제 입법의 빈자리",
+      "story": "pe-regulation-bills",
+      "event_group": "pe-regulation-gap-1218",
+      "kind": "new_fact",
+      "summary": "사모펀드 규제 입법 공백 지적 및 자본시장법 개정 촉구"
+    },
+    {
+      "url_key": "https://news.ifm.kr/news/articleView.html?idxno=487704",
+      "title_key": "서경란의중소기업정책설명서35예산은지원금아닌시장신호",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "서경란의 중소기업 정책설명서(35) - \"예산은 지원금 아닌 시장 신호\"…...",
+      "story": "mss-vc-reg-reform-2026",
+      "event_group": "mss-mother-fund-budget-2027",
+      "kind": "analysis",
+      "summary": "내년 모태펀드 예산 1.1조 원 증액 및 정책 신호 분석"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/050/0000114672?sid=101",
+      "title_key": "유럽서도k방산투자한다한화운용영국독일에etf상장",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "유럽서도 ‘K방산’ 투자한다…한화운용, 영국·독일에 ETF 상장",
+      "story": "hanwha-defense-etf-europe",
+      "event_group": "hanwha-defense-etf-europe-1218",
+      "kind": "new_fact",
+      "summary": "한화운용, 유럽 최초 K방산·제조업 ETF 2종 상장"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002738861?sid=110",
+      "title_key": "재정댐이라더니미래대응기금19조원주식투자",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "[사설] ‘재정댐’이라더니 미래대응기금 19조원 주식 투자",
+      "story": "future-response-fund-investment",
+      "event_group": "future-response-fund-19tn",
+      "kind": "analysis",
+      "summary": "미래대응기금 19조 원 주식 투자 계획 및 재정 전용 우려"
+    },
+    {
+      "url_key": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850118.html",
+      "title_key": "인수전단골손님ok금융예별손보jtbc동시베팅자금력대주주",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "인수전 단골손님 OK금융, 예별손보·JTBC 동시 베팅 … 자금력·대주주 ...",
+      "story": "ok-financial-acquisition-stall",
+      "event_group": "ok-financial-acquisition-stall-follow",
+      "kind": "analysis",
+      "summary": "OK금융 예별손보 인수 심사 중단 및 대주주 리스크 분석"
+    },
+    {
+      "url_key": "https://naeil.com/news/read/612933",
+      "title_key": "신한증kb증권에헤리티지소송패소",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "신한증, KB증권에 ‘헤리티지’ 소송 패소",
+      "story": "heritage-fund-lawsuit",
+      "event_group": "shinhan-kb-heritage-lawsuit",
+      "kind": "new_fact",
+      "summary": "신한투자증권, KB증권 상대 헤리티지 펀드 구상권 소송 패소"
+    },
+    {
+      "url_key": "https://farminsight.net/news/articleView.html?idxno=17399",
+      "title_key": "사후땜질14년신경분리입법공백이부른5000억과세폭탄",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "[분석] '사후 땜질' 14년… 신경분리 입법 공백이 부른 5,000억 과세 폭탄",
+      "story": "nonghyup-pef-tax-issue",
+      "event_group": "nonghyup-pef-tax-issue-1218",
+      "kind": "analysis",
+      "summary": "농협 신경분리 입법 공백에 따른 PEF 지분 처분 논란"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004694208?sid=101",
+      "title_key": "서울아파트월세비중50돌파보증금월세동반급등",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "서울 아파트 월세 비중 50% 돌파…보증금·월세 동반 급등",
+      "story": "fh-ma-delay-impact",
+      "event_group": "fh-ma-delay-valuation",
+      "kind": "analysis",
+      "summary": "금융지주 M&A 지연이 밸류에이션에 미치는 영향 분석"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/052/0002448670?sid=102",
+      "title_key": "기사띄우고주식매매12억챙긴기자1심징역2년",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "'기사 띄우고 주식매매' 12억 챙긴 기자 1심 징역 2년",
+      "story": "reporter-front-running-sentence",
+      "event_group": "reporter-front-running-1218",
+      "kind": "new_fact",
+      "summary": "선행매매로 12억 챙긴 경제지 기자 1심 징역 2년 선고"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/021/0002841002?sid=101",
+      "title_key": "자본시장에드리운보이는손",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "자본시장에 드리운 ‘보이는 손’[이종혜기자의 금융 행간]",
+      "story": "capital-market-policy-critique",
+      "event_group": "capital-market-policy-critique-1218",
+      "kind": "analysis",
+      "summary": "정부의 자본시장 정책 개입 및 레버리지 ETF 허용 비판"
+    },
+    {
+      "url_key": "https://digitaltoday.co.kr/news/articleView.html?idxno=723451",
+      "title_key": "금융권포용온렌딩온도차계열사쏠림수익성관건",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "금융권 '포용 온렌딩' 온도차…계열사 쏠림·수익성 관건",
+      "story": "fsc-inclusive-onlending-2026",
+      "event_group": "fsc-inclusive-onlending-follow",
+      "kind": "analysis",
+      "summary": "금융위 포용 온렌딩 추진 및 저축은행 수익성·부실 우려"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005858206?sid=101",
+      "title_key": "tiger코리아배당다우존스은행고배당플러스top10etf12월정기변경",
+      "sent_at": "2026-12-18T13:34:11.205762+09:00",
+      "title_preview": "'TIGER 코리아배당다우존스·은행고배당플러스TOP10 ETF', 12월 정기변경...",
+      "story": "mirae-tiger-etf-rebalance",
+      "event_group": "mirae-tiger-etf-rebalance-1218",
+      "kind": "new_fact",
+      "summary": "미래운용, 배당 ETF 2종 정기변경 및 금융주 편입 확대"
     }
   ]
 }
