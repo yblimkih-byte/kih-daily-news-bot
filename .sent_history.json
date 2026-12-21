@@ -1129,6 +1129,306 @@
       "event_group": "baro-asset-order-fund-sanction",
       "kind": "new_fact",
       "summary": "바로자산운용, 주문형 펀드 이면계약 운용으로 기관주의 제재"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006428852?sid=101",
+      "title_key": "대동發유동성위기계열사로번져대동기어회사채280억미지급",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "대동發 유동성 위기 계열사로 번져…대동기어 회사채 280억 미지급",
+      "story": "daedong-reorg-financial-impact",
+      "event_group": "daedong-gear-bond-default",
+      "kind": "new_fact",
+      "summary": "한투증권 상환요구 속 대동기어 회사채 미지급"
+    },
+    {
+      "url_key": "https://asiatoday.co.kr/kn/view.php?key=20261222010008870",
+      "title_key": "발행어음독주에도한투證고금리경쟁에역마진그림자",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "발행어음 독주에도… 한투證, 고금리 경쟁에 역마진 그림자",
+      "story": "kis-issued-note-margin",
+      "event_group": "kis-issued-note-margin",
+      "kind": "new_fact",
+      "summary": "한투증권, 발행어음 고금리 경쟁에 역마진 우려"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/005/0001892619?sid=101",
+      "title_key": "dc형퇴직연금괜찮으세요상반기전환34만명울상",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "DC형 퇴직연금, 괜찮으세요? 상반기 전환 34만명 ‘울상’",
+      "story": "kis-dc-pension-loss-2026",
+      "event_group": "kis-dc-pension-loss-2026",
+      "kind": "new_fact",
+      "summary": "한투증권 DC형 퇴직연금 전환자 10.2% 손실"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004695247?sid=101",
+      "title_key": "중금리대출줄인저축銀지방건설사도돈줄마른다",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "중금리 대출 줄인 저축銀…지방 건설사도 돈줄 마른다",
+      "story": "kisb-construction-loan-delinq",
+      "event_group": "kisb-construction-loan-delinq",
+      "kind": "new_fact",
+      "summary": "한투저축은행 건설업 대출 연체율 9.9% 달해"
+    },
+    {
+      "url_key": "https://newsquest.co.kr/news/articleView.html?idxno=307549",
+      "title_key": "펀드껍데기씌워도리스크는94db하이텍1600억신사동베팅과",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "\"펀드 껍데기 씌워도 리스크는 94%\"…DB하이텍, 1600억 신사동 베팅과 '...",
+      "story": "kire-db-hitech-fund-deal",
+      "event_group": "kire-db-hitech-fund-deal",
+      "kind": "new_fact",
+      "summary": "한투리얼에셋운용, DB하이텍 신사동 펀드 논란"
+    },
+    {
+      "url_key": "https://newsdream.kr/news/articleView.html?idxno=124905",
+      "title_key": "금값내리막여파미래한투운용etf하락세",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[주식도락] 금값 내리막 여파…미래·한투운용 ETF '하락세'",
+      "story": "kim-gold-etf-loss-2026",
+      "event_group": "kim-gold-etf-loss-2026",
+      "kind": "new_fact",
+      "summary": "한투운용 KRX금현물 ETF 올해 24.8% 손실"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/21/2026122180153.html",
+      "title_key": "모험자본의무는두배규제는미정내년자본배분고민깊",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[Invest]모험자본 의무는 두 배, 규제는 미정…내년 '자본 배분' 고민 깊...",
+      "story": "kis-ib-org-expansion",
+      "event_group": "kis-ib-ima-reorg-2027",
+      "kind": "new_fact",
+      "summary": "한투증권, 내년 기업금융 확대·IMA 체계 정비"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/174918",
+      "title_key": "파두악몽지운최강원승진nh증권ipo왕좌탈환목표",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[In&Out] 파두 악몽 지운 최강원 승진…NH증권 IPO 왕좌탈환 목표",
+      "story": "kis-ipo-head-appointment",
+      "event_group": "kis-ipo-head-appointment",
+      "kind": "new_fact",
+      "summary": "한투증권, 김해광 상무 신임 IPO 수장 선임"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006428933?sid=101",
+      "title_key": "회사채발행톱5싹쓸이주인공된증권사",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "회사채 발행 톱5 싹쓸이…주인공 된 증권사[only 이데일리]",
+      "story": "kis-corp-bond-issuance-2026",
+      "event_group": "kis-corp-bond-issuance-2026",
+      "kind": "new_fact",
+      "summary": "한투증권 1.5조·한투지주 회사채 발행 상위권"
+    },
+    {
+      "url_key": "https://fetv.co.kr/news/articleView.html?idxno=315745",
+      "title_key": "①고금리에얼어붙은채권시장영업경쟁격화",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[DCM 2026] ①고금리에 얼어붙은 채권시장…영업 경쟁 격화",
+      "story": "kis-dcm-ranking-2026",
+      "event_group": "kis-dcm-ranking-2026",
+      "kind": "new_fact",
+      "summary": "한투증권, 올해 채권 발행·인수 영업 경쟁"
+    },
+    {
+      "url_key": "https://seoulfn.com/news/articleView.html?idxno=646123",
+      "title_key": "높아진발행어음문턱벌어지는자금력",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[위기의 중소형 증권사②] 높아진 발행어음 문턱···벌어지는 자금력...",
+      "story": "kis-issued-note-balance",
+      "event_group": "kis-issued-note-balance",
+      "kind": "new_fact",
+      "summary": "한투증권, 발행어음 잔액 24.4조로 업계 1위"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261221500318",
+      "title_key": "전담인력늘리고분석영역넓히고증권가스몰캡25",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[N2 포커스] 전담인력 늘리고 분석 영역 넓히고…증권가 ‘스몰캡 25%’...",
+      "story": "securities-policy-2026-review",
+      "event_group": "kis-smallcap-research-staff",
+      "kind": "new_fact",
+      "summary": "한투증권, 중소형주 리서치 인력 5명 및 확대 검토"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175038",
+      "title_key": "공모부진딛고상장첫날반전성장증명이과제",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[인터엑스 IPO] 공모 부진 딛고 상장 첫날 반전…성장 증명이 과제",
+      "story": "kis-ipo-interx-listing",
+      "event_group": "kis-interx-forfeit-underwrite",
+      "kind": "new_fact",
+      "summary": "한투증권, 인터엑스 IPO 실권주 자기계산 인수"
+    },
+    {
+      "url_key": "https://pinpointnews.co.kr/news/articleView.html?idxno=516517",
+      "title_key": "농협은행정기예금12월브랜드평판1위교보sbi저축은행2위",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "농협은행 정기예금, 12월 브랜드평판 1위…교보SBI저축은행 2위",
+      "story": "kisb-deposit-brand-rep",
+      "event_group": "kisb-deposit-brand-rep",
+      "kind": "new_fact",
+      "summary": "한투저축은행, 12월 정기예금 브랜드평판 20위권"
+    },
+    {
+      "url_key": "https://greenpostkorea.co.kr/news/articleView.html?idxno=308430",
+      "title_key": "미래에셋증권ipo주관건수2년연속1위올해11건",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "미래에셋증권, IPO 주관 건수 2년 연속 1위··· 올해 11건",
+      "story": "kis-ipo-ranking-2026",
+      "event_group": "kis-ipo-ranking-2026",
+      "kind": "new_fact",
+      "summary": "한투증권, 올해 IPO 주관 11건으로 공동 1위"
+    },
+    {
+      "url_key": "https://kfenews.co.kr/news/articleView.html?idxno=670416",
+      "title_key": "투자손익따라분기별실적롤러코스터",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[2026년 결산-자산운용] 투자손익 따라 분기별 실적 '롤러코스터'",
+      "story": "kim-3q-earnings-2026",
+      "event_group": "kim-3q-earnings-2026",
+      "kind": "new_fact",
+      "summary": "한투운용, 3분기 누적 순익 634억으로 증가"
+    },
+    {
+      "url_key": "https://fntimes.com/html/view.php?ud=2026122115415086497c96e79780_18",
+      "title_key": "전찬우한국투자저축은행대표중금리대출로리테일금융확장신용평",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "전찬우 한국투자저축은행 대표, 중금리대출로 리테일금융 확장…신용평...",
+      "story": "kisb-mid-rate-loan-expansion",
+      "event_group": "kisb-mid-rate-loan-expansion",
+      "kind": "new_fact",
+      "summary": "한투저축은행, 중금리대출 확대로 리테일 확장"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/024/0000110496?sid=101",
+      "title_key": "수익률마이너스사태속살아남은etf",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "수익률 마이너스 사태 속 살아남은 ETF",
+      "story": "kim-ace-value-etf-perf",
+      "event_group": "kim-ace-value-etf-perf",
+      "kind": "new_fact",
+      "summary": "한투운용 주주가치액티브 ETF, 수익률 상위권"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006428991?sid=105",
+      "title_key": "인포시즈미래에셋증권손잡고ipo추진2028년상장목표",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "인포시즈, 미래에셋증권 손잡고 IPO 추진…2028년 상장 목표",
+      "story": "kip-infosys-ipo-2028",
+      "event_group": "kip-infosys-ipo-2028",
+      "kind": "new_fact",
+      "summary": "한투파트너스 투자 인포시즈, 2028년 상장 추진"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612171749500080107286",
+      "title_key": "헤이딜러상장앞두고사명이사회재정비",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[더벨][IPO 모니터] 헤이딜러, 상장 앞두고 사명·이사회 재정비",
+      "story": "kip-heydealer-ipo-prep",
+      "event_group": "kip-heydealer-ipo-prep",
+      "kind": "new_fact",
+      "summary": "한투파트너스 투자 헤이딜러, IPO 사전 정비"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003169015?sid=101",
+      "title_key": "공공성내건지분제한누구를위한족쇄인가",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[디지털자산법의 역설②] 공공성 내건 지분 제한…누구를 위한 족쇄인가",
+      "story": "digital-asset-act-phase2",
+      "event_group": "digital-asset-equity-limit-2026",
+      "kind": "new_fact",
+      "summary": "금융위, 디지털자산법 ATS급 지분 제한 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/123/0002396654?sid=100",
+      "title_key": "mbk김병주기소권고에수사팀증거없이무리한기소곤란",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "MBK김병주 '기소 권고'에 수사팀 \"증거 없이...무리한 기소 곤란\"",
+      "story": "mbk-homeplus-prosecution",
+      "event_group": "mbk-prosecution-team-pushback",
+      "kind": "new_fact",
+      "summary": "MBK 김병주 기소 권고에 수사팀 난색 표명"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005622644?sid=101",
+      "title_key": "흔들리는금융수도글로벌ib아태본부서울엔전무금융정책통",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "'흔들리는 금융수도' 글로벌 IB 아태본부 서울엔 '전무'...금융정책·통...",
+      "story": "foreign-ib-apac-hq-zero",
+      "event_group": "foreign-ib-apac-hq-zero",
+      "kind": "new_fact",
+      "summary": "세율·규제·지방이전에 외국계 IB 아태본부 전무"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005622526?sid=101",
+      "title_key": "연금부터발행어음까지금투협자본시장자금순환구조다시짠다",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "\"연금부터 발행어음까지…\" 금투협, 자본시장 자금순환 구조 다시 짠다...",
+      "story": "kis-k-capital-market-forum",
+      "event_group": "kofia-capital-market-blueprint",
+      "kind": "new_fact",
+      "summary": "금투협, 내년 하반기 자본시장 정책보고서 제출"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004695169?sid=101",
+      "title_key": "깐깐해지는광고심사모호해지는책임",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[기자의 눈] 깐깐해지는 광고 심사, 모호해지는 책임",
+      "story": "etf-ad-review-tightening",
+      "event_group": "etf-ad-review-tightening",
+      "kind": "new_fact",
+      "summary": "금투업계, ETF 유튜브 등 투자광고 심사 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/025/0003574242?sid=101",
+      "title_key": "담보하나로6곳서대출대부업계더있을수도",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "담보 하나로 6곳서 대출…“대부업계, 더 있을 수도”",
+      "story": "fss-daebu-collateral-investigation",
+      "event_group": "techmate-collateral-fraud-impact",
+      "kind": "analysis",
+      "summary": "테크메이트 담보사기에 대부업계·저축은행 위축"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005458471?sid=101",
+      "title_key": "국민연금출자펀드보유분장부와532억차이공시는깜깜이",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "국민연금 출자펀드 보유분, 장부와 532억 차이… 공시는 '깜깜이'",
+      "story": "nps-fund-disclosure-discrepancy",
+      "event_group": "nps-fund-disclosure-discrepancy",
+      "kind": "new_fact",
+      "summary": "국민연금 출자펀드 장부 차이에 공시·산정 지적"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003169013?sid=101",
+      "title_key": "동학개미잡는다더니코스피뒤흔든단일종목레버",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[급체한 K-주식①] 동학개미 잡는다더니…코스피 뒤흔든 단일종목 레버...",
+      "story": "leverage-etf-policy-critique",
+      "event_group": "single-stock-lev-etf-analysis",
+      "kind": "analysis",
+      "summary": "단일종목 레버리지 ETF 도입·상폐 논란 분석"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/21/2026122180095.html",
+      "title_key": "pef연합회상근부회장숏리스트5명압축연초관료영입본격",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[Invest]PEF연합회, 상근부회장 숏리스트 5명 압축…연초 관료 영입 본격...",
+      "story": "pef-assoc-vice-chair-shortlist",
+      "event_group": "pef-assoc-vice-chair-shortlist",
+      "kind": "new_fact",
+      "summary": "PEF연합회 상근부회장 5명 압축, 금투협과 조율"
+    },
+    {
+      "url_key": "https://digitaltoday.co.kr/news/articleView.html?idxno=724268",
+      "title_key": "금융권해킹어디까지번지나전자금융업규제강화",
+      "sent_at": "2026-12-22T07:42:41.780417+09:00",
+      "title_preview": "[핀테크핫이슈] 금융권 해킹 어디까지 번지나…전자금융업 규제 강화",
+      "story": "e-finance-ai-reg-forum",
+      "event_group": "e-finance-ai-reg-forum",
+      "kind": "new_fact",
+      "summary": "국회 토론회서 전자금융업·AI 금융 규제 강화 논의"
     }
   ]
 }
