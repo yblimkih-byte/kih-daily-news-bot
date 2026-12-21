@@ -989,6 +989,146 @@
       "event_group": "travel-card-age-limit-lowering",
       "kind": "new_fact",
       "summary": "체크카드 발급 연령 만 7세 하향 조정 시행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/009/0005780786?sid=101",
+      "title_key": "농슬라대동회생에카카오모빌리티사모펀드산은도불똥",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "‘농슬라’ 대동 회생에…카카오모빌리티·사모펀드·산은도 불똥",
+      "story": "daedong-reorg-financial-impact",
+      "event_group": "kis-daedong-exposure-200bn",
+      "kind": "new_fact",
+      "summary": "대동 기업회생 신청으로 한국투자증권 200억 채권 불똥"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612171628325840108695",
+      "title_key": "한투리얼에셋관리라인지주증권출신재편",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "[더벨]한투리얼에셋, 관리 라인 '지주·증권 출신' 재편",
+      "story": "kire-mgmt-line-reorg",
+      "event_group": "kire-mgmt-line-reorg",
+      "kind": "new_fact",
+      "summary": "한투리얼에셋, 경영·리스크 라인 지주·증권 출신 재편"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226723",
+      "title_key": "카디프품는한투ldi신설은아직",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "카디프 품는 한투, LDI 신설은 '아직'",
+      "story": "kih-cardiff-life-spa",
+      "event_group": "kih-cardiff-ldi-plan",
+      "kind": "new_fact",
+      "summary": "한투지주, 카디프생명 인수 후 LDI 전담조직 미설치 전망"
+    },
+    {
+      "url_key": "https://job-post.co.kr/news/articleView.html?idxno=246853",
+      "title_key": "지니너스2805원상한가9월누적매출83억원",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "지니너스, 2805원 상한가…9월 누적 매출 83억원",
+      "story": "kip-geninus-stake-filing",
+      "event_group": "kip-geninus-stake-filing",
+      "kind": "new_fact",
+      "summary": "한국투자파트너스, 지니너스 대량보유상황보고서 제출"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/021/0002841561?sid=102",
+      "title_key": "한국경영학회22일창립70주년기념식개최경영학총서도발간",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "한국경영학회, 22일 창립 70주년 기념식 개최…‘경영학 총서’도 발간",
+      "story": "kih-hall-of-fame-2026",
+      "event_group": "kih-hall-of-fame-2026",
+      "kind": "new_fact",
+      "summary": "한국투자금융지주, 한국경영학회 기업 명예의 전당 헌액"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009357459?sid=101",
+      "title_key": "반등기다렸는데강제손절삼전닉스레버리지일부상폐추진",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "\"반등 기다렸는데 강제 손절?\"…삼전닉스 레버리지 일부 상폐 추진",
+      "story": "leverage-etf-policy-critique",
+      "event_group": "leverage-etf-delisting-talks",
+      "kind": "new_fact",
+      "summary": "금융당국, 거래 급감한 단일종목 레버리지 ETF 상폐 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001213063?sid=101",
+      "title_key": "etflp로재미본증권사들단기차입급증에괴리율관리도구멍",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "ETF LP로 재미 본 증권사들… 단기 차입 급증에 괴리율 관리도 구멍",
+      "story": "fss-etf-lp-inspection",
+      "event_group": "fss-etf-lp-inspection",
+      "kind": "new_fact",
+      "summary": "금감원, ETF LP 괴리율 관리 부실 증권사 검사 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001213040?sid=101",
+      "title_key": "금감원미래에셋證스페이스x0주사태내년1분기제재심착수",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "금감원 “미래에셋證 ‘스페이스X 0주’ 사태, 내년 1분기 제재심 착수...",
+      "story": "mirae-spacex-sanction-process",
+      "event_group": "mirae-spacex-sanction-process",
+      "kind": "new_fact",
+      "summary": "금감원, 미래에셋증권 스페이스X 미배정 제재 절차 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/079/0004222508?sid=101",
+      "title_key": "한국거래소정은보이사장후임인선채비후보추천위조만간구성",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "한국거래소, 정은보 이사장 후임 인선 채비…후보추천위 조만간 구성",
+      "story": "krx-chairman-candidates-2026",
+      "event_group": "krx-chairman-selection-start",
+      "kind": "new_fact",
+      "summary": "한국거래소, 차기 이사장 선임 위한 후보추천위 구성 착수"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005458278?sid=101",
+      "title_key": "부실농협수협새마을금고더빨리퇴출신협도영업정지까지",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "부실 농협·수협·새마을금고 더 빨리 퇴출…신협도 영업정지까지",
+      "story": "mutual-finance-restructuring-plan",
+      "event_group": "mutual-finance-restructuring-plan",
+      "kind": "new_fact",
+      "summary": "금융당국, 부실 상호금융 조합 퇴출 기준 강화 및 구조개편"
+    },
+    {
+      "url_key": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612211451129830224",
+      "title_key": "이찬진최근금융권해킹사고수습이먼저중징계없을것",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "이찬진 “최근 금융권 해킹사고 수습이 먼저…중징계 없을 것”",
+      "story": "fss-security-sanction-policy",
+      "event_group": "fss-hacking-sanction-stance",
+      "kind": "new_fact",
+      "summary": "이찬진 금감원장, 금융권 해킹 사고에 대해 중징계 지양 방침"
+    },
+    {
+      "url_key": "https://nongaek.com/news/articleView.html?idxno=97959",
+      "title_key": "들불처럼번지는기소요구mbk김병주결국법정서나",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "[삐딱경제] 들불처럼 번지는 '기소 요구'..MBK 김병주 결국 법정 서나",
+      "story": "mbk-homeplus-prosecution",
+      "event_group": "mbk-prosecution-pef-reg-debate",
+      "kind": "analysis",
+      "summary": "MBK 김병주 기소 권고에 사모펀드 규제 강화 논의 확산"
+    },
+    {
+      "url_key": "https://metroseoul.co.kr/article/20261221500761",
+      "title_key": "이찬진불공정거래조사실효성강조pef순기능은보호해야",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "이찬진, 불공정거래 조사 실효성 강조…PEF 순기능은 보호해야",
+      "story": "fss-pef-protection-policy",
+      "event_group": "fss-pef-protection-policy",
+      "kind": "new_fact",
+      "summary": "금감원장, 사모펀드 규제 역차별 해소 및 모험자본 보호 강조"
+    },
+    {
+      "url_key": "https://newsroad.co.kr/news/articleView.html?idxno=69957",
+      "title_key": "바로자산운용주문형펀드기관주의임직원제재내부통제부실도",
+      "sent_at": "2026-12-21T17:05:07.803982+09:00",
+      "title_preview": "바로자산운용, '주문형 펀드' 기관주의·임직원 제재…내부통제 부실 도...",
+      "story": "baro-asset-order-fund-sanction",
+      "event_group": "baro-asset-order-fund-sanction",
+      "kind": "new_fact",
+      "summary": "바로자산운용, 주문형 펀드 이면계약 운용으로 기관주의 제재"
     }
   ]
 }
