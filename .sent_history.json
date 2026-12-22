@@ -1429,6 +1429,96 @@
       "event_group": "e-finance-ai-reg-forum",
       "kind": "new_fact",
       "summary": "국회 토론회서 전자금융업·AI 금융 규제 강화 논의"
+    },
+    {
+      "url_key": "https://globalepic.co.kr/view.php?ud=2026122208233478577cc35ccc5c_29",
+      "title_key": "공정위조사여파에한투증권elb중단연말퇴직연금자금향방촉각",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "공정위 조사 여파에 한투증권 ELB 중단…연말 퇴직연금 자금 향방 촉각",
+      "story": "kis-elb-issuance-halt",
+      "event_group": "kis-elb-issuance-halt",
+      "kind": "new_fact",
+      "summary": "한투증권, 공정위 조사 여파에 퇴직연금 ELB 발행 일시 중단"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450729",
+      "title_key": "토큰증권에달라진경쟁구도상품판매도협력",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "[증권가 크립토대전] 토큰증권에 달라진 경쟁구도, 상품판매도 협력",
+      "story": "kis-sto-pulse-join",
+      "event_group": "kis-sto-pulse-join",
+      "kind": "new_fact",
+      "summary": "한투증권, 신한·SK·LS증권 토큰증권 공동 분산원장 펄스 합류"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450727",
+      "title_key": "코인거래소품는증권가핵심신사업부상",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "[증권가 크립토대전] 코인거래소 품는 증권가…핵심 신사업 부상",
+      "story": "kis-coinone-stake-sto",
+      "event_group": "kis-coinone-stake-sto",
+      "kind": "new_fact",
+      "summary": "한투증권, 코인원 지분 확보로 가상자산·STO 신사업 본격화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005859430?sid=101",
+      "title_key": "한투운용aceetfai테크투자가이드발간기념이벤트",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "한투운용, 'ACE ETF AI 테크 투자 가이드' 발간 기념 이벤트",
+      "story": "kim-ai-tech-guide-book",
+      "event_group": "kim-ai-tech-guide-book",
+      "kind": "new_fact",
+      "summary": "한투운용, ACE ETF AI 테크 투자 가이드 발간 및 이벤트 진행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005368361?sid=101",
+      "title_key": "데스틴파워코스닥상장첫날공모가대비183급등",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "데스틴파워, 코스닥 상장 첫날 공모가 대비 183% 급등",
+      "story": "kis-ipo-destinpower-listing",
+      "event_group": "kis-ipo-destinpower-listing",
+      "kind": "new_fact",
+      "summary": "한투증권 상장 주관 데스틴파워, 코스닥 상장 첫날 183% 급등"
+    },
+    {
+      "url_key": "https://newsroad.co.kr/news/articleView.html?idxno=69979",
+      "title_key": "이찬진단일종목레버리지etf차라리도입막았어야했다",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "이찬진 \"단일종목 레버리지 ETF, 차라리 도입 막았어야 했다\"",
+      "story": "leverage-etf-policy-critique",
+      "event_group": "fss-single-stock-etf-critique",
+      "kind": "new_fact",
+      "summary": "금감원장, 단일종목 레버리지 ETF 도입 비판"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450728",
+      "title_key": "원화스테이블코인컨소시엄물밑경쟁",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "[증권가 크립토대전] 원화 스테이블코인 컨소시엄 물밑 경쟁",
+      "story": "digital-asset-act-phase2",
+      "event_group": "krw-stablecoin-fh-consortium",
+      "kind": "new_fact",
+      "summary": "당국 은행 중심 스테이블코인 방안에 금융지주 경쟁"
+    },
+    {
+      "url_key": "https://nbntv.co.kr/news/articleView.html?idxno=4029374",
+      "title_key": "전산장애1위sc제일의민낯전수점검13일",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "[기획② 뚫린 K금융 보안] 전산장애 1위 SC제일의 민낯… 전수점검 13일...",
+      "story": "fss-security-sanction-policy",
+      "event_group": "fsc-fh-security-inspection",
+      "kind": "new_fact",
+      "summary": "금융위, 5대 금융지주 소집해 보안 대응 점검"
+    },
+    {
+      "url_key": "https://enewstoday.co.kr/news/articleView.html?idxno=2507078",
+      "title_key": "ts한국성장금융투자운용모빌리티벤처육성mou체결",
+      "sent_at": "2026-12-22T09:12:13.961822+09:00",
+      "title_preview": "TS·한국성장금융투자운용, 모빌리티 벤처 육성 MOU 체결",
+      "story": "ts-kgrowth-mobility-vc-mou",
+      "event_group": "ts-kgrowth-mobility-vc-mou",
+      "kind": "new_fact",
+      "summary": "TS·한국성장금융, 모빌리티 벤처 육성 협약"
     }
   ]
 }
