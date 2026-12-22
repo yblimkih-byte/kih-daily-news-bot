@@ -1729,6 +1729,136 @@
       "event_group": "fx-market-reform-rfi",
       "kind": "new_fact",
       "summary": "외환시장 구조 개선, 원화 조달·운용 규제 완화"
+    },
+    {
+      "url_key": "https://newskr.kr/news/articleView.html?idxno=109148",
+      "title_key": "db하이텍신사동매입내부거래아니다",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "DB하이텍 신사동 매입, 내부거래 아니다?",
+      "story": "kire-db-hitech-fund-deal",
+      "event_group": "kire-db-hitech-legal-issue",
+      "kind": "analysis",
+      "summary": "한투리얼에셋운용 DB하이텍 펀드, 공정거래법상 계열사 여부 쟁점"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/021/0002841863?sid=101",
+      "title_key": "검찰총장대행김병주회장기소의견존중하라mbk사법리스크커",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "검찰총장 대행 “김병주 회장 기소 의견 존중하라”…MBK 사법 리스크 커...",
+      "story": "mbk-homeplus-prosecution",
+      "event_group": "kis-homeplus-loi-withdraw",
+      "kind": "new_fact",
+      "summary": "한투증권, MBK 리스크 속 홈플러스 개발 3000억 의향서 철회"
+    },
+    {
+      "url_key": "https://joongangenews.com/news/articleView.html?idxno=572934",
+      "title_key": "호실적이방패변수는리스크한투키움메리츠증권대표연임시",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "\"호실적이 방패, 변수는 리스크\"…한투·키움·메리츠증권, 대표 연임 시...",
+      "story": "kis-ceo-reappointment-2027",
+      "event_group": "kis-ceo-reappointment-2027",
+      "kind": "new_fact",
+      "summary": "내년 3월 임기 만료 김성환 한투증권 대표 연임 여부 주목"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2664123",
+      "title_key": "운용사연말ceo인사윤곽실적개선에도교체연임엇갈려",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "운용사 연말 CEO 인사 윤곽…실적 개선에도 교체·연임 엇갈려",
+      "story": "kim-ceo-reappointment-2027",
+      "event_group": "kim-ceo-reappointment-2027",
+      "kind": "new_fact",
+      "summary": "내년 3월 임기 만료 배재규 한투운용 대표 연임 여부 관심"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005458882?sid=101",
+      "title_key": "미래에셋뒤쫓는한투변액보험시장새판짜나",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "미래에셋 뒤쫓는 한투…변액보험 시장 새판 짜나",
+      "story": "kih-cardiff-life-spa",
+      "event_group": "kih-cardiff-variable-ins",
+      "kind": "analysis",
+      "summary": "한투지주, 카디프생명 인수로 변액보험 경쟁력 강화 전망"
+    },
+    {
+      "url_key": "https://m-i.kr/news/articleView.html?idxno=2034076",
+      "title_key": "관세규제격랑속산업계스피커경제단체장인선본격화",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "관세·규제 격랑 속…산업계 '스피커' 경제단체장 인선 본격화",
+      "story": "kih-kim-namgoo-econ-org-cand",
+      "event_group": "kih-kim-namgoo-econ-org",
+      "kind": "new_fact",
+      "summary": "김남구 한투지주 회장, 차기 경제단체장 후보로 거론"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2664071",
+      "title_key": "etf3위엎치락뒤치락kb한투내년승부처는",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "ETF 3위 엎치락뒤치락…KB·한투 내년 승부처는",
+      "story": "kim-etf-market-share-war",
+      "event_group": "kim-etf-3rd-place-race",
+      "kind": "analysis",
+      "summary": "한투운용·KB운용, ETF 시장 3위 자리 두고 치열한 경쟁"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001213293?sid=101",
+      "title_key": "또대부업체중복담보의혹64개금융사1500억원회수비상",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "[단독] 또 대부업체 중복 담보 의혹… 64개 금융사, 1500억원 회수 비상",
+      "story": "fss-daebu-collateral-investigation",
+      "event_group": "daebu-collateral-fraud-150b",
+      "kind": "new_fact",
+      "summary": "대부업체 중복담보 의혹…64개 금융사 1500억 회수 비상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006429426?sid=101",
+      "title_key": "24조털어도부실채권77조저축은행공동자산관리회사설립속도",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "2.4조 털어도 부실채권 7.7조…저축은행 공동 자산관리회사 설립 속도",
+      "story": "savings-bank-bad-loan-amc",
+      "event_group": "savings-bank-joint-amc-push",
+      "kind": "new_fact",
+      "summary": "저축은행중앙회, 7.7조 부실채권 대응 공동 AMC 설립 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/417/0001168844?sid=100",
+      "title_key": "국힘워크아웃법만필리버스터일몰위기피했다",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "국힘, 워크아웃법만 필리버스터…일몰 위기 피했다",
+      "story": "assembly-sunset-law-deadlock",
+      "event_group": "assembly-sunset-filibuster",
+      "kind": "new_fact",
+      "summary": "국힘 기촉법만 필리버스터…예금자보호법 일몰 위기 모면"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005458938?sid=101",
+      "title_key": "나스닥처럼코스닥분리론재점화거래소개편재부상",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "'나스닥처럼' 코스닥 분리론 재점화…거래소 개편 재부상",
+      "story": "2027-econ-policy-direction",
+      "event_group": "kosdaq-segment-restructuring",
+      "kind": "new_fact",
+      "summary": "자본시장위 코스닥 분리론 재점화…정부 승강제 구체화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/031/0001086282?sid=101",
+      "title_key": "편의점상비약14년만에최대20개로규제샌드박스178건법령정비",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "편의점 상비약 14년 만에 최대 20개로…규제 샌드박스 178건 법령 정비",
+      "story": "dementia-insurance-trust-reform",
+      "event_group": "dementia-insurance-trust-bill",
+      "kind": "new_fact",
+      "summary": "정부, 치매보험금청구권 신탁 허용 자본시장법 개정 추진"
+    },
+    {
+      "url_key": "https://ajunews.com/view/20261222151624667",
+      "title_key": "차기한국거래소이사장하마평오른이남우거버넌스포럼회장국적",
+      "sent_at": "2026-12-22T17:03:06.817473+09:00",
+      "title_preview": "차기 한국거래소 이사장 하마평 오른 이남우 거버넌스포럼 회장…국적...",
+      "story": "krx-chairman-candidates-2026",
+      "event_group": "krx-chairman-lee-namwoo-spec",
+      "kind": "analysis",
+      "summary": "차기 한국거래소 이사장 하마평에 이남우 회장 거론"
     }
   ]
 }
