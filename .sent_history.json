@@ -1969,6 +1969,136 @@
       "event_group": "fss-mts-ai-chatbot-reg",
       "kind": "new_fact",
       "summary": "금감원, MTS 가이드라인에 AI 챗봇 규제 반영 검토"
+    },
+    {
+      "url_key": "https://ppss.kr/news/articleView.html?idxno=328082",
+      "title_key": "한국투자부동산신탁제주서520억책임준공소송자기자본21규모",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "한국투자부동산신탁, 제주서 520억 책임준공 소송…자기자본 21% 규모",
+      "story": "kireit-jeju-lawsuit-2026",
+      "event_group": "kireit-jeju-lawsuit-52bn",
+      "kind": "new_fact",
+      "summary": "한국투자부동산신탁, 제주서 520억 책임준공 소송 피소"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450926",
+      "title_key": "먼저말해야산다국고채에크게데인증권가자진신고경쟁",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "\"먼저 말해야 산다\"…국고채에 크게 데인 증권가, 자진신고 경쟁",
+      "story": "ktb-bid-rigging-fine",
+      "event_group": "kis-ktb-leniency-indictment",
+      "kind": "new_fact",
+      "summary": "한투증권 등 5개사, 국고채 담합 관련 중수청 고발"
+    },
+    {
+      "url_key": "https://youthdaily.co.kr/news/article.html?no=231518",
+      "title_key": "성과는최고의호재제재는최대의악재배재규한투운용대표5",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "성과는 최고의 '호재', 제재는 최대의 '악재'...배재규 한투운용 대표 5...",
+      "story": "kim-ceo-reappointment-2027",
+      "event_group": "kim-ceo-reappoint-analysis",
+      "kind": "analysis",
+      "summary": "배재규 한투운용 대표 5연임 여부, 성과·제재 변수 주목"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612181736390920106339",
+      "title_key": "부실보험사매각의역설",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "[더벨][thebell note] 부실 보험사 매각의 역설",
+      "story": "kih-kdb-life-sale-fail",
+      "event_group": "kih-kdb-life-note",
+      "kind": "analysis",
+      "summary": "한투지주 인수 포기 KDB생명, 산은 1조 유상증자 추진"
+    },
+    {
+      "url_key": "https://digitaltoday.co.kr/news/articleView.html?idxno=723961",
+      "title_key": "반도체에웃고울었다내년디지털자산선점경쟁",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "[2026결산⑥/증권] 반도체에 웃고 울었다…내년 디지털자산 선점 경쟁",
+      "story": "kis-digital-asset-2026",
+      "event_group": "kis-sto-year-end-wrap",
+      "kind": "new_fact",
+      "summary": "한투증권, 사모사채 토큰화·투자계약증권 발행 추진"
+    },
+    {
+      "url_key": "https://venturesquare.net/1139574",
+      "title_key": "번호판찍으면접수하고ai가정비내역작성데이티움카호스회",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "번호판 찍으면 접수하고 AI가 정비 내역 작성…데이티움 ‘카호스’, 회...",
+      "story": "kiac-datium-investment",
+      "event_group": "kiac-datium-investment",
+      "kind": "new_fact",
+      "summary": "한투액셀러레이터 투자사 데이티움, 팁스 글로벌트랙 수행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005860003?sid=101",
+      "title_key": "aceetf대학생서포터즈2기5개월활동마쳤다",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "ACE ETF 대학생 서포터즈 2기, 5개월 활동 마쳤다",
+      "story": "kim-ace-supporters-2",
+      "event_group": "kim-ace-supporters-2-end",
+      "kind": "new_fact",
+      "summary": "한투운용, ACE ETF 대학생 서포터즈 2기 활동 종료"
+    },
+    {
+      "url_key": "https://inthenews.co.kr/news/article.html?no=96282",
+      "title_key": "정책금융678조원으로늘린다국민성장펀드승인액40",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "[2027 경제정책] 정책금융 678조원으로 늘린다…국민성장펀드 승인액 40...",
+      "story": "2027-econ-policy-direction",
+      "event_group": "gov-2027-policy-finance-678t",
+      "kind": "new_fact",
+      "summary": "정부, 정책금융 678조 확대 및 자본시장법 개정 추진"
+    },
+    {
+      "url_key": "https://sateconomy.co.kr/news/view/1065608945139547",
+      "title_key": "정부한국형베어허그추진경영권지키려면주주부터설득해야",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "정부, 한국형 ‘베어허그’ 추진…경영권 지키려면 주주부터 설득해야",
+      "story": "tender-offer-bear-hug-act",
+      "event_group": "gov-tender-offer-opinion-duty",
+      "kind": "new_fact",
+      "summary": "정부, 공개매수 대상기업 의견표명 의무화 추진"
+    },
+    {
+      "url_key": "https://inthenews.co.kr/news/article.html?no=96283",
+      "title_key": "주가누르기방지세부기준마련배당소득분리",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "[2027 경제정책] ‘주가 누르기’ 방지 세부 기준 마련…배당소득 분리...",
+      "story": "2027-econ-policy-direction",
+      "event_group": "gov-2027-stock-suppression-reg",
+      "kind": "new_fact",
+      "summary": "정부, 주가 누르기 방지 기준 및 코스닥 상폐 요건 강화"
+    },
+    {
+      "url_key": "https://raonnews.com/news/article.html?no=63868",
+      "title_key": "유로존은행완충자본통합제안한국은내년가계부문첫도입",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "유로존, 은행 완충자본 통합 제안…한국은 내년 가계부문 첫 도입",
+      "story": "fh-capital-buffer-2027",
+      "event_group": "korea-household-capital-buffer",
+      "kind": "new_fact",
+      "summary": "한국 내년 가계부문 완충자본 첫 도입…5대 지주 충족"
+    },
+    {
+      "url_key": "https://nbntv.co.kr/news/articleView.html?idxno=4029376",
+      "title_key": "국내뚫리자해외까지구멍소잃고외양간",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "[기획③ 뚫린 K금융 보안] 국내 뚫리자 해외까지 구멍… 소 잃고 외양간...",
+      "story": "fss-security-sanction-policy",
+      "event_group": "fss-digital-inspection-reorg",
+      "kind": "new_fact",
+      "summary": "금감원, 해킹 대응 디지털금융검사국 재편 논의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016515453?sid=101",
+      "title_key": "부산시1조5천억원벤처펀드조성2030년까지2조원목표",
+      "sent_at": "2026-12-23T09:12:12.877774+09:00",
+      "title_preview": "부산시, 1조5천억원 벤처펀드 조성…2030년까지 2조원 목표",
+      "story": "busan-regional-investment-fund",
+      "event_group": "busan-venture-fund-2t-2026",
+      "kind": "new_fact",
+      "summary": "부산시, 2030년까지 벤처펀드 2조원 조성 목표"
     }
   ]
 }
