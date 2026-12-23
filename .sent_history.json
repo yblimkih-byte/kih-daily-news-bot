@@ -1,186 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005780273?sid=101",
-      "title_key": "17년만에민간출신거래소이사장나올까",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "17년 만에 민간 출신 거래소 이사장 나올까",
-      "story": "krx-chairman-candidates-2026",
-      "event_group": "krx-chairman-candidates-2026",
-      "kind": "new_fact",
-      "summary": "유상호·정일문 부회장, 차기 거래소 이사장 후보 거론"
-    },
-    {
-      "url_key": "https://metroseoul.co.kr/article/20261218500513",
-      "title_key": "급락에도미수반대매매는11월의3분의1면제받은신용은1조늘",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "급락에도 미수 반대매매는 11월의 3분의 1…면제받은 ‘신용’은 1조 늘...",
-      "story": "kis-margin-call-delay-policy",
-      "event_group": "kis-margin-call-delay-policy",
-      "kind": "new_fact",
-      "summary": "한투증권, 신용·대출 담보부족 반대매매 유예 실시"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005780275?sid=101",
-      "title_key": "안전한은퇴준비하려면연금자산절반은tdf에",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "\"안전한 은퇴 준비하려면 연금자산 절반은 TDF에\"",
-      "story": "kim-pension-tdf-interview",
-      "event_group": "kim-pension-tdf-interview",
-      "kind": "new_fact",
-      "summary": "한투운용, 연금 자산 50% 이상 TDF 투자 권고"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006428268?sid=100",
-      "title_key": "국회파생속與2229일본회의강행일몰법안강행처리수순",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순",
-      "story": "depositor-protection-act-extension",
-      "event_group": "depositor-protection-act-extension",
-      "kind": "new_fact",
-      "summary": "국회, 저축은행 구조조정 특별계정 등 예금자보호법 처리 추진"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/215/0001276863?sid=101",
-      "title_key": "나만돈못벌까봐개미들포모자극에제동걸었다",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "\"나만 돈 못 벌까 봐\"…개미들 '포모' 자극에 제동 걸었다",
-      "story": "fss-mts-fomo-guideline",
-      "event_group": "fss-mts-fomo-guideline",
-      "kind": "new_fact",
-      "summary": "금감원, 증권사 MTS '포모' 유도 마케팅 및 추종매매 제동"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/011/0004694695?sid=101",
-      "title_key": "고금리에회사채발행꽁꽁기업601년전보다어려워졌다",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "고금리에 회사채 발행 ‘꽁꽁’…기업 60% “1년 전보다 어려워졌다”",
-      "story": "corp-bond-market-slump",
-      "event_group": "corp-bond-market-slump",
-      "kind": "new_fact",
-      "summary": "고금리에 회사채 발행 위축, 기업 60% 자금조달 어려움 호소"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005780237?sid=101",
-      "title_key": "장기렌터카규제완화금융사시장판흔든다",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
-      "story": "rental-car-reg-easing",
-      "event_group": "rental-car-reg-easing",
-      "kind": "new_fact",
-      "summary": "금융당국, 여전사 장기렌터카 규제 완화로 시장 확대 지원"
-    },
-    {
-      "url_key": "https://startuptoday.co.kr/news/articleView.html?idxno=822344",
-      "title_key": "증안펀드에바젤ⅲ까지4대금융11조주주환원액돌려받을",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "[포커스] 증안펀드에 바젤Ⅲ까지…4대금융 11조 주주환원액 '돌려받을 ...",
-      "story": "fh-shareholder-return-basel3",
-      "event_group": "fh-shareholder-return-basel3",
-      "kind": "new_fact",
-      "summary": "4대 금융지주, 바젤3 규제 강화에 내년 주주환원 여력 고심"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/016/0002739432?sid=101",
-      "title_key": "책임커지는금융사이사회전문성검증육성은여전히과제",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "책임 커지는 금융사 이사회…“전문성 검증·육성은 여전히 과제”",
-      "story": "fss-fh-board-governance",
-      "event_group": "fss-fh-board-governance",
-      "kind": "new_fact",
-      "summary": "금감원, 금융지주 이사회 전문성 검증 및 지배구조 모범관행 강조"
-    },
-    {
-      "url_key": "https://womaneconomy.co.kr/news/articleView.html?idxno=262570",
-      "title_key": "공개매수가가더높아도세금떼면손해소액주주과",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "[법안돋보기] 공개매수가가 더 높아도 세금 떼면 손해?···소액주주 과...",
-      "story": "tender-offer-tax-reform",
-      "event_group": "tender-offer-tax-reform",
-      "kind": "new_fact",
-      "summary": "공개매수·주식매수청구권 행사 시 상장주식 과세 차이 해소 추진"
-    },
-    {
-      "url_key": "https://ajunews.com/view/20261220142704187",
-      "title_key": "개인회생파산부채증명서한번에발급비용5000원",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "개인회생·파산 부채증명서 한 번에 발급…비용 5000원",
-      "story": "debt-cert-integrated-service",
-      "event_group": "debt-cert-integrated-service",
-      "kind": "new_fact",
-      "summary": "21일부터 8개 업권 부채증명서 온라인 통합 발급 서비스 시행"
-    },
-    {
-      "url_key": "https://press9.kr/news/articleView.html?idxno=90549",
-      "title_key": "농협금융회장3파전현직금감원수석도23일면접",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "농협금융 회장 3파전…현직 금감원 수석도 23일 면접",
-      "story": "nh-fh-chairman-selection",
-      "event_group": "nh-fh-chairman-selection",
-      "kind": "new_fact",
-      "summary": "농협금융 회장 선임에 현직 금감원 수석 참여로 이해충돌 논란"
-    },
-    {
-      "url_key": "https://jemin.com/news/articleView.html?idxno=853637",
-      "title_key": "블랙록비트코인etf공매도5130만주돌파한달새123급증",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "블랙록 비트코인 ETF 공매도 5,130만 주 돌파…한 달 새 123% 급증",
-      "story": "blackrock-btc-etf-short",
-      "event_group": "blackrock-btc-etf-short",
-      "kind": "new_fact",
-      "summary": "블랙록 비트코인 ETF 공매도 급증, 한 달 새 123% 증가"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006428244?sid=101",
-      "title_key": "아베노믹스잇겠다던다카이치boj금리4번올려도침묵왜",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "아베노믹스 잇겠다던 다카이치, BOJ 금리 4번 올려도 침묵…왜?",
-      "story": "boj-etf-sell-off",
-      "event_group": "boj-etf-sell-off",
-      "kind": "new_fact",
-      "summary": "일본은행, 보유 ETF 매각 가속화 및 내년 1월 규모 확대"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/009/0005780227?sid=101",
-      "title_key": "해외로가는국민성장펀드첨단산업생태계영토넓힌다",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다",
-      "story": "national-growth-fund-overseas",
-      "event_group": "national-growth-fund-overseas",
-      "kind": "new_fact",
-      "summary": "국민성장펀드, 해외 창업 기업에 대한 공모형 투자 확대 추진"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/014/0005621879?sid=101",
-      "title_key": "예보캄코시티자산14년만에매각2132억원회수",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "예보, 캄코시티 자산 14년 만에 매각...2132억원 회수",
-      "story": "kdic-camco-city-recovery",
-      "event_group": "kdic-camco-city-recovery",
-      "kind": "new_fact",
-      "summary": "예보, 캄코시티 자산 14년 만에 매각해 2132억 원 회수"
-    },
-    {
-      "url_key": "https://g-enews.com/view.php?ud=202612191551197341906806b77b_1",
-      "title_key": "슈퍼리치아모데이앤트로픽시총2조달러돌파",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "[김대호 인물] 슈퍼리치 아모데이… 앤트로픽 시총 2조 달러 돌파",
-      "story": "anthropic-nasdaq100-inclusion",
-      "event_group": "anthropic-nasdaq100-inclusion",
-      "kind": "new_fact",
-      "summary": "앤트로픽 나스닥100 편입에 글로벌 ETF 패시브 자금 유입 전망"
-    },
-    {
-      "url_key": "https://joongdo.co.kr/web/view.php?key=20261220010006958",
-      "title_key": "해양수도권투자재원1000억원내년초지원",
-      "sent_at": "2026-12-20T17:02:30.158713+09:00",
-      "title_preview": "해양수도권 투자재원 1000억 원…내년 초 지원",
-      "story": "busan-regional-investment-fund",
-      "event_group": "busan-regional-investment-fund",
-      "kind": "new_fact",
-      "summary": "부산시, 내년 초 1000억 규모 해양수도권 투자재원 지원"
-    },
-    {
       "url_key": "https://press9.kr/news/articleView.html?idxno=90408",
       "title_key": "자기자본1위제재공시도최다김성환號한국투자증권",
       "sent_at": "2026-12-21T07:42:51.798965+09:00",
@@ -2359,6 +2179,166 @@
       "event_group": "regional-vc-fund-gyeongbuk-2026",
       "kind": "new_fact",
       "summary": "경북도, 1300억 규모 대구경북 통합 지역성장펀드 결성"
+    },
+    {
+      "url_key": "https://newsfreezone.co.kr/news/articleView.html?idxno=725801",
+      "title_key": "고객5만9000명정보샜는데증권사보안책임자인사는무풍지대",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "고객 5만9000명 정보 샜는데···증권사 보안 책임자 인사는 무풍지대?",
+      "story": "-",
+      "event_group": "kih-security-officer-issue",
+      "kind": "new_fact",
+      "summary": "저축은행 개인정보 유출에 증권사 보안 인력 공백 논란"
+    },
+    {
+      "url_key": "https://seoulfn.com/news/articleView.html?idxno=646654",
+      "title_key": "리테일둔화에ib힘주는증권사수익성건전성확보과제",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "리테일 둔화에 IB 힘주는 증권사···수익성·건전성 확보 '과제'",
+      "story": "kis-ib-org-expansion",
+      "event_group": "kis-ib-org-expansion",
+      "kind": "analysis",
+      "summary": "한국투자증권, 내년 IB그룹 산하 본부 및 IMA 부서 확대"
+    },
+    {
+      "url_key": "https://kbsm.net/news/view.php?idx=547237",
+      "title_key": "내년증시전망은증권사들코스피상단75009000제시",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
+      "story": "-",
+      "event_group": "kis-kospi-forecast-2027",
+      "kind": "new_fact",
+      "summary": "한국투자증권, 내년 코스피 고점 8300선 전망 제시"
+    },
+    {
+      "url_key": "https://newsway.co.kr/news/view?ud=2026122314335342237",
+      "title_key": "억대급여증권사두배로늘었는데연말성과급기대감온도차",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "억대 급여 증권사 두 배로 늘었는데…연말 성과급 기대감 '온도차'",
+      "story": "-",
+      "event_group": "kis-employee-salary-ranking",
+      "kind": "new_fact",
+      "summary": "국내 주요 증권사 직원 평균 급여 상위권 기록"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000095301?sid=101",
+      "title_key": "반도건설좌초된화성장안사업4년만에재시동",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "[PF 인사이드] 반도건설, 좌초된 화성장안 사업 4년 만에 재시동",
+      "story": "-",
+      "event_group": "kis-hwaseong-jangan-pf",
+      "kind": "new_fact",
+      "summary": "반도건설 화성장안 사업 재시동 및 주간사 PF 약정 재조명"
+    },
+    {
+      "url_key": "https://pressman.kr/news/articleView.html?idxno=105103",
+      "title_key": "삼성자산운용etf점유율3884대표상품앞세워선두",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "삼성자산운용 ETF 점유율 38.84%... 대표 상품 앞세워 선두",
+      "story": "kim-pension-tdf-interview",
+      "event_group": "kim-pension-tdf-interview",
+      "kind": "analysis",
+      "summary": "국내 TDF 시장서 한투운용 등 주요 운용사 2위권 형성"
+    },
+    {
+      "url_key": "https://ppss.kr/news/articleView.html?idxno=328326",
+      "title_key": "타임폴리오美etf시장본격진출10년전한투운용과다른성과낼까",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "타임폴리오, 美 ETF 시장 본격 진출…10년 전 한투운용과 다른 성과 낼까",
+      "story": "-",
+      "event_group": "kim-us-etf-expansion",
+      "kind": "new_fact",
+      "summary": "타임폴리오 미국 ETF 진출에 과거 한투운용 사례 재조명"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/215/0001277258?sid=101",
+      "title_key": "ai모델부터반도체까지담았다한투운용핵심기업압축투자",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "\"AI모델부터 반도체까지 담았다\"…한투운용, 핵심 기업 압축 투자",
+      "story": "kim-ai-etf-strategy",
+      "event_group": "kim-ai-etf-strategy",
+      "kind": "new_fact",
+      "summary": "한투운용 ACE 미국AI TOP6 Plus ETF 핵심 기업 압축 투자"
+    },
+    {
+      "url_key": "https://gukjenews.com/news/articleView.html?idxno=3791275",
+      "title_key": "네이버페이경과원코드박스경기도혁신기업투자유치지원",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "네이버페이·경과원·코드박스, 경기도 혁신기업 투자 유치 지원",
+      "story": "regional-vc-fund-gyeonggi",
+      "event_group": "regional-vc-fund-gyeonggi",
+      "kind": "new_fact",
+      "summary": "한국투자파트너스, 경기도 혁신기업 투자 유치 지속 협력"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005623876?sid=101",
+      "title_key": "스테이블코인발행사도자금세탁방지규제받는다fiu특금법개정추",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "스테이블코인 발행사도 자금세탁방지 규제 받는다…FIU, 특금법 개정 추...",
+      "story": "digital-asset-act-phase2",
+      "event_group": "digital-asset-act-phase2",
+      "kind": "new_fact",
+      "summary": "FIU, 스테이블코인 발행사 자금세탁방지 규제 및 특금법 개정 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/009/0005781788?sid=101",
+      "title_key": "대부업이중담보파장확산업계15곳회계법인실사",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "대부업 이중담보 파장 확산…업계 15곳 회계법인 실사",
+      "story": "fss-daebu-collateral-investigation",
+      "event_group": "fss-daebu-collateral-investigation",
+      "kind": "new_fact",
+      "summary": "금융당국, 대부업체 이중담보 파장에 연계 금융회사 실사 진행"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/029/0003066030?sid=100",
+      "title_key": "기촉법본회의통과나머지일몰법8건은8박9일필리버스터로",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "기촉법 본회의 통과… 나머지 일몰법 8건은 ‘8박 9일’ 필리버스터로",
+      "story": "assembly-sunset-law-deadlock",
+      "event_group": "assembly-sunset-law-deadlock",
+      "kind": "new_fact",
+      "summary": "기업구조조정촉진법 개정안 본회의 통과…일몰법 처리 진통"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/214/0001543998?sid=101",
+      "title_key": "가계대출다시늘고기업연체율상승한은금융안정유의해야",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\"",
+      "story": "bok-financial-stability-report-2026",
+      "event_group": "bok-financial-stability-report-2026",
+      "kind": "new_fact",
+      "summary": "한국은행, 제2금융권 기업대출 연체율 상승 등 금융안정 유의 당부"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/123/0002396822?sid=101",
+      "title_key": "투자속도는美와같은데韓스타트업시리즈d가는곳은3분의1",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "투자 속도는 美와 같은데…韓 스타트업, 시리즈D 가는 곳은 3분의 1",
+      "story": "national-growth-fund-overseas",
+      "event_group": "national-growth-fund-overseas",
+      "kind": "new_fact",
+      "summary": "정부, 내년 국민성장펀드 공급 규모 40조원 이상으로 확대 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005368938?sid=101",
+      "title_key": "시세틀려손해봐도책임없다공정위증권사불공정약관시정",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "시세 틀려 손해 봐도 \"책임 없다\"…공정위, 증권사 '불공정 약관' 시정 ...",
+      "story": "ftc-unfair-contract-terms",
+      "event_group": "ftc-unfair-contract-terms",
+      "kind": "new_fact",
+      "summary": "공정위, 증권·신탁사 등 금융투자업자 불공정 약관 36개 시정 요청"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/029/0003066061?sid=101",
+      "title_key": "스몰캡인센티브만내년시행리서치개편안반쪽출발우려",
+      "sent_at": "2026-12-23T17:04:06.423459+09:00",
+      "title_preview": "스몰캡 인센티브만 내년 시행…리서치 개편안 ‘반쪽 출발’ 우려",
+      "story": "securities-policy-2026-review",
+      "event_group": "securities-policy-2026-review",
+      "kind": "new_fact",
+      "summary": "금감원, 전년도 중소형주 리서치 인센티브 개정안 내년 1월 시행"
     }
   ]
 }
