@@ -2239,6 +2239,66 @@
       "event_group": "local-vc-investment-trend",
       "kind": "new_fact",
       "summary": "중기부 립스·지역펀드 마중물에 비수도권 로컬기업 벤처투자 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/277/0005860603?sid=101",
+      "title_key": "한투운용aceetf분배금지급일하루앞당긴다",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "한투운용 \"ACE ETF 분배금 지급일 하루 앞당긴다\"",
+      "story": "kim-etf-payout-cycle",
+      "event_group": "kim-ace-etf-payout-t1",
+      "kind": "new_fact",
+      "summary": "한투운용, ACE ETF 분배금 지급 T+1로 단축"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016518322?sid=100",
+      "title_key": "韓총리필버존중하나민생우선국회에일몰법연장촉구",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "韓총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
+      "story": "assembly-sunset-law-deadlock",
+      "event_group": "pm-urge-sunset-law-2026",
+      "kind": "new_fact",
+      "summary": "한 총리, 예금자보호법 등 일몰법 처리 촉구"
+    },
+    {
+      "url_key": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450024.html",
+      "title_key": "농협금융차기회장에이세훈금감원수석부원장낙점",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "농협금융, 차기 회장에 이세훈 금감원 수석부원장 낙점",
+      "story": "nh-fh-chairman-selection",
+      "event_group": "nh-fh-lee-sehoon-nomination",
+      "kind": "new_fact",
+      "summary": "NH농협금융 차기 회장에 이세훈 수석부원장 내정"
+    },
+    {
+      "url_key": "https://raonnews.com/news/article.html?no=63908",
+      "title_key": "예금토큰도보유자확인되면예금자보호가능ecb연구진분석",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "예금토큰도 보유자 확인되면 예금자보호 가능…ECB 연구진 분석",
+      "story": "deposit-token-insurance-2026",
+      "event_group": "deposit-token-insurance-2026",
+      "kind": "new_fact",
+      "summary": "예보, 예금토큰 예금자보호 적용 방안 협의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009362977?sid=101",
+      "title_key": "코스포2027년경제정책방향환영스타트업도약발판기대",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "코스포 \"2027년 경제정책방향 환영…스타트업 도약 발판 기대\"",
+      "story": "2027-econ-policy-direction",
+      "event_group": "kospo-2027-econ-policy-react",
+      "kind": "new_fact",
+      "summary": "코스포, 2027 경제정책방향 벤처지원 환영"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005369301?sid=101",
+      "title_key": "서울창조경제혁신센터한국농식품벤처투자협회와mou체결",
+      "sent_at": "2026-12-24T09:12:07.411425+09:00",
+      "title_preview": "서울창조경제혁신센터, 한국농식품벤처투자협회와 MOU 체결",
+      "story": "seoulccei-agri-vc-mou-2026",
+      "event_group": "seoulccei-agri-vc-mou-2026",
+      "kind": "new_fact",
+      "summary": "서울창경-농식품벤처투자협, 투자 연계 MOU"
     }
   ]
 }
