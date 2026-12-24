@@ -9,7 +9,7 @@
 - 한 채널 발송 실패가 다른 채널에 영향을 주지 않음 (try/except 격리)
 - 카카오 사용 시: 액세스 토큰/리프레시 토큰 자동 갱신 파이프라인 구축
 - 스케줄러: 한국시간(KST, UTC+9) 기준 **평일 4회** (07:40 / 09:10 / 13:30 / 17:00). 주말·공휴일은 17:00 1회.
-- AI 백엔드: Google Gemini API (기본: gemini-4-hydrogen, 사고 수준 medium. 예비: gemini-3-flash-preview → gemini-2.5-flash). 무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰 안에서 운영.
+- AI 백엔드: Google Gemini API (기본: gemini-helium, 사고 수준 medium. 예비: gemini-4-hydrogen → gemini-3-flash-preview → gemini-2.5-flash). 무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰 안에서 운영.
 
 ---
 

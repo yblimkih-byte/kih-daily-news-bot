@@ -589,7 +589,7 @@ A. `prompt/kih_daily_news_agent.md`의 필터링 규칙(§4) 또는 `src/ai_proc
 
 **Q. 더 좋은 AI 모델을 쓰려면?**
 A. GitHub Variables에 `GEMINI_MODEL`을 추가:
-- 기본값은 `gemini-4-hydrogen` (사고 수준 medium). 예비 모델은 `GEMINI_FALLBACK_MODEL`로 지정
+- 기본값은 `gemini-helium` (사고 수준 medium). 예비 모델은 `GEMINI_FALLBACK_MODEL`로 지정
 - 모델별 무료 한도는 AI Studio > 비율 제한 화면에서 확인 (대부분 일 20회)
 - 수동 실행 입력 `compare`로 여러 모델을 발송 없이 비교 가능
 

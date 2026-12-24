@@ -294,9 +294,10 @@ GitHub Variables에 `GEMINI_MODEL` 추가:
 
 | 값 | 특징 |
 |---|---|
-| `gemini-4-hydrogen` | 기본 (사고 수준 medium). 무료 일 20회 |
-| `gemini-3-flash-preview` | 1차 예비. 무료 일 20회 |
-| `gemini-2.5-flash` | 2차 예비. 현재 3.5 Flash Lite로 처리되는 것으로 보임 (무료 일 500회) |
+| `gemini-helium` | 기본 (사고 수준 medium). 무료 일 20회 |
+| `gemini-4-hydrogen` | 1차 예비. 무료 일 20회 |
+| `gemini-3-flash-preview` | 2차 예비. 무료 일 20회 |
+| `gemini-2.5-flash` | 3차 예비. 현재 3.5 Flash Lite로 처리되는 것으로 보임 (무료 일 500회) |
 
 ### C-3. 카카오 토큰 만료 (KOE322)
 

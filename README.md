@@ -67,10 +67,10 @@ Python (src/main.py)
 | `EMAIL_DELIVERY_MODE` | `to` | `to` / `bcc` / `individual` |
 | `SMTP_HOST` | `smtp.gmail.com` | SMTP 서버 |
 | `SMTP_PORT` | `587` | SMTP 포트 |
-| `GEMINI_MODEL` | `gemini-4-hydrogen` | 기본 AI 모델 |
-| `GEMINI_THINKING_LEVEL` | `medium` | 사고 수준 (Gemini 3·4 계열에만 적용) |
+| `GEMINI_MODEL` | `gemini-helium` | 기본 AI 모델 |
+| `GEMINI_THINKING_LEVEL` | `medium` | 사고 수준 (Gemini 3·4 계열과 Helium에만 적용) |
 | `GEMINI_MAX_OUTPUT_TOKENS` | `32000` | 출력 토큰 한도 (사고 토큰 포함) |
-| `GEMINI_FALLBACK_MODEL` | `gemini-3-flash-preview,gemini-2.5-flash` | 예비 모델 (앞에서부터 1회씩 시도) |
+| `GEMINI_FALLBACK_MODEL` | `gemini-4-hydrogen,gemini-3-flash-preview,gemini-2.5-flash` | 예비 모델 (앞에서부터 1회씩 시도) |
 | `SENT_HISTORY_DAYS` | `3` | 발송 이력 보존 기간 (일) |
 
 ## Monitoring Targets (11개사)
@@ -156,11 +156,12 @@ cron-job.org가 사용하는 PAT는 1년 후 만료. 새 PAT 발급 후 cron-job
 
 ### AI 모델 변경
 환경변수 `GEMINI_MODEL`을 GitHub Variables에 등록하여 변경 가능:
-- `gemini-4-hydrogen` (기본, 사고 수준 medium)
-- `gemini-3-flash-preview` (1차 예비)
-- `gemini-2.5-flash` (2차 예비. 현재 3.5 Flash Lite로 처리되는 것으로 보이며 하루 500회)
+- `gemini-helium` (기본, 사고 수준 medium)
+- `gemini-4-hydrogen` (1차 예비)
+- `gemini-3-flash-preview` (2차 예비)
+- `gemini-2.5-flash` (3차 예비. 현재 3.5 Flash Lite로 처리되는 것으로 보이며 하루 500회)
 
-무료 한도는 모델별로 따로 적용됨 (무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰, 태평양 시간 자정=한국 17:00 초기화). 실패한 요청(503 등)도 한도를 차감하므로 기본 모델 재시도는 2회로 제한. 수동 실행·비교 시험도 같은 한도를 사용.
+무료 한도는 모델별로 따로 적용됨 (무료 등급 모델별 하루 20회·분당 5회·분당 입력 25만 토큰, 태평양 시간 자정=한국 17:00 초기화). 실패한 요청(503 등)도 한도를 차감하므로 기본 모델은 1회만 시도하고 예비 모델로 넘김. 수동 실행·비교 시험도 같은 한도를 사용.
 
 Anthropic Claude로 되돌리려면 백업된 `ai_processor_anthropic_backup.py` 활용 (TROUBLESHOOTING.md 참조).
 

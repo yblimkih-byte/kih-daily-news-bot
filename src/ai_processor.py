@@ -26,27 +26,28 @@ except ImportError:
 
 
 # Default model. Override via GEMINI_MODEL env var.
-DEFAULT_MODEL = "gemini-4-hydrogen"
+DEFAULT_MODEL = "gemini-helium"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
 
 # 예비 모델 목록 (쉼표 구분, 앞에서부터 1회씩 시도). 무료 한도는 모델별로 따로 잡히므로
 # 기본 모델이 혼잡(503)하거나 한도(429)에 걸려도 다음 모델의 한도로 처리됨.
-# 무료 등급 하루 한도 (2026-12-11 AI Studio 확인): Hydrogen·3 Flash 각 20회.
+# 무료 등급 하루 한도 (2026-12-24 AI Studio 확인): Helium·Hydrogen·3 Flash 각 20회.
 # gemini-2.5-flash 요청은 현재 3.5 Flash Lite(하루 500회)로 처리되는 것으로 보임.
 FALLBACK_MODELS = [m.strip() for m in os.environ.get(
-    "GEMINI_FALLBACK_MODEL", "gemini-3-flash-preview,gemini-2.5-flash").split(",") if m.strip()]
+    "GEMINI_FALLBACK_MODEL",
+    "gemini-4-hydrogen,gemini-3-flash-preview,gemini-2.5-flash").split(",") if m.strip()]
 
 # Gemini API 버전. preview 모델 사용 시 반드시 v1beta.
 GEMINI_API_VERSION = os.environ.get("GEMINI_API_VERSION", "v1beta").strip() or "v1beta"
 
-# 사고(thinking) 수준. Gemini 3·4 계열에만 적용 (2.5 예비 모델은 미적용).
+# 사고(thinking) 수준. Gemini 3·4 계열과 Helium에만 적용 (2.5 예비 모델은 미적용).
 # 2026-12-11 비교 시험: low는 사고를 거의 하지 않아 중복 판정 오류가 잦았고,
 # medium은 출력 한도 32,000에서 잘림 없이 응답 30초 안팎. Hydrogen은 minimal 미지원.
 GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "medium").strip().lower()
 
-# 재시도 정책. 실패한 요청(503 등)도 하루 한도(20회)를 차감하므로 기본 모델 재시도는 2회로 제한하고
-# 이후 예비 모델로 넘김. 최악의 경우 기본 모델 사용: 평일 하루 16회, 금요일 18회.
-RETRY_ATTEMPTS_PRIMARY = max(1, int(os.environ.get("GEMINI_PRIMARY_ATTEMPTS", "2") or 2))
+# 재시도 정책. 실패한 요청(503 등)도 하루 한도(20회)를 차감하므로 기본 모델은 1회만
+# 시도하고 예비 모델로 넘김. 정기 회차의 모델별 최대 사용: 평일 하루 8회, 주간 종합 발송일 9회.
+RETRY_ATTEMPTS_PRIMARY = max(1, int(os.environ.get("GEMINI_PRIMARY_ATTEMPTS", "1") or 1))
 RETRY_WAIT_SECONDS = [5]  # 1차 실패 후 5초 대기
 
 def _env_int(name: str, default: int) -> int:
@@ -406,7 +407,8 @@ def _is_auth_error(exc: Exception) -> bool:
 
 
 # thinking_level을 지원하는 모델 계열. 2.5 이하는 thinking_budget 방식이라 설정하지 않음.
-THINKING_LEVEL_MODEL_PREFIXES = ("gemini-3", "gemini-4")
+# Helium부터 모델 ID에 세대 숫자가 없음 (gemini-helium).
+THINKING_LEVEL_MODEL_PREFIXES = ("gemini-3", "gemini-4", "gemini-helium")
 
 
 def _uses_thinking_level(model: str) -> bool:
