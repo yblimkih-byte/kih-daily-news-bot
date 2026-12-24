@@ -59,6 +59,10 @@ def _env_int(name: str, default: int) -> int:
 # 출력 토큰 한도 (사고 토큰 포함으로 보고됨). GEMINI_MAX_OUTPUT_TOKENS 로 조정.
 MAX_TOKENS = _env_int("GEMINI_MAX_OUTPUT_TOKENS", 32000)
 
+# 호출 1회 응답 대기 상한(초). 혼잡 시 응답 없이 10분 넘게 붙잡혀 회차 전체가 제한 시간에
+# 걸려 미발송된 사례(2026-12-18 17:00) 방지. 초과하면 재시도 없이 바로 예비 모델로 넘김.
+GEMINI_CALL_TIMEOUT_SEC = _env_int("GEMINI_CALL_TIMEOUT_SEC", 120)
+
 # 모델 비교 시험용 계측. 정상 발송 경로의 동작에는 영향 없음.
 CALL_LOG: list[dict] = []      # Gemini 호출 시도별 결과 (모델, 성공 여부, 소요 시간, 토큰)
 STAGE_STATS: dict = {}         # 단계별 repeat 판정·정책 적용 집계
@@ -90,7 +94,8 @@ def _get_client() -> genai.Client:
     # 버전 고정 없이 SDK 업데이트만으로 전 슬롯이 실패한 사례(2026-11-06 13:30) 재발 방지.
     return genai.Client(
         api_key=api_key,
-        http_options=types.HttpOptions(api_version=GEMINI_API_VERSION),
+        http_options=types.HttpOptions(api_version=GEMINI_API_VERSION,
+                                       timeout=GEMINI_CALL_TIMEOUT_SEC * 1000),  # ms
     )
 
 
@@ -359,6 +364,10 @@ def _extract_json_raw(text: str):
     return None
 
 
+def _is_timeout_error(exc: Exception) -> bool:
+    return "timeout" in type(exc).__name__.lower() or "504" in str(exc)[:20]
+
+
 def _is_transient_error(exc: Exception) -> bool:
     """Identify transient Gemini errors that warrant retry.
 
@@ -476,6 +485,11 @@ def _call_gemini(system_prompt: str, user_message: str) -> str:
             return text
         except Exception as e:
             last_exc = e
+            if _is_timeout_error(e):
+                print(f"[WARN][gemini] No response within {GEMINI_CALL_TIMEOUT_SEC}s on primary "
+                      f"(attempt {attempt}/{RETRY_ATTEMPTS_PRIMARY}); trying fallbacks {FALLBACK_MODELS}.",
+                      flush=True)
+                break
             is_transient = _is_transient_error(e)
             if not is_transient:
                 print(f"[ERROR][gemini] Permanent error on primary "
