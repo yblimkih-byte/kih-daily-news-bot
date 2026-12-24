@@ -7,6 +7,11 @@ on:
         description: '이번 실행에만 쓸 Gemini 모델 ID (비우면 기본값 사용)'
         required: false
         default: ''
+      weekly_only:
+        description: '주간 종합만 지금 발송 (일간 뉴스는 보내지 않음)'
+        type: boolean
+        required: false
+        default: false
       compare:
         description: '모델 비교 시험(발송 없음). 모델:사고수준:출력한도 를 쉼표로 구분. 비우면 정상 발송'
         required: false
@@ -49,6 +54,7 @@ jobs:
           GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'medium' }}
           GEMINI_MAX_OUTPUT_TOKENS: ${{ vars.GEMINI_MAX_OUTPUT_TOKENS || '32000' }}
           GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3-flash-preview,gemini-2.5-flash' }}
+          WEEKLY_ONLY: ${{ inputs.weekly_only }}
           COMPARE_CONFIGS: ${{ inputs.compare }}
           COMPARE_HOURS: ${{ inputs.compare_hours }}
 

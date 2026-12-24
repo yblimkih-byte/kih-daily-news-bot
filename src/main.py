@@ -57,6 +57,7 @@ def _flag(name: str, default: bool) -> bool:
 ENABLE_KAKAO = _flag("ENABLE_KAKAO", True)
 ENABLE_EMAIL = _flag("ENABLE_EMAIL", False)
 ENABLE_TELEGRAM = _flag("ENABLE_TELEGRAM", False)
+WEEKLY_ONLY = _flag("WEEKLY_ONLY", False)
 
 
 # --------------------------------------------------------------------------- #
@@ -88,6 +89,16 @@ def is_off_day(now: datetime) -> tuple[bool, str]:
         name = _KR_HOLIDAYS.get(d, "공휴일")
         return True, f"공휴일({name})"
     return False, ""
+
+
+def is_weekly_digest_day(now: datetime) -> bool:
+    """주간 종합 발송일인지 여부. 기본은 금요일, 금요일이 공휴일이면 그 주의 마지막 영업일."""
+    day = now + timedelta(days=4 - now.weekday())  # 이번 주 금요일
+    for _ in range(5):
+        if not is_off_day(day)[0]:
+            return day.date() == now.date()
+        day -= timedelta(days=1)
+    return False
 
 
 def is_duplicate_trigger(slot_label: str, now: datetime) -> bool:
@@ -288,6 +299,24 @@ def _dispatch_telegram_weekly(digest: dict, now: datetime) -> int:
         return 0
 
 
+def _run_weekly_digest(now: datetime) -> dict:
+    """최근 7일 회사 기사로 주간 종합을 만들어 채널별로 발송. 채널별 발송 수를 반환."""
+    print("[STEP 6] Weekly digest...", flush=True)
+    summary = {"kakao": 0, "email": 0, "telegram": 0}
+    weekly_articles = fetch_recent_news(hours_back=24 * 7)
+    # 주간 종합은 회사별 이슈 정리가 목적이므로 업권 기사 제외 (토큰 절감 + AI 집중).
+    company_weekly = _company_only(weekly_articles)
+    print(f"[STEP 6] Filtered to {len(company_weekly)} company articles "
+          f"(from {len(weekly_articles)} total).", flush=True)
+    digest = process_weekly_digest(company_weekly) if company_weekly else {}
+    if digest.get("by_company"):
+        summary["kakao"] = _dispatch_kakao_weekly(digest, now)
+        summary["email"] = _dispatch_email_weekly(digest, now)
+        summary["telegram"] = _dispatch_telegram_weekly(digest, now)
+    print(f"[STEP 6] Weekly summary: {summary}", flush=True)
+    return summary
+
+
 def _company_only(articles: list[dict]) -> list[dict]:
     """Filter to company-category articles only.
 
@@ -328,16 +357,23 @@ def main():
     now = datetime.now(KST)
     slot = determine_slot(now)
     off, off_reason = is_off_day(now)
-    is_friday_morning = (now.weekday() == 4) and slot["is_morning"] and not off
+    weekly_due = slot["is_morning"] and is_weekly_digest_day(now)
 
     print(f"[INFO] Run started at {now.isoformat()}", flush=True)
     print(f"[INFO] Slot: {slot['label']}, hours_back: {slot['hours_back']}", flush=True)
     print(f"[INFO] Off-day: {off} ({off_reason or 'N/A'})", flush=True)
     print(f"[INFO] Channels: KAKAO={ENABLE_KAKAO}, EMAIL={ENABLE_EMAIL}, TELEGRAM={ENABLE_TELEGRAM}", flush=True)
-    print(f"[INFO] is_friday_morning: {is_friday_morning}", flush=True)
+    print(f"[INFO] weekly_due: {weekly_due}, weekly_only: {WEEKLY_ONLY}", flush=True)
 
     if not (ENABLE_KAKAO or ENABLE_EMAIL or ENABLE_TELEGRAM):
         print("[FATAL] No channel enabled. Set at least one of ENABLE_KAKAO/EMAIL/TELEGRAM.", flush=True)
+        return
+
+    # 수동 실행 입력 weekly_only: 일간 뉴스·락·이력은 건드리지 않고 주간 종합만 발송
+    if WEEKLY_ONLY:
+        if sum(_run_weekly_digest(now).values()) == 0:
+            print("[ERROR] Weekly digest was not sent. Marking run as failed.", flush=True)
+            sys.exit(1)
         return
 
     # === Off-day gating ===
@@ -462,26 +498,9 @@ def main():
     else:
         print("[STEP 5] No successful sends. History not updated.", flush=True)
 
-    # 6. Friday weekly digest (skips automatically if Friday is an off-day)
-    if is_friday_morning:
-        print("[STEP 6] Friday weekly digest...", flush=True)
-        weekly_articles = fetch_recent_news(hours_back=24 * 7)
-        digest = {}
-        if weekly_articles:
-            # 주간 종합은 회사별 이슈 정리가 목적이므로 업권 기사 제외 (토큰 절감 + AI 집중).
-            company_weekly = _company_only(weekly_articles)
-            print(f"[STEP 6] Filtered to {len(company_weekly)} company articles "
-                  f"(from {len(weekly_articles)} total).", flush=True)
-            if company_weekly:
-                digest = process_weekly_digest(company_weekly)
-            else:
-                print("[STEP 6] No company articles. Skipping digest generation.", flush=True)
-        weekly_summary = {"kakao": 0, "email": 0, "telegram": 0}
-        if digest.get("by_company"):
-            weekly_summary["kakao"] = _dispatch_kakao_weekly(digest, now)
-            weekly_summary["email"] = _dispatch_email_weekly(digest, now)
-            weekly_summary["telegram"] = _dispatch_telegram_weekly(digest, now)
-        print(f"[STEP 6] Weekly summary: {weekly_summary}", flush=True)
+    # 6. 주간 종합 (금요일 07:40. 금요일이 공휴일이면 그 주 마지막 영업일 07:40)
+    if weekly_due and sum(_run_weekly_digest(now).values()) == 0:
+        stage_errors.append("weekly: not sent")
 
     # 7. Update lock file
     if slot["label"] != "manual":
