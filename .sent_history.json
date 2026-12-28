@@ -599,6 +599,216 @@
       "event_group": "sto-tokenization-2027",
       "kind": "new_fact",
       "summary": "개정 전자증권법 시행 앞두고 금융위, 기관 MMF 토큰화 추진"
+    },
+    {
+      "url_key": "https://smartbizn.com/news/articleView.html?idxno=163595",
+      "title_key": "증시호황꺾이자증권사실적온도차대형사실적방어엇갈려",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "증시 호황 꺾이자 증권사 실적 온도차···대형사, 실적 방어 엇갈려",
+      "story": "brokerage-q3-earnings-gap",
+      "event_group": "kis-q3-earnings-drop",
+      "kind": "new_fact",
+      "summary": "3분기 순이익 전분기 대비 60% 이상 급감"
+    },
+    {
+      "url_key": "https://press9.kr/news/articleView.html?idxno=91092",
+      "title_key": "하나증권조직개편ib는내실wm은외연확대",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "하나증권 조직개편…IB는 내실, WM은 외연 확대",
+      "story": "kis-exec-move-hana",
+      "event_group": "kis-exec-move-hana",
+      "kind": "new_fact",
+      "summary": "박재현 전 개인고객그룹장 하나증권 부사장 영입"
+    },
+    {
+      "url_key": "https://ftoday.co.kr/news/articleView.html?idxno=372980",
+      "title_key": "투자부진에흔들린생보본업으로버틴손보",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[2026 금융결산-보험] 투자 부진에 흔들린 생보, 본업으로 버틴 손보",
+      "story": "kih-cardif-life-acq",
+      "event_group": "kih-cardif-acq-review",
+      "kind": "analysis",
+      "summary": "2026 보험 결산 및 카디프생명 인수 성과 조명"
+    },
+    {
+      "url_key": "https://etoday.co.kr/news/view/2665603",
+      "title_key": "올해회사채발행줄고상환늘었다순발행액56급감",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "올해 회사채 발행 줄고 상환 늘었다…순발행액 56% 급감",
+      "story": "corp-bond-market-2026",
+      "event_group": "kis-bond-issuance-up",
+      "kind": "new_fact",
+      "summary": "10월 이후 회사채 발행 규모 확대 및 자금 조달"
+    },
+    {
+      "url_key": "https://junggi.co.kr/news/articleView.html?idxno=39064",
+      "title_key": "인터엑스데스틴파워엠디에스코리아제논",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[주간IPO] 인터엑스, 데스틴파워, 엠디에스코리아, 제논",
+      "story": "kip-interx-exit",
+      "event_group": "kis-interx-stake-check",
+      "kind": "analysis",
+      "summary": "인터엑스 IPO 추진 중 한투증권 지분 보유 부각"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612230843521680105720",
+      "title_key": "신한운용적격tdf환노출형빈티지확대",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[더벨][퇴직연금 Radar] 신한운용, 적격TDF 환노출형 빈티지 확대",
+      "story": "tdf-currency-strategy-2026",
+      "event_group": "kim-tdf-currency-strategy",
+      "kind": "new_fact",
+      "summary": "퇴직연금 TDF 환노출형 빈티지 운용 전략 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/214/0001544799?sid=101",
+      "title_key": "연금계좌언제얼마나넣어야세액공제유리",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "연금계좌, 언제 얼마나 넣어야 세액공제 유리?",
+      "story": "kis-pension-deadline-2026",
+      "event_group": "kis-pension-deadline",
+      "kind": "new_fact",
+      "summary": "연금계좌 세액공제 혜택 위한 입금 마감 시간 안내"
+    },
+    {
+      "url_key": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451462",
+      "title_key": "배재규한국투자신탁운용사장5연임내정aceetf분사이끈다",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "배재규 한국투자신탁운용 사장 5연임 내정…'ACE ETF' 분사 이끈다",
+      "story": "kim-ceo-bae-reappointment",
+      "event_group": "kim-ceo-bae-5th-term",
+      "kind": "new_fact",
+      "summary": "배재규 대표이사 5연임 내정 및 분사 안착 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003501311?sid=101",
+      "title_key": "한국투자증권mtsai투자정보서비스누적조회수1억뷰돌파",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "한국투자증권, MTS 'AI 투자정보' 서비스 누적 조회수 1억뷰 돌파",
+      "story": "kis-mts-ai-100m-views",
+      "event_group": "kis-mts-ai-100m",
+      "kind": "new_fact",
+      "summary": "MTS AI 투자정보 서비스 누적 조회 1억회 돌파"
+    },
+    {
+      "url_key": "https://choicenews.co.kr/news/articleView.html?idxno=174368",
+      "title_key": "삼성자산운용200커버드콜액티브삼전닉스특별배당반영경쟁사는",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "삼성자산운용, 200커버드콜액티브, 삼전닉스 특별배당 반영..경쟁사는?",
+      "story": "kim-ace-etf-special-dividend",
+      "event_group": "kim-ace-special-div",
+      "kind": "new_fact",
+      "summary": "ACE 고배당주 ETF 분배금 재원 활용 계획 공개"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/029/0003066484?sid=101",
+      "title_key": "ai수익화국면한투운용모델인프라동시공략",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "AI 수익화 국면…한투운용, 모델·인프라 동시 공략",
+      "story": "kim-ace-ai-top6-strategy",
+      "event_group": "kim-ace-ai-top6-strategy",
+      "kind": "new_fact",
+      "summary": "ACE 미국AI TOP6 ETF 수익화 전략 공략"
+    },
+    {
+      "url_key": "https://thebigdata.co.kr/view.php?ud=202612281251555473d0a8833aad_23",
+      "title_key": "미래에셋증권10대증권사연금관심도1위연금모으기등긍정포",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "미래에셋증권, 10대 증권사 '연금' 관심도 1위...연금 모으기 등 긍정 포...",
+      "story": "kis-pension-interest-rank",
+      "event_group": "kis-pension-interest-rank",
+      "kind": "new_fact",
+      "summary": "10대 증권사 중 연금 관심도 2위 기록"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/243/0000107665?sid=101",
+      "title_key": "하위법규확정앞둔토큰증권내년2월개막앞두고상품경쟁본",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "하위법규 확정 앞둔 토큰증권…내년 2월 개막 앞두고 ‘상품 경쟁’ 본...",
+      "story": "sto-tokenization-2027",
+      "event_group": "sto-subordinate-rules-kdx",
+      "kind": "new_fact",
+      "summary": "토큰증권 하위법규 확정 앞두고 금감원 현장검사 착수"
+    },
+    {
+      "url_key": "https://popcornnews.net/news/articleView.html?idxno=145589",
+      "title_key": "①증권사모험자본공급의무비율두배로10조조달",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[미리보는 2027] ① 증권사 모험자본 공급 의무비율 두 배로…10조 조달...",
+      "story": "ib-venture-capital-quota-2027",
+      "event_group": "ib-venture-capital-quota-2027",
+      "kind": "new_fact",
+      "summary": "종투사 모험자본 공급 의무비율 상향 및 규제 고도화 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016523037?sid=101",
+      "title_key": "자본연초장기수요둔화등에1년이하단기국채도입제언",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "자본연 \"초장기 수요 둔화 등에 '1년 이하' 단기국채 도입 제언\"",
+      "story": "short-term-ktb-proposal",
+      "event_group": "kcmi-short-term-ktb-proposal",
+      "kind": "new_fact",
+      "summary": "자본시장연구원, MMF 수요 겨냥 1년 이하 단기국채 도입 제언"
+    },
+    {
+      "url_key": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850125.html",
+      "title_key": "집값잡겠다며부동산감독원까지공급난외면한규제만능주의",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "집값 잡겠다며 '부동산감독원'까지 … 공급난 외면한 규제 만능주의",
+      "story": "real-estate-supervisory-agency",
+      "event_group": "real-estate-supervisory-agency",
+      "kind": "new_fact",
+      "summary": "정부, 명의신탁·정비사업 비리 대응 부동산감독원 설립 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/021/0002842970?sid=101",
+      "title_key": "2차공공기관이전대혼란금융노조6000명31일도심집회연다",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "2차 공공기관 이전 대혼란… 금융노조 6000명 31일 도심집회 연다",
+      "story": "kvic-daejeon-relocation",
+      "event_group": "financial-union-relocation-rally",
+      "kind": "new_fact",
+      "summary": "금융노조 31일 이전 반대 집회 예고…한국벤처투자 인력 이탈"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/016/0002742264?sid=101",
+      "title_key": "유턴계좌잔고37급감서학개미다시美로",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "유턴계좌 잔고 37% 급감…서학개미 다시 美로",
+      "story": "uturn-account-tax-policy",
+      "event_group": "uturn-account-balance-drop",
+      "kind": "new_fact",
+      "summary": "입법 지연·증시 조정에 유턴계좌 잔고 37% 급감"
+    },
+    {
+      "url_key": "https://globalepic.co.kr/view.php?ud=2026122809341324087cc35ccc5c_29",
+      "title_key": "금융사들기금형선점나섰지만좁은인",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[퇴직연금, 누가 굴리나(上)] 금융사들, 기금형 선점 나섰지만 좁은 인...",
+      "story": "fund-type-pension-reform",
+      "event_group": "fund-type-pension-regulation",
+      "kind": "new_fact",
+      "summary": "기금형 퇴직연금 도입 앞두고 금융지주·운용사 규제 과제 부각"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009367743?sid=101",
+      "title_key": "147대1뚫고도입사포기지방이전에흔들리는신의직장a매치",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "147대 1 뚫고도 입사 포기…지방이전에 흔들리는 '신의 직장' A매치",
+      "story": "kdic-sejong-relocation",
+      "event_group": "kdic-union-protest-dec28",
+      "kind": "new_fact",
+      "summary": "예보 신입 첫 출근일, 노조 본사 정문서 지방 이전 반대 시위"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/293/0000095464?sid=101",
+      "title_key": "5대금융권력재편커진지주역할무거워진책",
+      "sent_at": "2026-12-28T13:37:04.658004+09:00",
+      "title_preview": "[금융 人事 키워드] 5대 금융 '권력 재편'…커진 지주 역할, 무거워진 책...",
+      "story": "holding-reorg-synergy-2027",
+      "event_group": "5-holdings-reorg-analysis",
+      "kind": "analysis",
+      "summary": "5대 금융지주 조직 재편…금융위 포용금융 평가체계 배경"
     }
   ]
 }
