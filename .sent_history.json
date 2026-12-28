@@ -1009,6 +1009,176 @@
       "event_group": "kosdaq-30t-vc-fund-proposal",
       "kind": "new_fact",
       "summary": "코스닥 활성화 위해 30조 펀드·VC 규제완화 제언"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005370624?sid=101",
+      "title_key": "4대은행에토스까지뚫렸다올해개인정보유출만759만건",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건",
+      "story": "kisb-data-leak-80k",
+      "event_group": "kisb-personal-data-leak-2026",
+      "kind": "new_fact",
+      "summary": "한투저축은행, 올해 개인정보 8만건 유출 피해 발생"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001214479?sid=101",
+      "title_key": "이차전지열풍올라탔다발묶인투자자들cb재발행풋옵션고발",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘...",
+      "story": "kipe-sk-on-investment-exit",
+      "event_group": "kipe-sk-on-investment-stuck",
+      "kind": "new_fact",
+      "summary": "한투PE 등 SK온 2.8조 투자금 회수 지연 우려"
+    },
+    {
+      "url_key": "https://kukinews.com/article/view/kuk202612280179?mtm_campaign=naver",
+      "title_key": "배재규한투운용사장5연임눈앞35조펀드떼고etf승부수",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "배재규 한투운용 사장 5연임 눈앞…35조 펀드 떼고 ETF 승부수",
+      "story": "kim-ceo-bae-reappointment",
+      "event_group": "kiv-kim-ceo-reappoint",
+      "kind": "new_fact",
+      "summary": "배재규 5연임 유력…한투밸류 대표에 양해만 내정"
+    },
+    {
+      "url_key": "https://kukinews.com/article/view/kuk202612280117?mtm_campaign=naver",
+      "title_key": "증권사내년모험자본공급확대에셈법복잡",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "증권사, 내년 모험자본 공급 확대에 셈법 ‘복잡’",
+      "story": "ib-venture-capital-quota-2027",
+      "event_group": "kis-ib-ima-risk-org-reorg",
+      "kind": "new_fact",
+      "summary": "한투증권, IB본부·IMA·리스크관리 조직 확대 개편"
+    },
+    {
+      "url_key": "https://consumernews.co.kr/news/articleView.html?idxno=771345",
+      "title_key": "김성환한투증권대표4연임가시권순익2조조기달성ima발행어",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "김성환 한투증권 대표, 4연임 가시권...순익 2조 조기 달성, IMA·발행어...",
+      "story": "kis-ceo-kim-reappointment",
+      "event_group": "kis-ceo-kim-4th-term-outlook",
+      "kind": "new_fact",
+      "summary": "김성환 한투증권 대표, 순익 2조 달성으로 4연임 가시권"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261228500347",
+      "title_key": "미국주식담던ketf이제월가서판다16조달러시장도전장",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "미국 주식 담던 K-ETF, 이제 월가서 판다…16조 달러 시장 도전장",
+      "story": "kim-global-etf-expansion",
+      "event_group": "kim-us-etf-market-entry",
+      "kind": "new_fact",
+      "summary": "한투운용, 홍콩 상장 이어 미국 ETF 시장 진출 검토"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005370526?sid=101",
+      "title_key": "주가누르기방지법자회사손자회사도적용",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "\"주가 누르기 방지법 '자회사·손자 회사'도 적용\"",
+      "story": "stock-suppression-law-rule",
+      "event_group": "stock-suppression-law-scope",
+      "kind": "new_fact",
+      "summary": "정부, 주가 누르기 방지법에 자회사·손자회사 적용 추진"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/028/0002838916?sid=101",
+      "title_key": "대부업체3곳부실저축은행캐피탈유동성경색으로번지나",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "대부업체 3곳 부실…저축은행·캐피탈 유동성 경색으로 번지나?",
+      "story": "lender-collateral-default",
+      "event_group": "lender-default-credit-crunch",
+      "kind": "new_fact",
+      "summary": "대부업체 3곳 부실로 저축은행·캐피탈 신규 영업 중단 확산"
+    },
+    {
+      "url_key": "https://4th.kr/news/articleView.html?idxno=2125051",
+      "title_key": "금감원안창국첫출근무산노조깜깜이권한행사",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "금감원 안창국 첫 출근 무산…노조 \"깜깜이 권한행사\"",
+      "story": "fss-personnel-senior-vp",
+      "event_group": "fss-svp-commute-blocked",
+      "kind": "new_fact",
+      "summary": "금감원 노조 반발로 안창국 수석부원장 첫 출근 무산"
+    },
+    {
+      "url_key": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612281402301460013",
+      "title_key": "pf부실부담덜었지만증시금리에흔들린저축은행",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "PF 부실 부담 덜었지만…증시·금리에 흔들린 저축은행",
+      "story": "savingsbank-pf-fund-hold",
+      "event_group": "savingsbank-pf-fund-hold",
+      "kind": "new_fact",
+      "summary": "저축은행중앙회, 매각 수요 감소에 7차 부실채권 펀드 보류"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005461175?sid=101",
+      "title_key": "반기말에만돈넣어꼼수연명좀비etf퇴출못하는이유",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "반기 말에만 돈 넣어 '꼼수 연명'…'좀비 ETF' 퇴출 못 하는 이유",
+      "story": "zombie-etf-delisting-rule",
+      "event_group": "zombie-etf-delisting-rule",
+      "kind": "new_fact",
+      "summary": "소규모 ETF 퇴출 막는 자본시장법·거래소 규정 미비 지적"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/024/0000110654?sid=102",
+      "title_key": "디지털자산기본법업계윤곽드러났지만",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "디지털자산기본법, 업계 윤곽 드러났지만…",
+      "story": "digital-asset-basic-act",
+      "event_group": "digital-asset-basic-act-rule",
+      "kind": "new_fact",
+      "summary": "디지털자산기본법, ATS 준하는 대주주 소유 규제 도입 추진"
+    },
+    {
+      "url_key": "https://digitaltoday.co.kr/news/articleView.html?idxno=725741",
+      "title_key": "국민성장펀드ai인프라투자확대망고부스트천안데이터센터지원",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "국민성장펀드, AI 인프라 투자 확대…망고부스트·천안 데이터센터 지원",
+      "story": "national-growth-fund-ai",
+      "event_group": "national-growth-fund-ai-dc",
+      "kind": "new_fact",
+      "summary": "금융위 국민성장펀드, 천안 AI 데이터센터 투자 지원 확대"
+    },
+    {
+      "url_key": "https://newslock.co.kr/news/articleView.html?idxno=143569",
+      "title_key": "2027금융정책리뷰②금융회사돈푸는곳도돈버는법도달라진다",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "[2027 금융정책 리뷰 ② 금융회사] 돈 푸는 곳도, 돈 버는 법도 달라진다",
+      "story": "national-growth-fund-stats",
+      "event_group": "national-growth-fund-stats",
+      "kind": "new_fact",
+      "summary": "금융위 국민성장펀드 11월 말 승인액 32조3000억원 달성"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004697360?sid=101",
+      "title_key": "美예보기구전역에81개거점워싱턴모델단순적용어려워",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "美 예보기구, 전역에 81개 거점...“워싱턴 모델 단순적용 어려워”",
+      "story": "kdic-sejong-relocation",
+      "event_group": "kdic-sejong-fdic-comparison",
+      "kind": "new_fact",
+      "summary": "금융사 본점 91.6% 수도권 집중, 예보 세종 이전 우려"
+    },
+    {
+      "url_key": "https://consumernews.co.kr/news/articleView.html?idxno=771352",
+      "title_key": "황성엽금투협회장롤러코스터증시에가려진첫해내년투자자보",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "황성엽 금투협회장, '롤러코스터 증시'에 가려진 첫 해…내년 투자자보...",
+      "story": "kofia-year-one-review",
+      "event_group": "kofia-year-one-review",
+      "kind": "new_fact",
+      "summary": "금투협, 내년 투자자보호 강화 및 벤처 세컨더리 1조 조성"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005370726?sid=101",
+      "title_key": "상장회사합병이제시가아닌공정가액이원칙서이헌의법과기업",
+      "sent_at": "2026-12-29T07:42:16.233869+09:00",
+      "title_preview": "상장회사 합병, 이제 시가 아닌 '공정가액'이 원칙 [서이헌의 법과 기업...",
+      "story": "capital-mkt-act-merger-rule",
+      "event_group": "capital-mkt-act-merger-col",
+      "kind": "analysis",
+      "summary": "개정 자본시장법 시행, 상장사 합병 공정가액 산정 원칙"
     }
   ]
 }
