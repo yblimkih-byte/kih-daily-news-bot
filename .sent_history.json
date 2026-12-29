@@ -1179,6 +1179,156 @@
       "event_group": "capital-mkt-act-merger-col",
       "kind": "analysis",
       "summary": "개정 자본시장법 시행, 상장사 합병 공정가액 산정 원칙"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175411",
+      "title_key": "최태원9440억줬더니2000억세금실트론매각촉각",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "최태원, 9440억 줬더니 2000억 세금…실트론 매각 '촉각'",
+      "story": "kis-sk-share-purchase",
+      "event_group": "kis-sk-prs-contract",
+      "kind": "new_fact",
+      "summary": "한투증권, 최태원 SK 지분 4000억 규모 PRS 계약"
+    },
+    {
+      "url_key": "https://financialpost.co.kr/news/articleView.html?idxno=309210",
+      "title_key": "최태원상의임기마치고sk경영전념ai반도체심",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[2027 경영전략] 최태원, 상의 임기 마치고 SK 경영 전념…AI·반도체 '심...",
+      "story": "kcci-next-chairman-2027",
+      "event_group": "kih-chairman-kcci-candidate",
+      "kind": "new_fact",
+      "summary": "김남구 한투지주 회장, 차기 대한상의 회장 후보 거론"
+    },
+    {
+      "url_key": "https://kpenews.com/View.aspx?No=4377670",
+      "title_key": "증권사토큰증권협력구도재편연합별시장공략법살펴보니",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "증권사 토큰증권 협력 구도 재편..연합별 시장 공략법 살펴보니",
+      "story": "kis-sto-strategy-2027",
+      "event_group": "kis-sto-pulse-linkage",
+      "kind": "analysis",
+      "summary": "한투증권, 자체 발행 플랫폼에 펄스 분산원장 연결 추진"
+    },
+    {
+      "url_key": "https://epnc.co.kr/news/articleView.html?idxno=411839",
+      "title_key": "누적탑재1000만대기반위에ai입혔다모빌리티ax로",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[TECH한주] \"누적 탑재 '1,000만 대' 기반 위에 AI 입혔다\" 모빌리티 AX로...",
+      "story": "kip-mobility-ax-fund",
+      "event_group": "kip-mobility-ax-fund",
+      "kind": "new_fact",
+      "summary": "한투파트너스 펀드, 모빌리티 AI 기업 신사업 투자 참여"
+    },
+    {
+      "url_key": "https://srtimes.kr/news/articleView.html?idxno=221491",
+      "title_key": "증시호황에웃고금융사고에울었다",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[2026 증권 결산] 증시 호황에 웃고 금융사고에 울었다",
+      "story": "kis-2026-earnings-review",
+      "event_group": "kis-2026-earnings-review",
+      "kind": "new_fact",
+      "summary": "한투증권, 순이익 1조7311억 원으로 전년비 68.9%↑"
+    },
+    {
+      "url_key": "https://srtimes.kr/news/articleView.html?idxno=220433",
+      "title_key": "pf규제비주거부터강화업권별희비엇갈린다",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[2027 금융 대전환②] PF 규제 비주거부터 강화…업권별 희비 엇갈린다",
+      "story": "fsc-pf-capital-ratio-rule",
+      "event_group": "fsc-pf-nonresidential-rule",
+      "kind": "new_fact",
+      "summary": "금융위, 비주거 PF 건전성 규제 예정대로 시행·주거는 유예"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612202119540400108246",
+      "title_key": "안전대부금융리스크점검우수대부업자민낯1500억연체",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[더벨]['안전대부' 금융 리스크 점검] 우수 대부업자 '민낯', 1500억 연체...",
+      "story": "lender-collateral-default",
+      "event_group": "anjeon-lender-150b-overdue",
+      "kind": "new_fact",
+      "summary": "안전대부 1500억 연체, 저축은행·캐피탈 등 64곳 노출"
+    },
+    {
+      "url_key": "https://globalepic.co.kr/view.php?ud=2026122908150999847cc35ccc5c_29",
+      "title_key": "금융사들수탁법인세울길열리지만출",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[퇴직연금, 누가 굴리나(中)] 금융사들, 수탁법인 세울 길 열리지만 출...",
+      "story": "fund-type-pension-reform",
+      "event_group": "pension-trustee-supervision",
+      "kind": "analysis",
+      "summary": "근퇴법 개정안, 퇴직연금 수탁법인 감독 이원화 쟁점 부각"
+    },
+    {
+      "url_key": "https://econovill.com/news/articleView.html?idxno=762542",
+      "title_key": "주가누르기방지법자회사손자회사까지적용우회차단기준마련",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "'주가 누르기 방지법' 자회사·손자회사까지 적용…우회 차단 기준 마련",
+      "story": "stock-suppression-law-rule",
+      "event_group": "stock-suppress-research-plan",
+      "kind": "new_fact",
+      "summary": "주가 누르기 방지법, 자본연·조세연 우회 차단 기준 연구"
+    },
+    {
+      "url_key": "https://youthdaily.co.kr/news/article.html?no=231739",
+      "title_key": "수수료인하에차환부담까지카드업계수익개선출구전략난망",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "\"수수료 인하에 차환 부담까지\"...카드업계, 수익 개선 출구전략 '난망...",
+      "story": "card-capital-saitdol-rule",
+      "event_group": "fsc-saitdol-capital-allow",
+      "kind": "new_fact",
+      "summary": "당국, 중금리대출 총량예외·카드캐피탈 사잇돌대출 허용"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/243/0000107691?sid=101",
+      "title_key": "겹치는투자영역쏠리는정책자금손실나면누가책임지나",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "겹치는 투자 영역, 쏠리는 정책자금…손실 나면 누가 책임지나",
+      "story": "national-growth-fund-stats",
+      "event_group": "policy-fund-overlap-risk",
+      "kind": "analysis",
+      "summary": "정책자금 투자 영역 중복·쏠림, 손실 책임 소재 논란 부각"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/123/0002397066?sid=101",
+      "title_key": "삼성바이오267조원증자의착시中企자금조달58뚝",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "삼성바이오 2.67조원 증자의 착시…中企 자금조달 58% ‘뚝’",
+      "story": "direct-financing-nov2026",
+      "event_group": "fss-direct-financing-dec2026",
+      "kind": "new_fact",
+      "summary": "중기 직접금융 조달 58% 급감, ABS 발행액도 22.9% 감소"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/243/0000107690?sid=101",
+      "title_key": "확달라진수출입은행벤처투자생태계바꾼다",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "확 달라진 수출입은행…벤처투자 생태계 바꾼다",
+      "story": "eximbank-supplychain-vc-fund",
+      "event_group": "exim-motaefund-825b-vc",
+      "kind": "new_fact",
+      "summary": "수은·모태펀드·BNK 등 825억 공동출자, 벤처투자 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/214/0001545005?sid=101",
+      "title_key": "지방이전6개금융기관연대31일공동집회",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "'지방 이전' 6개 금융기관 연대‥31일 공동 집회",
+      "story": "kdic-sejong-relocation",
+      "event_group": "fin-inst-relocation-rally",
+      "kind": "new_fact",
+      "summary": "한은·예보 등 6개 금융기관, 지방이전 반대 31일 공동집회"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612181043153680103932",
+      "title_key": "차기수장인선현역당국자등",
+      "sent_at": "2026-12-29T09:12:33.728285+09:00",
+      "title_preview": "[더벨][농·수협 금융, 관치 딜레마] 차기 수장 인선, '현역 당국자' 등...",
+      "story": "fss-bank-ceo-selection-check",
+      "event_group": "nh-sh-ceo-governance-issue",
+      "kind": "analysis",
+      "summary": "농·수협 금융 수장 인선, 현역 당국자 등 관치 논란 지속"
     }
   ]
 }
