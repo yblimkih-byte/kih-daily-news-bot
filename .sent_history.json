@@ -1469,6 +1469,186 @@
       "event_group": "gumi-venture-fund-expansion",
       "kind": "new_fact",
       "summary": "구미시, 3048억 규모 벤처펀드 조성 및 지원"
+    },
+    {
+      "url_key": "https://asiatoday.co.kr/kn/view.php?key=20261229010011559",
+      "title_key": "한국투자증권올해당국제재액1위3년내리최상위권",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "한국투자증권, 올해 당국 제재액 1위…3년 내리 최상위권",
+      "story": "kis-sanction-amount-no1-2026",
+      "event_group": "kis-sanction-amount-no1-2026",
+      "kind": "new_fact",
+      "summary": "올해 당국 제재액 1위, 전체 증권사 30% 이상 차지"
+    },
+    {
+      "url_key": "https://insightkorea.co.kr/news/articleView.html?idxno=262466",
+      "title_key": "한투증권홍콩els판매3위인데도왜과징금996낼까",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[단독] 한투증권, 홍콩 ELS 판매 3위인데도 왜 과징금 99.6% 낼까",
+      "story": "kis-hk-els-fine-99pct",
+      "event_group": "kis-hk-els-fine-99pct",
+      "kind": "new_fact",
+      "summary": "홍콩 ELS 본사 관리체계 문제로 과징금 99.6% 부과"
+    },
+    {
+      "url_key": "https://pinpointnews.co.kr/news/articleView.html?idxno=518872",
+      "title_key": "여전사pf연체율5대토지담보대출또절반가까이연체",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "여전사 PF 연체율 5%대… 토지담보대출 또 '절반' 가까이 연체",
+      "story": "kic-pf-bridgeloan-risk",
+      "event_group": "kic-bridgeloan-400b-risk",
+      "kind": "new_fact",
+      "summary": "토담대 합산 브리지론 4000억, 자기자본 30% 육박"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006432494?sid=101",
+      "title_key": "pf부실에다시고금리부동산신탁저축은행회복요원",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "PF 부실에 다시 고금리…부동산신탁·저축은행 회복 요원",
+      "story": "kisb-negative-outlook-2026",
+      "event_group": "kisb-negative-outlook-2026",
+      "kind": "new_fact",
+      "summary": "나신평으로부터 부정적 신용등급 전망 부여받아"
+    },
+    {
+      "url_key": "https://newslock.co.kr/news/articleView.html?idxno=143552",
+      "title_key": "2026증권시장10대뉴스조용한날없던여의도축포와경보음사이",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[2026 증권시장 10대 뉴스] 조용한 날 없던 여의도…축포와 경보음 사이",
+      "story": "ktb-bid-rigging-fine",
+      "event_group": "kis-ktb-bid-rigging-2026",
+      "kind": "new_fact",
+      "summary": "국고채 입찰 담합 혐의로 공정위 고발 대상 포함"
+    },
+    {
+      "url_key": "https://newstomato.com/ReadNews.aspx?no=1325655",
+      "title_key": "2027금융키워드③지각변동2금융권건전성숫자관리넘어내실기",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "(2027 금융키워드③지각변동)2금융권 건전성, '숫자' 관리 넘어 '내실' 기...",
+      "story": "kic-pf-bridgeloan-risk",
+      "event_group": "kic-realestate-npl-risk",
+      "kind": "new_fact",
+      "summary": "고정이하여신 85% 부동산 여신, 대체 수익원 과제"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175406",
+      "title_key": "3393억에인수한우리베일리5000억ipo몸값의변수",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[현대IFC IPO] 3393억에 인수한 우리-베일리…5000억 IPO 몸값의 변수",
+      "story": "kis-hyundai-ifc-ipo",
+      "event_group": "kis-hyundai-ifc-ipo",
+      "kind": "new_fact",
+      "summary": "현대IFC 5000억 IPO 공동 대표주관 맡아"
+    },
+    {
+      "url_key": "https://kukinews.com/article/view/kuk202612290119?mtm_campaign=naver",
+      "title_key": "차기거래소이사장최대숙제는원보드23시간거래포석",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "차기 거래소 이사장 최대 숙제는 ‘원보드’…23시간 거래 포석",
+      "story": "krx-next-chairman-2027",
+      "event_group": "kis-krx-chair-candidates",
+      "kind": "new_fact",
+      "summary": "유상호·정일문 부회장, 차기 거래소 이사장 하마평"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003773310?sid=101",
+      "title_key": "한투증권글로벌동맹확대세계로사업확장",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "한투증권, 글로벌 동맹 확대… 세계로 사업 확장",
+      "story": "kis-global-alliance-2026",
+      "event_group": "kis-global-alliance-2026",
+      "kind": "new_fact",
+      "summary": "피델리티·핌코 등 글로벌 금융사와 전략적 협력 확대"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005371099?sid=101",
+      "title_key": "ma큰손된삼성sk는팔았다",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "'M&A 큰손' 된 삼성…SK는 팔았다",
+      "story": "kis-ecm-acq-fin-no1-2026",
+      "event_group": "kis-ecm-acq-fin-no1-2026",
+      "kind": "new_fact",
+      "summary": "인수금융·ECM 연간 실적 2관왕 달성"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005371100?sid=101",
+      "title_key": "다산금융상대상함영주하나금융회장",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "다산금융상 대상, 함영주 하나금융 회장",
+      "story": "kis-dasan-finance-award",
+      "event_group": "kis-dasan-finance-award",
+      "kind": "new_fact",
+      "summary": "한국투자증권, 다산금융상 특별상 수상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004697784?sid=101",
+      "title_key": "내년국고채220조발행개인투자용3조α로확대",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "내년 국고채 220조 발행...개인투자용 ‘3조+α’로 확대 [Pick코노미]",
+      "story": "ktb-issuance-plan-2027",
+      "event_group": "ktb-issuance-plan-2027",
+      "kind": "new_fact",
+      "summary": "정부, 내년 국고채 220조원 발행 및 개인용 3조+α 확대"
+    },
+    {
+      "url_key": "https://ceoscoredaily.com/page/view/2026121716004921811",
+      "title_key": "②거래대금감소에ib경쟁격화증권업계내년수익",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[2027 금융전망] ②거래대금 감소에 IB 경쟁 격화…증권업계, 내년 수익...",
+      "story": "brokerage-liquidity-ratio-2027",
+      "event_group": "brokerage-liquidity-ratio-2027",
+      "kind": "new_fact",
+      "summary": "금융위, 내년 증권사 대상 신조정유동성비율 규제 도입"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/018/0006432439?sid=101",
+      "title_key": "대부업중복담보에3700억물렸다돈줄죄자7조경색조짐",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[마켓인]대부업 중복담보에 3700억 물렸다…돈줄 죄자 7조 경색 조짐",
+      "story": "lender-collateral-default",
+      "event_group": "lender-collateral-kritings",
+      "kind": "analysis",
+      "summary": "한기평, 대부업 중복담보 3700억 노출에 저축은행 손실 우려"
+    },
+    {
+      "url_key": "https://newstomato.com/ReadNews.aspx?no=1325637",
+      "title_key": "2027금융키워드②무한책임소비자보호새국면금융사책임확대",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "(2027 금융키워드②무한책임)소비자보호 새 국면…금융사 책임 확대",
+      "story": "fss-consumer-protection-2027",
+      "event_group": "fss-consumer-protection-2027",
+      "kind": "new_fact",
+      "summary": "금감원, 증권·운용사 상품 설계 내부통제 및 소비자보호 책임 강화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005461709?sid=110",
+      "title_key": "금융감독행정쇄신의첫시험대",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "[광화문]금융감독행정 쇄신의 첫 시험대",
+      "story": "fss-supervision-reform-2026",
+      "event_group": "fss-supervision-reform-2026",
+      "kind": "new_fact",
+      "summary": "금감원, 사전예방 중심 검사 쇄신 및 저축은행 부실채권 점검"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/023/0004018204?sid=101",
+      "title_key": "1200억세금이녹고있다관제펀드수익률반년만에마이너스",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "1200억 세금이 녹고 있다… ‘관제펀드’ 수익률 반년 만에 마이너스",
+      "story": "policy-fund-loss-2026",
+      "event_group": "policy-fund-loss-2026",
+      "kind": "new_fact",
+      "summary": "국민참여성장펀드 등 정책 펀드, 출시 반년 만에 마이너스 수익률"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009371483?sid=101",
+      "title_key": "주말에도해외송금24시간금융거래블록체인빗장풀면달라지는것",
+      "sent_at": "2026-12-30T07:44:10.029133+09:00",
+      "title_preview": "주말에도 해외송금·24시간 금융거래…블록체인 빗장 풀면 달라지는 것...",
+      "story": "fsc-blockchain-net-sep",
+      "event_group": "fsc-blockchain-analysis-2026",
+      "kind": "analysis",
+      "summary": "금융위 망분리 규제 특례로 금융사 블록체인 활용 확대 전망"
     }
   ]
 }
