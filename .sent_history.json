@@ -1,86 +1,6 @@
 {
   "entries": [
     {
-      "url_key": "https://n.news.naver.com/mnews/article/015/0005369974?sid=101",
-      "title_key": "삼전닉스반등만기다렸는데레버리지개미들날벼락이수의etf줌인",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "삼전닉스 반등만 기다렸는데…레버리지 개미들 '날벼락' [이수의 ETF줌인...",
-      "story": "kim-single-stock-lev-etf",
-      "event_group": "ace-semi-lev-etf-drop",
-      "kind": "new_fact",
-      "summary": "한투운용, 반도체 단일종목 레버리지 ETF 규모 감소"
-    },
-    {
-      "url_key": "https://greened.kr/news/articleView.html?idxno=358679",
-      "title_key": "옛무궁화캐피탈대주주측대출230억공시누락주인바뀐뒤34억제",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "옛 무궁화캐피탈, 대주주 측 대출 230억 공시 누락…주인 바뀐 뒤 34억 제...",
-      "story": "yeonho-capital-fsc-sanction",
-      "event_group": "yeonho-capital-fsc-sanction",
-      "kind": "new_fact",
-      "summary": "금융위, 공시 누락 옛 무궁화캐피탈에 과징금 34억 부과"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/025/0003575317?sid=100",
-      "title_key": "李대통령필리버스터철회요청에정점식대법원장탄핵입장부",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "李대통령 ‘필리버스터 철회’ 요청에…정점식 “대법원장 탄핵 입장부...",
-      "story": "assembly-sunset-law-deadlock",
-      "event_group": "lee-sunset-bill-filibuster-req",
-      "kind": "new_fact",
-      "summary": "대통령 일몰법 필버 철회 요청에 야당 반발로 공방"
-    },
-    {
-      "url_key": "https://ftoday.co.kr/news/articleView.html?idxno=372914",
-      "title_key": "경쟁률147대1신의직장예보신입채용미충원李오히려대거출",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "경쟁률 147대 1 '신의 직장' 예보 신입 채용 미충원…李 \"오히려 대거 출...",
-      "story": "kdic-sejong-relocation",
-      "event_group": "kdic-union-committee-reject",
-      "kind": "new_fact",
-      "summary": "예보 노조의 지방 이전 재검토 안건 상정 요청 거절"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/016/0002741810?sid=101",
-      "title_key": "월1조달러오가는무기한선물서클도시장선점나섰다크립토",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "월 1조달러 오가는 ‘무기한 선물’…서클도 시장 선점 나섰다 [크립토...",
-      "story": "perp-futures-capital-mkt-act",
-      "event_group": "perp-futures-capital-mkt-act",
-      "kind": "new_fact",
-      "summary": "자본시장법상 무기한 선물 파생상품 분류 기준 불분명"
-    },
-    {
-      "url_key": "https://tokenpost.kr/news/insights/460610",
-      "title_key": "12월26일저녁팟캐스트일본가상자산etf비과세대상제외방침시",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "12월 26일 저녁 팟캐스트 일본, 가상자산 ETF 비과세 대상 제외 방침…시...",
-      "story": "jp-crypto-etf-tax-rule",
-      "event_group": "jp-crypto-etf-tax-rule",
-      "kind": "new_fact",
-      "summary": "일본 재무성, 가상자산 ETF 비과세 대상 제외 방침"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/030/0003500884?sid=105",
-      "title_key": "엔비디아올해ai생태계에93조원투입했다내년엔속도조절전망",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
-      "story": "nvidia-ai-vc-investment-2026",
-      "event_group": "nvidia-ai-vc-investment-2026",
-      "kind": "new_fact",
-      "summary": "엔비디아, 올해 AI 생태계에 93조원 투자…내년 속도조절"
-    },
-    {
-      "url_key": "https://n.news.naver.com/mnews/article/018/0006431040?sid=100",
-      "title_key": "과징금47조원에흡족한이재명칼로만든개혁의함정청와대머니워",
-      "sent_at": "2026-12-26T17:01:48.765129+09:00",
-      "title_preview": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워...",
-      "story": "ftc-fine-vc-regulation-column",
-      "event_group": "ftc-fine-vc-regulation-column",
-      "kind": "new_fact",
-      "summary": "공정위 과징금 확대 속 재벌 벤처투자 규제 해소 지적"
-    },
-    {
       "url_key": "https://n.news.naver.com/mnews/article/029/0003066384?sid=105",
       "title_key": "조직키우고경쟁사와손잡고증권가토큰증권개화속도",
       "sent_at": "2026-12-27T17:04:20.758371+09:00",
@@ -1479,6 +1399,76 @@
       "event_group": "etf-overtakes-fund-402t",
       "kind": "new_fact",
       "summary": "ETF 순자산 402조원, 일반공모펀드 392조원 첫 추월"
+    },
+    {
+      "url_key": "https://ajunews.com/view/20261229142104826",
+      "title_key": "유행따라간신상etf10개중7개손실",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "유행 따라간 신상 ETF, 10개 중 7개 '손실'",
+      "story": "kim-ace-new-etf-losses",
+      "event_group": "kim-ace-new-etf-losses",
+      "kind": "new_fact",
+      "summary": "한투운용 신규 ACE ETF 2종, 50~60%대 손실 기록"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004697676?sid=101",
+      "title_key": "공모주최악한파에도증권사ipo조직커진다",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "공모주 최악 한파에도…증권사 IPO 조직 커진다 [시그널]",
+      "story": "kis-ipo-org-expand-2027",
+      "event_group": "kis-ipo-org-expand-2027",
+      "kind": "new_fact",
+      "summary": "한투증권, 공모주 한파에도 IPO&성장금융 4부 신설"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003171888?sid=101",
+      "title_key": "저축은행구조조정특별계정1년연장예금자보호법국회통과",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "저축은행 구조조정 특별계정 1년 연장…예금자보호법 국회 통과",
+      "story": "assembly-sunset-law-deadlock",
+      "event_group": "depositor-protection-act-passed",
+      "kind": "new_fact",
+      "summary": "예금자보호법 국회 통과로 저축은행 특별계정 연장"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004697672?sid=101",
+      "title_key": "부실채권24조늘자npl가격급락",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "부실채권 2.4조 늘자...NPL 가격 급락",
+      "story": "npl-market-price-drop",
+      "event_group": "npl-price-plunge-dec29",
+      "kind": "new_fact",
+      "summary": "금융권 부실채권 증가로 NPL 매각 가격 급락"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/025/0003575958?sid=102",
+      "title_key": "15조원사기홈플러스사태김병주무혐의부회장등7명기소",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "1.5조원 사기 ‘홈플러스 사태’ 김병주 무혐의…부회장 등 7명 기소",
+      "story": "mbk-homeplus-fraud-indictment",
+      "event_group": "mbk-homeplus-indictment-dec29",
+      "kind": "new_fact",
+      "summary": "홈플러스 사태 MBK 부회장 등 기소, 회장 제외"
+    },
+    {
+      "url_key": "https://polinews.co.kr/news/articleView.html?idxno=751840",
+      "title_key": "내년1월회사채만기124조원집중연초자금조달경쟁본격화",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "내년 1월 회사채 만기 12.4조원 집중…연초 자금조달 경쟁 본격화",
+      "story": "kofia-captive-bond-rule",
+      "event_group": "captive-bond-underwriting-reg",
+      "kind": "new_fact",
+      "summary": "증권사 계열사 회사채 인수 '캡티브 영업' 규제"
+    },
+    {
+      "url_key": "https://hansbiz.co.kr/news/articleView.html?idxno=899308",
+      "title_key": "구미시창업지원성과가시화내년예산667확대",
+      "sent_at": "2026-12-29T17:29:00.517868+09:00",
+      "title_preview": "구미시, 창업지원 성과 가시화…내년 예산 66.7% 확대",
+      "story": "local-gov-venture-fund-2026",
+      "event_group": "gumi-venture-fund-expansion",
+      "kind": "new_fact",
+      "summary": "구미시, 3048억 규모 벤처펀드 조성 및 지원"
     }
   ]
 }
