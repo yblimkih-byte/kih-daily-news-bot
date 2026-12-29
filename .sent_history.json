@@ -1329,6 +1329,156 @@
       "event_group": "nh-sh-ceo-governance-issue",
       "kind": "analysis",
       "summary": "농·수협 금융 수장 인선, 현역 당국자 등 관치 논란 지속"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005625886?sid=101",
+      "title_key": "350兆국부펀드굴리던이훈전kiccio12년만에한투복귀",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "[단독] '350兆 국부펀드' 굴리던 이훈 전 KIC CIO, 12년 만에 한투 복귀 ...",
+      "story": "kih-exec-lee-hoon-hire",
+      "event_group": "kih-exec-lee-hoon-hire",
+      "kind": "new_fact",
+      "summary": "이훈 전 KIC CIO, 12년 만에 한투지주로 복귀"
+    },
+    {
+      "url_key": "https://popcornnews.net/news/articleView.html?idxno=145795",
+      "title_key": "②2월4일토큰증권개막기관은mmf개인은조각투",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "[미리보는 2027] ② 2월 4일 토큰증권 개막…기관은 MMF, 개인은 조각투...",
+      "story": "kis-sto-strategy-2027",
+      "event_group": "kis-sto-mmf-tokenization",
+      "kind": "new_fact",
+      "summary": "한투증권, MMF·비상장주식 토큰화 대상 확보 완료"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005370856?sid=101",
+      "title_key": "합격하고도입사포기했다신의직장초유의사태",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "[단독] 합격하고도 입사 포기했다…'신의 직장' 초유의 사태",
+      "story": "kis-exec-lee-kyungtaek-hire",
+      "event_group": "kis-exec-lee-kyungtaek-hire",
+      "kind": "new_fact",
+      "summary": "이경택 통합전략본부장, 내년 초 한투증권으로 이직"
+    },
+    {
+      "url_key": "https://medipana.com/news/articleView.html?idxno=425358",
+      "title_key": "위례성심병원3651억원토지매매계약건립속도",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "위례성심병원 3651억원 토지매매계약…건립 속도",
+      "story": "kis-wirye-hospital-pfv",
+      "event_group": "kis-wirye-hospital-pfv",
+      "kind": "new_fact",
+      "summary": "한투증권 주관 위례성심PFV, 3651억 토지매매계약"
+    },
+    {
+      "url_key": "https://widedaily.com/news/articleView.html?idxno=307020",
+      "title_key": "인터엑스연말새내기ai주매수세확산에장중20넘게올라",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "[특징주] 인터엑스, 연말 새내기·AI주 매수세 확산에 장중 20% 넘게 올라",
+      "story": "kip-interx-exit",
+      "event_group": "kip-interx-lockup-schedule",
+      "kind": "new_fact",
+      "summary": "한투파 보유 인터엑스 잔여 48만주 1~2월 해제"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/629/0000566040?sid=101",
+      "title_key": "올해증권가해킹릴레이10조클럽서한투만살아남았다",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "올해 증권가 해킹 릴레이…'10조 클럽'서 한투만 살아남았다",
+      "story": "kis-no-hack-10t-club",
+      "event_group": "kis-no-hack-10t-club",
+      "kind": "new_fact",
+      "summary": "10조 클럽 증권사 중 한투증권만 해킹 피해 없어"
+    },
+    {
+      "url_key": "https://press9.kr/news/articleView.html?idxno=91167",
+      "title_key": "삼성증권2026년증권주배당수익률1위",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "삼성증권, 2026년 증권주 배당수익률 1위",
+      "story": "kis-ipo-ranking-2026",
+      "event_group": "kis-ipo-ranking-2026",
+      "kind": "new_fact",
+      "summary": "한투증권, 올해 IPO 주관 13건으로 건수 업계 1위"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001214575?sid=101",
+      "title_key": "pf대출연체율458로소폭상승토지담보대출은3592",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "PF 대출 연체율 4.58%로 소폭 상승… 토지담보대출은 35.92%",
+      "story": "fsc-pf-relief-ext-dec2026",
+      "event_group": "fsc-pf-relief-ext-dec2026",
+      "kind": "new_fact",
+      "summary": "금융당국, PF 규제완화 내년 6월까지 6개월 연장"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/030/0003501809?sid=101",
+      "title_key": "금융권블록체인망분리규제푼다스테이블코인은제외",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "금융권 블록체인 망분리 규제 푼다…스테이블코인은 제외",
+      "story": "fsc-blockchain-net-sep",
+      "event_group": "fsc-blockchain-net-sep",
+      "kind": "new_fact",
+      "summary": "금융위, 스테이블코인 제외 블록체인 망분리 규제 완화"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/015/0005370857?sid=101",
+      "title_key": "저축은행단독조사늘어난예보담당금융사845수도권에",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "저축은행 단독조사 늘어난 예보… 담당 금융사 84.5% 수도권에",
+      "story": "kdic-sejong-relocation",
+      "event_group": "kdic-sb-inspection-stats",
+      "kind": "new_fact",
+      "summary": "예보, 저축은행 단독조사 확대·담당 84.5% 수도권 집중"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/003/0014411712?sid=102",
+      "title_key": "여의도저승사자13년만에수사종료서울남부공소청기소전담",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "'여의도 저승사자' 13년 만에 수사 종료…서울남부공소청, 기소 전담",
+      "story": "south-pros-fin-crime-end",
+      "event_group": "south-pros-fin-crime-end",
+      "kind": "new_fact",
+      "summary": "서울남부공소청, 13년 만에 금융범죄 수사 종료·기소 전담"
+    },
+    {
+      "url_key": "https://nongaek.com/news/articleView.html?idxno=98063",
+      "title_key": "대부빅3법정관리서민돈줄마르고6천억물린2금융권초비상",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "대부 '빅3' 법정관리…서민 돈줄 마르고, 6천억 물린 2금융권 초비상",
+      "story": "lender-collateral-default",
+      "event_group": "lender-big3-600b-exp",
+      "kind": "new_fact",
+      "summary": "대부 빅3 법정관리에 저축은행·캐피탈 6000억 노출 비상"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016525434?sid=102",
+      "title_key": "예보지방이전저지되나야당법안발의",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "예보 지방 이전 저지되나…야당 법안 발의",
+      "story": "kdic-sejong-relocation",
+      "event_group": "kdic-anti-reloc-bill",
+      "kind": "new_fact",
+      "summary": "김재섭 의원, 예보 세종 이전 막는 예보법 개정안 발의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/001/0016525153?sid=101",
+      "title_key": "국내증권사작년해외서역대급순익낮은자본효율성과제",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "\"국내증권사, 작년 해외서 역대급 순익…'낮은 자본효율성' 과제\"",
+      "story": "kr-brokerage-overseas-26",
+      "event_group": "kr-brokerage-overseas-26",
+      "kind": "new_fact",
+      "summary": "국내 증권사 해외 역대급 순익, 낮은 자본효율성 과제"
+    },
+    {
+      "url_key": "https://sisacast.kr/news/articleView.html?idxno=102438",
+      "title_key": "신한자산운용2027년ai성장방향성유효하나변동성확",
+      "sent_at": "2026-12-29T13:34:14.140392+09:00",
+      "title_preview": "[生기업TALK] 신한자산운용, 2027년 AI 성장 방향성 유효하나 변동성 확...",
+      "story": "etf-overtakes-fund-402t",
+      "event_group": "etf-overtakes-fund-402t",
+      "kind": "new_fact",
+      "summary": "ETF 순자산 402조원, 일반공모펀드 392조원 첫 추월"
     }
   ]
 }
