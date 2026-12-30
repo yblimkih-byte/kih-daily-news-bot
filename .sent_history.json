@@ -2149,6 +2149,246 @@
       "event_group": "assembly-sunset-law-deadlock-status",
       "kind": "new_fact",
       "summary": "여야 대치로 지방세기본법 등 일몰법 5건 처리 난항"
+    },
+    {
+      "url_key": "https://consumernews.co.kr/news/articleView.html?idxno=771613",
+      "title_key": "홍콩els철퇴에대형증권사제재쓰나미한투증권8건최다삼성",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "'홍콩 ELS' 철퇴에 대형 증권사 '제재 쓰나미'...한투증권 8건 최다, 삼성...",
+      "story": "kis-sanction-amount-no1-2026",
+      "event_group": "kis-sanction-count-8-no1",
+      "kind": "new_fact",
+      "summary": "한투증권 올해 제재 8건으로 대형사 중 최다 기록"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/421/0009373801?sid=101",
+      "title_key": "천당지옥오간증권사상반기순이익9조역대최대하반기급감",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "천당 지옥 오간 증권사…상반기 순이익 9조 '역대 최대' 하반기 급감",
+      "story": "brokerage-q3-earnings-gap",
+      "event_group": "kis-profit-drop-70pct-qoq",
+      "kind": "new_fact",
+      "summary": "한투증권 순이익 전분기 대비 약 70% 급감"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612291616104960103434",
+      "title_key": "상장예비심사철회세번째도전도문턱",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[더벨][노바셀테크놀로지 IPO] 상장예비심사 철회, 세 번째 도전도 문턱...",
+      "story": "kip-novacell-ipo-withdraw",
+      "event_group": "kip-novacell-ipo-withdraw",
+      "kind": "new_fact",
+      "summary": "한투파 8% 보유 노바셀테크, 상장예심 3차례 철회"
+    },
+    {
+      "url_key": "https://thebell.co.kr/free/content/ArticleView.asp?key=202612291035332240106488",
+      "title_key": "하우스분석케이프투자증권등급전망하향다시불거진자",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[더벨][하우스 분석 | 케이프투자증권] 등급전망 하향, 다시 불거진 자...",
+      "story": "kic-cape-sec-loan-risk",
+      "event_group": "kic-cape-sec-loan-risk",
+      "kind": "new_fact",
+      "summary": "한투캐피탈 담보대출 차주 케이프투자증권 등급전망 하향"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/119/0003172628?sid=101",
+      "title_key": "해외로뻗은k증권사영토넓혔지만곳간은빈약",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "해외로 뻗은 K-증권사, 영토 넓혔지만 곳간은 ‘빈약’",
+      "story": "kr-brokerage-overseas-26",
+      "event_group": "kis-overseas-profit-share",
+      "kind": "new_fact",
+      "summary": "한투증권 해외 이익 비중 4.5%로 업계 상위권"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175455",
+      "title_key": "펀드하나로3482억베팅에이티넘올해의",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[2026 VC 리그테이블] [투자] 펀드 하나로 3482억 베팅…에이티넘 올해의...",
+      "story": "kip-vc-league-table-2026",
+      "event_group": "kip-vc-invest-ranking-2026",
+      "kind": "new_fact",
+      "summary": "에이티넘, 연간 VC 투자액서 한투파트너스 추월"
+    },
+    {
+      "url_key": "https://fntimes.com/html/view.php?ud=2026123102224160141825007d_18",
+      "title_key": "cj제일제당별도이자보상배율048배만기회사채차환나선다",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[DCM] CJ제일제당, 별도 이자보상배율 0.48배…만기 회사채 차환 나선다",
+      "story": "kis-cj-cheiljedang-bond",
+      "event_group": "kis-cj-cheiljedang-bond",
+      "kind": "new_fact",
+      "summary": "한투증권, CJ제일제당 차환 회사채 공동 대표주관"
+    },
+    {
+      "url_key": "https://fntimes.com/html/view.php?ud=202612310017586514179ad43907_18",
+      "title_key": "회사채시장찬바람맞은dcmkb증권1위수성키움증권커버리지강화",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "회사채 시장 찬바람 맞은 DCM…KB증권 1위 수성, 키움증권 커버리지 강화...",
+      "story": "kis-dcm-ranking-2026",
+      "event_group": "kis-dcm-2026-final-share",
+      "kind": "new_fact",
+      "summary": "한투증권 DCM 5.8조·114건으로 점유율 3위 기록"
+    },
+    {
+      "url_key": "https://news2day.co.kr/article/20261230500002",
+      "title_key": "삼전닉스특별배당효과제각각레버리지etf분배금0부",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[투데이 Pick] 삼전닉스 특별배당 효과 제각각…레버리지 ETF 분배금 0부...",
+      "story": "kim-ace-etf-1won-dividend",
+      "event_group": "kim-1won-dividend-reason",
+      "kind": "analysis",
+      "summary": "한투운용, 투자자 세금 부담 고려해 최소 분배금 결정"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175492",
+      "title_key": "한투파4조시대눈앞1조클럽21곳으",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[2026 VC 리그테이블] [AUM] 한투파 4조 시대 눈앞…‘1조 클럽’ 21곳으...",
+      "story": "kip-vc-league-table-2026",
+      "event_group": "kip-vc-aum-4t-no1-2026",
+      "kind": "new_fact",
+      "summary": "한투파트너스, 국내 최초 VC 운용자산 4조원 돌파 임박"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/081/0003713701?sid=101",
+      "title_key": "낮에도나스닥200호가토큰증권승부수",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "낮에도 나스닥 200호가·토큰증권 ‘승부수’",
+      "story": "kis-digital-infra-upgrade",
+      "event_group": "kis-nasdaq-200-orderbook",
+      "kind": "new_fact",
+      "summary": "한투증권, 주간거래 나스닥 200호가·STO 라인업 확대"
+    },
+    {
+      "url_key": "https://greened.kr/news/articleView.html?idxno=359117",
+      "title_key": "금융지주사영업益10넘게증가nh투자증권삼성",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[데이터 뉴스룸] 금융·지주사 영업益 10% 넘게 증가…NH투자증권·삼성...",
+      "story": "kih-2026-earnings-data",
+      "event_group": "kih-op-profit-growth-24pct",
+      "kind": "new_fact",
+      "summary": "한투지주 영업이익 증가율 24.1%로 최상위권 기록"
+    },
+    {
+      "url_key": "https://apparelnews.co.kr/news/news_view?idx=229947",
+      "title_key": "새해ipo나서는패션기업들온라인신흥줄줄이상장예고",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "새해 IPO 나서는 패션 기업들…온라인 '신흥' 줄줄이 상장 예고",
+      "story": "kis-musinsa-ipo",
+      "event_group": "kis-fashion-ipo-10t",
+      "kind": "new_fact",
+      "summary": "한투증권, 8~10조원 규모 패션 플랫폼 IPO 공동 주관"
+    },
+    {
+      "url_key": "https://dealsite.co.kr/articles/175490",
+      "title_key": "상반기2932억챙긴인터베스트kb추격뿌",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[2026 VC 리그테이블] [회수] 상반기 2932억 챙긴 인터베스트…KB 추격 뿌...",
+      "story": "kip-vc-league-table-2026",
+      "event_group": "kip-vc-exit-ranking-2026",
+      "kind": "new_fact",
+      "summary": "한투파트너스, 하반기 VC 회수 시장서 두드러진 성과"
+    },
+    {
+      "url_key": "https://apnews.kr/news/articleView.html?idxno=3054782",
+      "title_key": "한투증권영업점업무손안으로비대면처리비중80넘어섰다",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "한투증권, 영업점 업무 손안으로…비대면 처리 비중 80% 넘어섰다",
+      "story": "kis-mts-12-services",
+      "event_group": "kis-mts-80pct-non-face",
+      "kind": "new_fact",
+      "summary": "한투증권, 12개 업무 MTS 전환해 비대면 비중 80% 돌파"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226813",
+      "title_key": "파킹형etf머니마켓이cd금리추월",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "파킹형 ETF, 머니마켓이 CD금리 추월",
+      "story": "kim-money-market-etf-growth",
+      "event_group": "kim-mmf-etf-doubled",
+      "kind": "new_fact",
+      "summary": "한투운용 머니마켓 ETF 순자산 연초 대비 2배 이상 증가"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/008/0005462173?sid=102",
+      "title_key": "고려아연유상증자의혹최윤범회장무혐의수사2년만",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "'고려아연 유상증자 의혹' 최윤범 회장 무혐의…수사 2년 만",
+      "story": "korea-zinc-rights-indictment",
+      "event_group": "korea-zinc-non-indictment",
+      "kind": "new_fact",
+      "summary": "공소청, 고려아연 최윤범 회장 유상증자 의혹 무혐의"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/020/0003773681?sid=102",
+      "title_key": "공소청검사직접수사만료노태우비자금등중수청이송",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "공소청 검사 직접수사 만료… 노태우 비자금 등 중수청 이송",
+      "story": "south-pros-fin-crime-end",
+      "event_group": "prosecution-inv-end-transfer",
+      "kind": "new_fact",
+      "summary": "공소청 직접수사 만료, 자본시장 사건 중수청 이송"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/014/0005626963?sid=101",
+      "title_key": "코스피229올라g201위고점대비론43급락체감은폭락장",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "코스피 22.9% 올라 'G20 1위'…고점 대비론 43% 급락 '체감은 폭락장'",
+      "story": "krx-2026-market-close",
+      "event_group": "krx-2026-market-close",
+      "kind": "new_fact",
+      "summary": "코스피 연간 22.9% 상승, 신규 상장은 1곳 급감"
+    },
+    {
+      "url_key": "https://kbanker.co.kr/news/articleView.html?idxno=226808",
+      "title_key": "신산업에질서금융사에책임내년과제는",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[2027 금융입법 전망] 신산업에 질서, 금융사에 책임…내년 과제는",
+      "story": "capital-mkt-act-esg-disclosure",
+      "event_group": "fin-legislation-2027-outlook",
+      "kind": "new_fact",
+      "summary": "ESG 공시 의무화 자본시장법 개정안 법안소위 통과"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/366/0001215003?sid=101",
+      "title_key": "삼전닉스10조담은美etf기초지수변경분기리밸런싱이제",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "삼전·닉스 10조 담은 美 ETF ‘기초지수’ 변경… 분기 리밸런싱, 이제...",
+      "story": "blackrock-etf-index-change",
+      "event_group": "blackrock-etf-index-change",
+      "kind": "new_fact",
+      "summary": "블랙록, 미국 펀드 규제 맞춰 ETF 기초지수 변경"
+    },
+    {
+      "url_key": "https://investchosun.com/site/data/html_dir/2026/12/30/2026123080159.html",
+      "title_key": "고분배율앞세운커버드콜etf막상결산해보니두자릿수손",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "[Invest]고분배율 앞세운 커버드콜 ETF, 막상 결산해보니 '두 자릿수 손...",
+      "story": "covered-call-etf-losses",
+      "event_group": "covered-call-etf-losses-2026",
+      "kind": "new_fact",
+      "summary": "고분배율 커버드콜 ETF, 결산 결과 두 자릿수 손실"
+    },
+    {
+      "url_key": "https://n.news.naver.com/mnews/article/011/0004698100?sid=101",
+      "title_key": "저축銀도고신용자금리역전가산금리12넘어",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "저축銀도 고신용자 금리 역전…가산금리 12% 넘어",
+      "story": "savingsbank-rate-inversion",
+      "event_group": "savingsbank-rate-inversion",
+      "kind": "new_fact",
+      "summary": "저축은행 고신용자 가산금리 12% 돌파, 금리 역전"
+    },
+    {
+      "url_key": "https://4th.kr/news/articleView.html?idxno=2125251",
+      "title_key": "금융권ai위험관리도공시생물다양성까지확대",
+      "sent_at": "2026-12-31T07:42:41.707093+09:00",
+      "title_preview": "금융권, AI 위험관리도 공시…생물다양성까지 확대",
+      "story": "capital-mkt-act-esg-disclosure",
+      "event_group": "fin-ai-nature-disclosure",
+      "kind": "new_fact",
+      "summary": "금융권, AI 위험관리 기준 마련 및 자연자본 공시 확대"
     }
   ]
 }
